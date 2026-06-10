@@ -1,0 +1,1520 @@
+{
+  "video_path": "video\\PROTOS 1-8 Cleaning Rubber Roller.mp4",
+  "model": "whisper-1",
+  "text": "Protos 1-8 Cleaning Rubber Roller Tekan tombol S1S untuk mematikan secondary drive di SE. Buka printer cover. Lepas kedua distributor silinders dengan membuka penguncinya. Lepas distributor roller dengan membuka knob penguncinya. Lepas transfer roller dengan membuka penguncinya. Gunakan lap yang dibasahi dengan aqua demineral untuk memesihkan round roll, permukaan ink nozzle, dan area unit printer. Gunakan lap yang dibasahi dengan aqua demineral untuk memesihkan round roll, permukaan ink nozzle, dan area unit printer. Gunakan lap yang dibasahi dengan aqua demineral untuk memesihkan round roll, permukaan ink nozzle, dan area unit printer. Gunakan lap yang dibasahi dengan aqua demineral untuk memesihkan round roll, permukaan ink nozzle, dan area unit printer. Gunakan lap yang dibasahi dengan aqua demineral untuk memesihkan round roll, permukaan ink nozzle, dan area unit printer. Pasang kembali semua round roll print yang sudah bersih. Tutup kembali printer cover dan mesin siap dijalankan kembali. Terima kasih telah menonton!",
+  "words": [
+    {
+      "word": "Protos",
+      "start": 4.440000057220459,
+      "end": 5.380000114440918
+    },
+    {
+      "word": "1",
+      "start": 5.380000114440918,
+      "end": 5.679999828338623
+    },
+    {
+      "word": "8",
+      "start": 5.679999828338623,
+      "end": 6.059999942779541
+    },
+    {
+      "word": "Cleaning",
+      "start": 6.059999942779541,
+      "end": 7.360000133514404
+    },
+    {
+      "word": "Rubber",
+      "start": 7.360000133514404,
+      "end": 7.820000171661377
+    },
+    {
+      "word": "Roller",
+      "start": 7.820000171661377,
+      "end": 8.289999961853027
+    },
+    {
+      "word": "Tekan",
+      "start": 17.579999923706055,
+      "end": 18.520000457763672
+    },
+    {
+      "word": "tombol",
+      "start": 18.520000457763672,
+      "end": 18.81999969482422
+    },
+    {
+      "word": "S1S",
+      "start": 18.81999969482422,
+      "end": 19.540000915527344
+    },
+    {
+      "word": "untuk",
+      "start": 19.540000915527344,
+      "end": 19.84000015258789
+    },
+    {
+      "word": "mematikan",
+      "start": 19.84000015258789,
+      "end": 20.31999969482422
+    },
+    {
+      "word": "secondary",
+      "start": 20.31999969482422,
+      "end": 20.940000534057617
+    },
+    {
+      "word": "drive",
+      "start": 20.940000534057617,
+      "end": 21.299999237060547
+    },
+    {
+      "word": "di",
+      "start": 21.299999237060547,
+      "end": 21.600000381469727
+    },
+    {
+      "word": "SE",
+      "start": 21.600000381469727,
+      "end": 21.959999084472656
+    },
+    {
+      "word": "Buka",
+      "start": 24.34000015258789,
+      "end": 24.440000534057617
+    },
+    {
+      "word": "printer",
+      "start": 24.440000534057617,
+      "end": 24.81999969482422
+    },
+    {
+      "word": "cover",
+      "start": 24.81999969482422,
+      "end": 25.299999237060547
+    },
+    {
+      "word": "Lepas",
+      "start": 28.959999084472656,
+      "end": 29.799999237060547
+    },
+    {
+      "word": "kedua",
+      "start": 29.799999237060547,
+      "end": 30.219999313354492
+    },
+    {
+      "word": "distributor",
+      "start": 30.219999313354492,
+      "end": 30.700000762939453
+    },
+    {
+      "word": "silinders",
+      "start": 30.700000762939453,
+      "end": 31.420000076293945
+    },
+    {
+      "word": "dengan",
+      "start": 31.420000076293945,
+      "end": 31.739999771118164
+    },
+    {
+      "word": "membuka",
+      "start": 31.739999771118164,
+      "end": 32.099998474121094
+    },
+    {
+      "word": "penguncinya",
+      "start": 32.099998474121094,
+      "end": 32.52000045776367
+    },
+    {
+      "word": "Lepas",
+      "start": 42.91999816894531,
+      "end": 42.97999954223633
+    },
+    {
+      "word": "distributor",
+      "start": 42.97999954223633,
+      "end": 43.52000045776367
+    },
+    {
+      "word": "roller",
+      "start": 43.52000045776367,
+      "end": 43.880001068115234
+    },
+    {
+      "word": "dengan",
+      "start": 43.880001068115234,
+      "end": 44.220001220703125
+    },
+    {
+      "word": "membuka",
+      "start": 44.220001220703125,
+      "end": 44.58000183105469
+    },
+    {
+      "word": "knob",
+      "start": 44.58000183105469,
+      "end": 44.880001068115234
+    },
+    {
+      "word": "penguncinya",
+      "start": 44.880001068115234,
+      "end": 45.29999923706055
+    },
+    {
+      "word": "Lepas",
+      "start": 47.41999816894531,
+      "end": 47.52000045776367
+    },
+    {
+      "word": "transfer",
+      "start": 47.52000045776367,
+      "end": 47.959999084472656
+    },
+    {
+      "word": "roller",
+      "start": 47.959999084472656,
+      "end": 48.31999969482422
+    },
+    {
+      "word": "dengan",
+      "start": 48.31999969482422,
+      "end": 48.65999984741211
+    },
+    {
+      "word": "membuka",
+      "start": 48.65999984741211,
+      "end": 49.02000045776367
+    },
+    {
+      "word": "penguncinya",
+      "start": 49.02000045776367,
+      "end": 49.70000076293945
+    },
+    {
+      "word": "Gunakan",
+      "start": 54.959999084472656,
+      "end": 55.599998474121094
+    },
+    {
+      "word": "lap",
+      "start": 55.599998474121094,
+      "end": 55.7599983215332
+    },
+    {
+      "word": "yang",
+      "start": 55.7599983215332,
+      "end": 56.0
+    },
+    {
+      "word": "dibasahi",
+      "start": 56.0,
+      "end": 56.36000061035156
+    },
+    {
+      "word": "dengan",
+      "start": 56.36000061035156,
+      "end": 56.720001220703125
+    },
+    {
+      "word": "aqua",
+      "start": 56.720001220703125,
+      "end": 57.0
+    },
+    {
+      "word": "demineral",
+      "start": 57.0,
+      "end": 57.58000183105469
+    },
+    {
+      "word": "untuk",
+      "start": 57.58000183105469,
+      "end": 58.040000915527344
+    },
+    {
+      "word": "memesihkan",
+      "start": 58.040000915527344,
+      "end": 58.599998474121094
+    },
+    {
+      "word": "round",
+      "start": 58.599998474121094,
+      "end": 58.900001525878906
+    },
+    {
+      "word": "roll",
+      "start": 58.900001525878906,
+      "end": 59.13999938964844
+    },
+    {
+      "word": "permukaan",
+      "start": 59.52000045776367,
+      "end": 59.900001525878906
+    },
+    {
+      "word": "ink",
+      "start": 59.900001525878906,
+      "end": 60.040000915527344
+    },
+    {
+      "word": "nozzle",
+      "start": 60.040000915527344,
+      "end": 60.29999923706055
+    },
+    {
+      "word": "dan",
+      "start": 60.47999954223633,
+      "end": 60.79999923706055
+    },
+    {
+      "word": "area",
+      "start": 60.79999923706055,
+      "end": 60.84000015258789
+    },
+    {
+      "word": "unit",
+      "start": 60.84000015258789,
+      "end": 61.220001220703125
+    },
+    {
+      "word": "printer",
+      "start": 61.220001220703125,
+      "end": 61.5
+    },
+    {
+      "word": "Gunakan",
+      "start": 83.80000305175781,
+      "end": 84.91999816894531
+    },
+    {
+      "word": "lap",
+      "start": 84.91999816894531,
+      "end": 86.04000091552734
+    },
+    {
+      "word": "yang",
+      "start": 86.04000091552734,
+      "end": 86.04000091552734
+    },
+    {
+      "word": "dibasahi",
+      "start": 86.04000091552734,
+      "end": 86.04000091552734
+    },
+    {
+      "word": "dengan",
+      "start": 86.04000091552734,
+      "end": 86.04000091552734
+    },
+    {
+      "word": "aqua",
+      "start": 86.04000091552734,
+      "end": 86.04000091552734
+    },
+    {
+      "word": "demineral",
+      "start": 86.04000091552734,
+      "end": 86.04000091552734
+    },
+    {
+      "word": "untuk",
+      "start": 86.04000091552734,
+      "end": 92.04000091552734
+    },
+    {
+      "word": "memesihkan",
+      "start": 92.04000091552734,
+      "end": 92.04000091552734
+    },
+    {
+      "word": "round",
+      "start": 92.04000091552734,
+      "end": 92.04000091552734
+    },
+    {
+      "word": "roll",
+      "start": 92.04000091552734,
+      "end": 92.04000091552734
+    },
+    {
+      "word": "permukaan",
+      "start": 92.04000091552734,
+      "end": 92.04000091552734
+    },
+    {
+      "word": "ink",
+      "start": 92.04000091552734,
+      "end": 92.04000091552734
+    },
+    {
+      "word": "nozzle",
+      "start": 92.04000091552734,
+      "end": 92.04000091552734
+    },
+    {
+      "word": "dan",
+      "start": 92.04000091552734,
+      "end": 92.04000091552734
+    },
+    {
+      "word": "area",
+      "start": 92.04000091552734,
+      "end": 92.04000091552734
+    },
+    {
+      "word": "unit",
+      "start": 92.04000091552734,
+      "end": 92.04000091552734
+    },
+    {
+      "word": "printer",
+      "start": 92.04000091552734,
+      "end": 92.04000091552734
+    },
+    {
+      "word": "Gunakan",
+      "start": 92.04000091552734,
+      "end": 92.04000091552734
+    },
+    {
+      "word": "lap",
+      "start": 92.04000091552734,
+      "end": 92.04000091552734
+    },
+    {
+      "word": "yang",
+      "start": 92.04000091552734,
+      "end": 92.05999755859375
+    },
+    {
+      "word": "dibasahi",
+      "start": 92.05999755859375,
+      "end": 92.05999755859375
+    },
+    {
+      "word": "dengan",
+      "start": 92.05999755859375,
+      "end": 92.05999755859375
+    },
+    {
+      "word": "aqua",
+      "start": 92.05999755859375,
+      "end": 92.05999755859375
+    },
+    {
+      "word": "demineral",
+      "start": 92.05999755859375,
+      "end": 92.05999755859375
+    },
+    {
+      "word": "untuk",
+      "start": 92.05999755859375,
+      "end": 92.08000183105469
+    },
+    {
+      "word": "memesihkan",
+      "start": 92.08000183105469,
+      "end": 92.08000183105469
+    },
+    {
+      "word": "round",
+      "start": 92.08000183105469,
+      "end": 92.08000183105469
+    },
+    {
+      "word": "roll",
+      "start": 92.08000183105469,
+      "end": 92.08000183105469
+    },
+    {
+      "word": "permukaan",
+      "start": 92.08000183105469,
+      "end": 92.08000183105469
+    },
+    {
+      "word": "ink",
+      "start": 92.08000183105469,
+      "end": 92.08000183105469
+    },
+    {
+      "word": "nozzle",
+      "start": 92.08000183105469,
+      "end": 92.08000183105469
+    },
+    {
+      "word": "dan",
+      "start": 92.08000183105469,
+      "end": 92.08000183105469
+    },
+    {
+      "word": "area",
+      "start": 92.08000183105469,
+      "end": 92.08000183105469
+    },
+    {
+      "word": "unit",
+      "start": 92.08000183105469,
+      "end": 92.08000183105469
+    },
+    {
+      "word": "printer",
+      "start": 92.08000183105469,
+      "end": 92.08000183105469
+    },
+    {
+      "word": "Gunakan",
+      "start": 93.80000305175781,
+      "end": 93.80000305175781
+    },
+    {
+      "word": "lap",
+      "start": 93.80000305175781,
+      "end": 93.80000305175781
+    },
+    {
+      "word": "yang",
+      "start": 93.80000305175781,
+      "end": 93.80000305175781
+    },
+    {
+      "word": "dibasahi",
+      "start": 93.80000305175781,
+      "end": 93.80000305175781
+    },
+    {
+      "word": "dengan",
+      "start": 93.80000305175781,
+      "end": 93.80000305175781
+    },
+    {
+      "word": "aqua",
+      "start": 93.80000305175781,
+      "end": 93.80000305175781
+    },
+    {
+      "word": "demineral",
+      "start": 93.80000305175781,
+      "end": 93.80000305175781
+    },
+    {
+      "word": "untuk",
+      "start": 93.80000305175781,
+      "end": 98.04000091552734
+    },
+    {
+      "word": "memesihkan",
+      "start": 98.04000091552734,
+      "end": 98.04000091552734
+    },
+    {
+      "word": "round",
+      "start": 98.04000091552734,
+      "end": 98.04000091552734
+    },
+    {
+      "word": "roll",
+      "start": 98.04000091552734,
+      "end": 98.04000091552734
+    },
+    {
+      "word": "permukaan",
+      "start": 98.04000091552734,
+      "end": 98.13999938964844
+    },
+    {
+      "word": "ink",
+      "start": 98.13999938964844,
+      "end": 98.13999938964844
+    },
+    {
+      "word": "nozzle",
+      "start": 98.13999938964844,
+      "end": 98.13999938964844
+    },
+    {
+      "word": "dan",
+      "start": 98.13999938964844,
+      "end": 98.13999938964844
+    },
+    {
+      "word": "area",
+      "start": 98.13999938964844,
+      "end": 98.13999938964844
+    },
+    {
+      "word": "unit",
+      "start": 98.13999938964844,
+      "end": 98.13999938964844
+    },
+    {
+      "word": "printer",
+      "start": 98.13999938964844,
+      "end": 98.16000366210938
+    },
+    {
+      "word": "Gunakan",
+      "start": 100.5199966430664,
+      "end": 100.5199966430664
+    },
+    {
+      "word": "lap",
+      "start": 100.5199966430664,
+      "end": 101.18000030517578
+    },
+    {
+      "word": "yang",
+      "start": 101.18000030517578,
+      "end": 102.30000305175781
+    },
+    {
+      "word": "dibasahi",
+      "start": 102.30000305175781,
+      "end": 102.30000305175781
+    },
+    {
+      "word": "dengan",
+      "start": 102.30000305175781,
+      "end": 102.30000305175781
+    },
+    {
+      "word": "aqua",
+      "start": 102.30000305175781,
+      "end": 102.30000305175781
+    },
+    {
+      "word": "demineral",
+      "start": 102.30000305175781,
+      "end": 102.30000305175781
+    },
+    {
+      "word": "untuk",
+      "start": 102.30000305175781,
+      "end": 102.55999755859375
+    },
+    {
+      "word": "memesihkan",
+      "start": 102.55999755859375,
+      "end": 103.12000274658203
+    },
+    {
+      "word": "round",
+      "start": 103.12000274658203,
+      "end": 107.33999633789062
+    },
+    {
+      "word": "roll",
+      "start": 107.33999633789062,
+      "end": 107.36000061035156
+    },
+    {
+      "word": "permukaan",
+      "start": 107.36000061035156,
+      "end": 107.45999908447266
+    },
+    {
+      "word": "ink",
+      "start": 107.45999908447266,
+      "end": 107.45999908447266
+    },
+    {
+      "word": "nozzle",
+      "start": 107.45999908447266,
+      "end": 107.45999908447266
+    },
+    {
+      "word": "dan",
+      "start": 107.45999908447266,
+      "end": 107.45999908447266
+    },
+    {
+      "word": "area",
+      "start": 107.45999908447266,
+      "end": 107.45999908447266
+    },
+    {
+      "word": "unit",
+      "start": 107.45999908447266,
+      "end": 107.45999908447266
+    },
+    {
+      "word": "printer",
+      "start": 107.45999908447266,
+      "end": 107.4800033569336
+    },
+    {
+      "word": "Pasang",
+      "start": 111.9000015258789,
+      "end": 112.4800033569336
+    },
+    {
+      "word": "kembali",
+      "start": 112.4800033569336,
+      "end": 112.81999969482422
+    },
+    {
+      "word": "semua",
+      "start": 112.81999969482422,
+      "end": 113.26000213623047
+    },
+    {
+      "word": "round",
+      "start": 113.26000213623047,
+      "end": 113.4000015258789
+    },
+    {
+      "word": "roll",
+      "start": 113.4000015258789,
+      "end": 113.66000366210938
+    },
+    {
+      "word": "print",
+      "start": 113.66000366210938,
+      "end": 113.80000305175781
+    },
+    {
+      "word": "yang",
+      "start": 113.80000305175781,
+      "end": 113.95999908447266
+    },
+    {
+      "word": "sudah",
+      "start": 113.95999908447266,
+      "end": 114.27999877929688
+    },
+    {
+      "word": "bersih",
+      "start": 114.27999877929688,
+      "end": 114.54000091552734
+    },
+    {
+      "word": "Tutup",
+      "start": 161.0399932861328,
+      "end": 161.74000549316406
+    },
+    {
+      "word": "kembali",
+      "start": 161.74000549316406,
+      "end": 162.10000610351562
+    },
+    {
+      "word": "printer",
+      "start": 162.10000610351562,
+      "end": 162.44000244140625
+    },
+    {
+      "word": "cover",
+      "start": 162.44000244140625,
+      "end": 162.86000061035156
+    },
+    {
+      "word": "dan",
+      "start": 162.86000061035156,
+      "end": 163.16000366210938
+    },
+    {
+      "word": "mesin",
+      "start": 163.16000366210938,
+      "end": 163.44000244140625
+    },
+    {
+      "word": "siap",
+      "start": 163.44000244140625,
+      "end": 163.74000549316406
+    },
+    {
+      "word": "dijalankan",
+      "start": 163.74000549316406,
+      "end": 164.36000061035156
+    },
+    {
+      "word": "kembali",
+      "start": 164.36000061035156,
+      "end": 164.74000549316406
+    },
+    {
+      "word": "Terima",
+      "start": 173.1999969482422,
+      "end": 173.27999877929688
+    },
+    {
+      "word": "kasih",
+      "start": 173.27999877929688,
+      "end": 173.3000030517578
+    },
+    {
+      "word": "telah",
+      "start": 173.3000030517578,
+      "end": 173.33999633789062
+    },
+    {
+      "word": "menonton",
+      "start": 173.33999633789062,
+      "end": 173.3800048828125
+    }
+  ],
+  "raw_result": {
+    "duration": 174.3699951171875,
+    "language": "indonesian",
+    "text": "Protos 1-8 Cleaning Rubber Roller Tekan tombol S1S untuk mematikan secondary drive di SE. Buka printer cover. Lepas kedua distributor silinders dengan membuka penguncinya. Lepas distributor roller dengan membuka knob penguncinya. Lepas transfer roller dengan membuka penguncinya. Gunakan lap yang dibasahi dengan aqua demineral untuk memesihkan round roll, permukaan ink nozzle, dan area unit printer. Gunakan lap yang dibasahi dengan aqua demineral untuk memesihkan round roll, permukaan ink nozzle, dan area unit printer. Gunakan lap yang dibasahi dengan aqua demineral untuk memesihkan round roll, permukaan ink nozzle, dan area unit printer. Gunakan lap yang dibasahi dengan aqua demineral untuk memesihkan round roll, permukaan ink nozzle, dan area unit printer. Gunakan lap yang dibasahi dengan aqua demineral untuk memesihkan round roll, permukaan ink nozzle, dan area unit printer. Pasang kembali semua round roll print yang sudah bersih. Tutup kembali printer cover dan mesin siap dijalankan kembali. Terima kasih telah menonton!",
+    "segments": null,
+    "usage": {
+      "seconds": 175.0,
+      "type": "duration"
+    },
+    "words": [
+      {
+        "end": 5.380000114440918,
+        "start": 4.440000057220459,
+        "word": "Protos"
+      },
+      {
+        "end": 5.679999828338623,
+        "start": 5.380000114440918,
+        "word": "1"
+      },
+      {
+        "end": 6.059999942779541,
+        "start": 5.679999828338623,
+        "word": "8"
+      },
+      {
+        "end": 7.360000133514404,
+        "start": 6.059999942779541,
+        "word": "Cleaning"
+      },
+      {
+        "end": 7.820000171661377,
+        "start": 7.360000133514404,
+        "word": "Rubber"
+      },
+      {
+        "end": 8.289999961853027,
+        "start": 7.820000171661377,
+        "word": "Roller"
+      },
+      {
+        "end": 18.520000457763672,
+        "start": 17.579999923706055,
+        "word": "Tekan"
+      },
+      {
+        "end": 18.81999969482422,
+        "start": 18.520000457763672,
+        "word": "tombol"
+      },
+      {
+        "end": 19.540000915527344,
+        "start": 18.81999969482422,
+        "word": "S1S"
+      },
+      {
+        "end": 19.84000015258789,
+        "start": 19.540000915527344,
+        "word": "untuk"
+      },
+      {
+        "end": 20.31999969482422,
+        "start": 19.84000015258789,
+        "word": "mematikan"
+      },
+      {
+        "end": 20.940000534057617,
+        "start": 20.31999969482422,
+        "word": "secondary"
+      },
+      {
+        "end": 21.299999237060547,
+        "start": 20.940000534057617,
+        "word": "drive"
+      },
+      {
+        "end": 21.600000381469727,
+        "start": 21.299999237060547,
+        "word": "di"
+      },
+      {
+        "end": 21.959999084472656,
+        "start": 21.600000381469727,
+        "word": "SE"
+      },
+      {
+        "end": 24.440000534057617,
+        "start": 24.34000015258789,
+        "word": "Buka"
+      },
+      {
+        "end": 24.81999969482422,
+        "start": 24.440000534057617,
+        "word": "printer"
+      },
+      {
+        "end": 25.299999237060547,
+        "start": 24.81999969482422,
+        "word": "cover"
+      },
+      {
+        "end": 29.799999237060547,
+        "start": 28.959999084472656,
+        "word": "Lepas"
+      },
+      {
+        "end": 30.219999313354492,
+        "start": 29.799999237060547,
+        "word": "kedua"
+      },
+      {
+        "end": 30.700000762939453,
+        "start": 30.219999313354492,
+        "word": "distributor"
+      },
+      {
+        "end": 31.420000076293945,
+        "start": 30.700000762939453,
+        "word": "silinders"
+      },
+      {
+        "end": 31.739999771118164,
+        "start": 31.420000076293945,
+        "word": "dengan"
+      },
+      {
+        "end": 32.099998474121094,
+        "start": 31.739999771118164,
+        "word": "membuka"
+      },
+      {
+        "end": 32.52000045776367,
+        "start": 32.099998474121094,
+        "word": "penguncinya"
+      },
+      {
+        "end": 42.97999954223633,
+        "start": 42.91999816894531,
+        "word": "Lepas"
+      },
+      {
+        "end": 43.52000045776367,
+        "start": 42.97999954223633,
+        "word": "distributor"
+      },
+      {
+        "end": 43.880001068115234,
+        "start": 43.52000045776367,
+        "word": "roller"
+      },
+      {
+        "end": 44.220001220703125,
+        "start": 43.880001068115234,
+        "word": "dengan"
+      },
+      {
+        "end": 44.58000183105469,
+        "start": 44.220001220703125,
+        "word": "membuka"
+      },
+      {
+        "end": 44.880001068115234,
+        "start": 44.58000183105469,
+        "word": "knob"
+      },
+      {
+        "end": 45.29999923706055,
+        "start": 44.880001068115234,
+        "word": "penguncinya"
+      },
+      {
+        "end": 47.52000045776367,
+        "start": 47.41999816894531,
+        "word": "Lepas"
+      },
+      {
+        "end": 47.959999084472656,
+        "start": 47.52000045776367,
+        "word": "transfer"
+      },
+      {
+        "end": 48.31999969482422,
+        "start": 47.959999084472656,
+        "word": "roller"
+      },
+      {
+        "end": 48.65999984741211,
+        "start": 48.31999969482422,
+        "word": "dengan"
+      },
+      {
+        "end": 49.02000045776367,
+        "start": 48.65999984741211,
+        "word": "membuka"
+      },
+      {
+        "end": 49.70000076293945,
+        "start": 49.02000045776367,
+        "word": "penguncinya"
+      },
+      {
+        "end": 55.599998474121094,
+        "start": 54.959999084472656,
+        "word": "Gunakan"
+      },
+      {
+        "end": 55.7599983215332,
+        "start": 55.599998474121094,
+        "word": "lap"
+      },
+      {
+        "end": 56.0,
+        "start": 55.7599983215332,
+        "word": "yang"
+      },
+      {
+        "end": 56.36000061035156,
+        "start": 56.0,
+        "word": "dibasahi"
+      },
+      {
+        "end": 56.720001220703125,
+        "start": 56.36000061035156,
+        "word": "dengan"
+      },
+      {
+        "end": 57.0,
+        "start": 56.720001220703125,
+        "word": "aqua"
+      },
+      {
+        "end": 57.58000183105469,
+        "start": 57.0,
+        "word": "demineral"
+      },
+      {
+        "end": 58.040000915527344,
+        "start": 57.58000183105469,
+        "word": "untuk"
+      },
+      {
+        "end": 58.599998474121094,
+        "start": 58.040000915527344,
+        "word": "memesihkan"
+      },
+      {
+        "end": 58.900001525878906,
+        "start": 58.599998474121094,
+        "word": "round"
+      },
+      {
+        "end": 59.13999938964844,
+        "start": 58.900001525878906,
+        "word": "roll"
+      },
+      {
+        "end": 59.900001525878906,
+        "start": 59.52000045776367,
+        "word": "permukaan"
+      },
+      {
+        "end": 60.040000915527344,
+        "start": 59.900001525878906,
+        "word": "ink"
+      },
+      {
+        "end": 60.29999923706055,
+        "start": 60.040000915527344,
+        "word": "nozzle"
+      },
+      {
+        "end": 60.79999923706055,
+        "start": 60.47999954223633,
+        "word": "dan"
+      },
+      {
+        "end": 60.84000015258789,
+        "start": 60.79999923706055,
+        "word": "area"
+      },
+      {
+        "end": 61.220001220703125,
+        "start": 60.84000015258789,
+        "word": "unit"
+      },
+      {
+        "end": 61.5,
+        "start": 61.220001220703125,
+        "word": "printer"
+      },
+      {
+        "end": 84.91999816894531,
+        "start": 83.80000305175781,
+        "word": "Gunakan"
+      },
+      {
+        "end": 86.04000091552734,
+        "start": 84.91999816894531,
+        "word": "lap"
+      },
+      {
+        "end": 86.04000091552734,
+        "start": 86.04000091552734,
+        "word": "yang"
+      },
+      {
+        "end": 86.04000091552734,
+        "start": 86.04000091552734,
+        "word": "dibasahi"
+      },
+      {
+        "end": 86.04000091552734,
+        "start": 86.04000091552734,
+        "word": "dengan"
+      },
+      {
+        "end": 86.04000091552734,
+        "start": 86.04000091552734,
+        "word": "aqua"
+      },
+      {
+        "end": 86.04000091552734,
+        "start": 86.04000091552734,
+        "word": "demineral"
+      },
+      {
+        "end": 92.04000091552734,
+        "start": 86.04000091552734,
+        "word": "untuk"
+      },
+      {
+        "end": 92.04000091552734,
+        "start": 92.04000091552734,
+        "word": "memesihkan"
+      },
+      {
+        "end": 92.04000091552734,
+        "start": 92.04000091552734,
+        "word": "round"
+      },
+      {
+        "end": 92.04000091552734,
+        "start": 92.04000091552734,
+        "word": "roll"
+      },
+      {
+        "end": 92.04000091552734,
+        "start": 92.04000091552734,
+        "word": "permukaan"
+      },
+      {
+        "end": 92.04000091552734,
+        "start": 92.04000091552734,
+        "word": "ink"
+      },
+      {
+        "end": 92.04000091552734,
+        "start": 92.04000091552734,
+        "word": "nozzle"
+      },
+      {
+        "end": 92.04000091552734,
+        "start": 92.04000091552734,
+        "word": "dan"
+      },
+      {
+        "end": 92.04000091552734,
+        "start": 92.04000091552734,
+        "word": "area"
+      },
+      {
+        "end": 92.04000091552734,
+        "start": 92.04000091552734,
+        "word": "unit"
+      },
+      {
+        "end": 92.04000091552734,
+        "start": 92.04000091552734,
+        "word": "printer"
+      },
+      {
+        "end": 92.04000091552734,
+        "start": 92.04000091552734,
+        "word": "Gunakan"
+      },
+      {
+        "end": 92.04000091552734,
+        "start": 92.04000091552734,
+        "word": "lap"
+      },
+      {
+        "end": 92.05999755859375,
+        "start": 92.04000091552734,
+        "word": "yang"
+      },
+      {
+        "end": 92.05999755859375,
+        "start": 92.05999755859375,
+        "word": "dibasahi"
+      },
+      {
+        "end": 92.05999755859375,
+        "start": 92.05999755859375,
+        "word": "dengan"
+      },
+      {
+        "end": 92.05999755859375,
+        "start": 92.05999755859375,
+        "word": "aqua"
+      },
+      {
+        "end": 92.05999755859375,
+        "start": 92.05999755859375,
+        "word": "demineral"
+      },
+      {
+        "end": 92.08000183105469,
+        "start": 92.05999755859375,
+        "word": "untuk"
+      },
+      {
+        "end": 92.08000183105469,
+        "start": 92.08000183105469,
+        "word": "memesihkan"
+      },
+      {
+        "end": 92.08000183105469,
+        "start": 92.08000183105469,
+        "word": "round"
+      },
+      {
+        "end": 92.08000183105469,
+        "start": 92.08000183105469,
+        "word": "roll"
+      },
+      {
+        "end": 92.08000183105469,
+        "start": 92.08000183105469,
+        "word": "permukaan"
+      },
+      {
+        "end": 92.08000183105469,
+        "start": 92.08000183105469,
+        "word": "ink"
+      },
+      {
+        "end": 92.08000183105469,
+        "start": 92.08000183105469,
+        "word": "nozzle"
+      },
+      {
+        "end": 92.08000183105469,
+        "start": 92.08000183105469,
+        "word": "dan"
+      },
+      {
+        "end": 92.08000183105469,
+        "start": 92.08000183105469,
+        "word": "area"
+      },
+      {
+        "end": 92.08000183105469,
+        "start": 92.08000183105469,
+        "word": "unit"
+      },
+      {
+        "end": 92.08000183105469,
+        "start": 92.08000183105469,
+        "word": "printer"
+      },
+      {
+        "end": 93.80000305175781,
+        "start": 93.80000305175781,
+        "word": "Gunakan"
+      },
+      {
+        "end": 93.80000305175781,
+        "start": 93.80000305175781,
+        "word": "lap"
+      },
+      {
+        "end": 93.80000305175781,
+        "start": 93.80000305175781,
+        "word": "yang"
+      },
+      {
+        "end": 93.80000305175781,
+        "start": 93.80000305175781,
+        "word": "dibasahi"
+      },
+      {
+        "end": 93.80000305175781,
+        "start": 93.80000305175781,
+        "word": "dengan"
+      },
+      {
+        "end": 93.80000305175781,
+        "start": 93.80000305175781,
+        "word": "aqua"
+      },
+      {
+        "end": 93.80000305175781,
+        "start": 93.80000305175781,
+        "word": "demineral"
+      },
+      {
+        "end": 98.04000091552734,
+        "start": 93.80000305175781,
+        "word": "untuk"
+      },
+      {
+        "end": 98.04000091552734,
+        "start": 98.04000091552734,
+        "word": "memesihkan"
+      },
+      {
+        "end": 98.04000091552734,
+        "start": 98.04000091552734,
+        "word": "round"
+      },
+      {
+        "end": 98.04000091552734,
+        "start": 98.04000091552734,
+        "word": "roll"
+      },
+      {
+        "end": 98.13999938964844,
+        "start": 98.04000091552734,
+        "word": "permukaan"
+      },
+      {
+        "end": 98.13999938964844,
+        "start": 98.13999938964844,
+        "word": "ink"
+      },
+      {
+        "end": 98.13999938964844,
+        "start": 98.13999938964844,
+        "word": "nozzle"
+      },
+      {
+        "end": 98.13999938964844,
+        "start": 98.13999938964844,
+        "word": "dan"
+      },
+      {
+        "end": 98.13999938964844,
+        "start": 98.13999938964844,
+        "word": "area"
+      },
+      {
+        "end": 98.13999938964844,
+        "start": 98.13999938964844,
+        "word": "unit"
+      },
+      {
+        "end": 98.16000366210938,
+        "start": 98.13999938964844,
+        "word": "printer"
+      },
+      {
+        "end": 100.5199966430664,
+        "start": 100.5199966430664,
+        "word": "Gunakan"
+      },
+      {
+        "end": 101.18000030517578,
+        "start": 100.5199966430664,
+        "word": "lap"
+      },
+      {
+        "end": 102.30000305175781,
+        "start": 101.18000030517578,
+        "word": "yang"
+      },
+      {
+        "end": 102.30000305175781,
+        "start": 102.30000305175781,
+        "word": "dibasahi"
+      },
+      {
+        "end": 102.30000305175781,
+        "start": 102.30000305175781,
+        "word": "dengan"
+      },
+      {
+        "end": 102.30000305175781,
+        "start": 102.30000305175781,
+        "word": "aqua"
+      },
+      {
+        "end": 102.30000305175781,
+        "start": 102.30000305175781,
+        "word": "demineral"
+      },
+      {
+        "end": 102.55999755859375,
+        "start": 102.30000305175781,
+        "word": "untuk"
+      },
+      {
+        "end": 103.12000274658203,
+        "start": 102.55999755859375,
+        "word": "memesihkan"
+      },
+      {
+        "end": 107.33999633789062,
+        "start": 103.12000274658203,
+        "word": "round"
+      },
+      {
+        "end": 107.36000061035156,
+        "start": 107.33999633789062,
+        "word": "roll"
+      },
+      {
+        "end": 107.45999908447266,
+        "start": 107.36000061035156,
+        "word": "permukaan"
+      },
+      {
+        "end": 107.45999908447266,
+        "start": 107.45999908447266,
+        "word": "ink"
+      },
+      {
+        "end": 107.45999908447266,
+        "start": 107.45999908447266,
+        "word": "nozzle"
+      },
+      {
+        "end": 107.45999908447266,
+        "start": 107.45999908447266,
+        "word": "dan"
+      },
+      {
+        "end": 107.45999908447266,
+        "start": 107.45999908447266,
+        "word": "area"
+      },
+      {
+        "end": 107.45999908447266,
+        "start": 107.45999908447266,
+        "word": "unit"
+      },
+      {
+        "end": 107.4800033569336,
+        "start": 107.45999908447266,
+        "word": "printer"
+      },
+      {
+        "end": 112.4800033569336,
+        "start": 111.9000015258789,
+        "word": "Pasang"
+      },
+      {
+        "end": 112.81999969482422,
+        "start": 112.4800033569336,
+        "word": "kembali"
+      },
+      {
+        "end": 113.26000213623047,
+        "start": 112.81999969482422,
+        "word": "semua"
+      },
+      {
+        "end": 113.4000015258789,
+        "start": 113.26000213623047,
+        "word": "round"
+      },
+      {
+        "end": 113.66000366210938,
+        "start": 113.4000015258789,
+        "word": "roll"
+      },
+      {
+        "end": 113.80000305175781,
+        "start": 113.66000366210938,
+        "word": "print"
+      },
+      {
+        "end": 113.95999908447266,
+        "start": 113.80000305175781,
+        "word": "yang"
+      },
+      {
+        "end": 114.27999877929688,
+        "start": 113.95999908447266,
+        "word": "sudah"
+      },
+      {
+        "end": 114.54000091552734,
+        "start": 114.27999877929688,
+        "word": "bersih"
+      },
+      {
+        "end": 161.74000549316406,
+        "start": 161.0399932861328,
+        "word": "Tutup"
+      },
+      {
+        "end": 162.10000610351562,
+        "start": 161.74000549316406,
+        "word": "kembali"
+      },
+      {
+        "end": 162.44000244140625,
+        "start": 162.10000610351562,
+        "word": "printer"
+      },
+      {
+        "end": 162.86000061035156,
+        "start": 162.44000244140625,
+        "word": "cover"
+      },
+      {
+        "end": 163.16000366210938,
+        "start": 162.86000061035156,
+        "word": "dan"
+      },
+      {
+        "end": 163.44000244140625,
+        "start": 163.16000366210938,
+        "word": "mesin"
+      },
+      {
+        "end": 163.74000549316406,
+        "start": 163.44000244140625,
+        "word": "siap"
+      },
+      {
+        "end": 164.36000061035156,
+        "start": 163.74000549316406,
+        "word": "dijalankan"
+      },
+      {
+        "end": 164.74000549316406,
+        "start": 164.36000061035156,
+        "word": "kembali"
+      },
+      {
+        "end": 173.27999877929688,
+        "start": 173.1999969482422,
+        "word": "Terima"
+      },
+      {
+        "end": 173.3000030517578,
+        "start": 173.27999877929688,
+        "word": "kasih"
+      },
+      {
+        "end": 173.33999633789062,
+        "start": 173.3000030517578,
+        "word": "telah"
+      },
+      {
+        "end": 173.3800048828125,
+        "start": 173.33999633789062,
+        "word": "menonton"
+      }
+    ],
+    "task": "transcribe"
+  }
+}

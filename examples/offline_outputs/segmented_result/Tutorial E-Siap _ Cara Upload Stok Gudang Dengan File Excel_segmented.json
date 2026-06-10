@@ -1,0 +1,65 @@
+{
+  "video_name": "Tutorial E-Siap _ Cara Upload Stok Gudang Dengan File Excel",
+  "details": [
+    {
+      "segment_id": 1,
+      "start_time": "00:00:02.100",
+      "end_time": "00:00:09.580",
+      "speech_content": "Sekarang kita akan membahas tentang bagaimana proses mengupload data stok awal dengan menggunakan file Excel"
+    },
+    {
+      "segment_id": 2,
+      "start_time": "00:00:11.320",
+      "end_time": "00:00:17.170",
+      "speech_content": "Silahkan masuk ke menu master kemudian di sana ada pilihan import stok dari Excel"
+    },
+    {
+      "segment_id": 3,
+      "start_time": "00:00:22.320",
+      "end_time": "00:00:25.660",
+      "speech_content": "Lalu kita pilih download template di sini"
+    },
+    {
+      "segment_id": 4,
+      "start_time": "00:00:28.860",
+      "end_time": "00:00:36.900",
+      "speech_content": "Kemudian setelah file selesai didownload kemudian kita buka file yang sudah kita download tadi"
+    },
+    {
+      "segment_id": 5,
+      "start_time": "00:00:37.880",
+      "end_time": "00:00:48.420",
+      "speech_content": "Kemudian di sini ada kolom kolom yang perlu diisi Jadi kalau misalkan kita sudah punya data silahkan tinggal di copy paste menyesuaikan kolom yang ada"
+    },
+    {
+      "segment_id": 6,
+      "start_time": "00:00:51.120",
+      "end_time": "00:00:57.180",
+      "speech_content": "Untuk nama lain dan rak itu boleh dikosongkan Dan kolom harga beli dan harga jual dipastikan"
+    },
+    {
+      "segment_id": 7,
+      "start_time": "00:00:58.520",
+      "end_time": "00:01:11.540",
+      "speech_content": "Jangan ada tanda titik atau simbol rupiah Jika misalkan masih ada maka silahkan masuk ke menu home dan kita gunakan format general sehingga bentuk angkanya menjadi seperti ini"
+    },
+    {
+      "segment_id": 8,
+      "start_time": "00:01:12.880",
+      "end_time": "00:01:15.280",
+      "speech_content": "Nah jika sudah silahkan klik tombol simpan"
+    },
+    {
+      "segment_id": 9,
+      "start_time": "00:01:17.720",
+      "end_time": "00:01:20.780",
+      "speech_content": "Selanjutnya kita kembali ke menu upload data"
+    },
+    {
+      "segment_id": 10,
+      "start_time": "00:01:22.040",
+      "end_time": "00:01:35.720",
+      "speech_content": "Di sini ada dua pilihan replace atau tambah stok Jadi kalau misalkan kita pilih yang replace maka data stok yang sudah ada di sistem itu akan dihapus dan akan diganti dengan jumlah stok yang ada di Excel yang akan kita upload"
+    }
+  ]
+}

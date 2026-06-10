@@ -1,0 +1,89 @@
+{
+  "video_name": "Tutorial E-Siap _ Direct Sales - Penjualan Suku Cadang",
+  "details": [
+    {
+      "segment_id": 1,
+      "start_time": "00:00:02.260",
+      "end_time": "00:00:08.780",
+      "speech_content": "Kali ini kita akan menjelaskan tentang proses penjualan suku cadang secara langsung atau direct sales"
+    },
+    {
+      "segment_id": 2,
+      "start_time": "00:00:09.440",
+      "end_time": "00:00:15.100",
+      "speech_content": "kata lain konsumen membeli suku cadang atau aksesoris kemudian langsung dibawa pulang"
+    },
+    {
+      "segment_id": 3,
+      "start_time": "00:00:17.800",
+      "end_time": "00:00:21.920",
+      "speech_content": "Kita bisa masuk ke menu suku cadang kemudian pilih pengeluaran retail"
+    },
+    {
+      "segment_id": 4,
+      "start_time": "00:00:27.460",
+      "end_time": "00:00:40.380",
+      "speech_content": "Kemudian pada saat ada konsumen yang datang bertanya terkait dengan suku cadang admin bisa mengetikkan kode suku cadang atau nama suku cadang yang dicari di sini Kemudian memastikan ketersediaan stok"
+    },
+    {
+      "segment_id": 5,
+      "start_time": "00:00:40.840",
+      "end_time": "00:00:49.660",
+      "speech_content": "ada dan harga jual Pada saat kita sampaikan ke konsumen dan konsumen setuju dengan harga yang kita tawarkan"
+    },
+    {
+      "segment_id": 6,
+      "start_time": "00:00:50.420",
+      "end_time": "00:00:56.620",
+      "speech_content": "kemudian kita bisa menanyakan apakah suku cadang tersebut ingin dipasang sekalian di bengkel atau langsung dibawa pulang"
+    },
+    {
+      "segment_id": 7,
+      "start_time": "00:00:57.760",
+      "end_time": "00:01:04.060",
+      "speech_content": "Jika konsumen menginginkan suku cadang tersebut dipasang di bengkel maka proses cukup sampai di sini"
+    },
+    {
+      "segment_id": 8,
+      "start_time": "00:01:04.420",
+      "end_time": "00:01:15.820",
+      "speech_content": "kemudian kita bisa melanjutkan ke proses penerimaan servis Namun jika konsumen hanya ingin membeli suku cadang tersebut dan langsung dibawa pulang"
+    },
+    {
+      "segment_id": 9,
+      "start_time": "00:01:16.460",
+      "end_time": "00:01:32.720",
+      "speech_content": "maka proses dilanjutkan dengan klik tombol tambah Kemudian kita pilih jenis transaksinya direct sales Kemudian di sini bisa kita ketikkan nama konsumennya atau nama perusahaan juga bisa"
+    },
+    {
+      "segment_id": 10,
+      "start_time": "00:01:33.000",
+      "end_time": "00:01:41.720",
+      "speech_content": "Setelah itu kita klik dulu tombol simpan Setelah nomor"
+    },
+    {
+      "segment_id": 11,
+      "start_time": "00:01:42.520",
+      "end_time": "00:02:00.080",
+      "speech_content": "maka kita pilih atau kita klik suku cadang yang kita cari tadi Kemudian bisa dipilih jenis pembayarannya akan dilakukan apakah tunai atkes atau kredit Setelah lakukan pembayaran tunai"
+    },
+    {
+      "segment_id": 12,
+      "start_time": "00:02:03.040",
+      "end_time": "00:02:06.060",
+      "speech_content": "dibeli kemudian bisa memberikan diskon"
+    },
+    {
+      "segment_id": 13,
+      "start_time": "00:02:07.260",
+      "end_time": "00:02:12.200",
+      "speech_content": "kemudian klik tombol simpan"
+    },
+    {
+      "segment_id": 14,
+      "start_time": "00:02:14.680",
+      "end_time": "00:02:23.940",
+      "speech_content": "suku cadang yang ingin dibeli lagi oleh konsumen kita bisa kembali mengetikkan suku cadang yang Kemudian kita pilih"
+    }
+  ]
+}

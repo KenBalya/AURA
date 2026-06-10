@@ -1,0 +1,107 @@
+{
+  "video_name": "Tutorial E-Siap _ Penerimaan Stok Gudang",
+  "details": [
+    {
+      "segment_id": 1,
+      "start_time": "00:00:01.980",
+      "end_time": "00:00:09.440",
+      "speech_content": "Berikut ini kita akan menjelaskan tentang proses penerimaan suku cadang atau pembelian suku cadang"
+    },
+    {
+      "segment_id": 2,
+      "start_time": "00:00:10.880",
+      "end_time": "00:00:15.940",
+      "speech_content": "Silakan masuk ke menu suku cadang kemudian pilih menu penerimaan stok gudang"
+    },
+    {
+      "segment_id": 3,
+      "start_time": "00:00:20.740",
+      "end_time": "00:00:22.020",
+      "speech_content": "Selanjutnya kita klik tombol tambah"
+    },
+    {
+      "segment_id": 4,
+      "start_time": "00:00:23.260",
+      "end_time": "00:00:27.860",
+      "speech_content": "kemudian kita masukkan nomor faktur atau nota pembelian dari supplier"
+    },
+    {
+      "segment_id": 5,
+      "start_time": "00:00:28.860",
+      "end_time": "00:00:31.040",
+      "speech_content": "Kemudian juga nomor surat jalan"
+    },
+    {
+      "segment_id": 6,
+      "start_time": "00:00:33.160",
+      "end_time": "00:00:35.400",
+      "speech_content": "Kemudian kita pilih kode supplier"
+    },
+    {
+      "segment_id": 7,
+      "start_time": "00:00:39.080",
+      "end_time": "00:00:41.340",
+      "speech_content": "Selanjutnya kita pastikan tanggal faktur sesuai"
+    },
+    {
+      "segment_id": 8,
+      "start_time": "00:00:43.720",
+      "end_time": "00:00:52.500",
+      "speech_content": "Lalu kita pilih jenis pembelian kita apakah kita pembeliannya tunai atau kita pembeliannya secara kredit"
+    },
+    {
+      "segment_id": 9,
+      "start_time": "00:00:52.500",
+      "end_time": "00:01:02.120",
+      "speech_content": "Jadi kalau misalkan kredit maka Anda bisa memilih tipe pembelian reguler kemudian dilanjutkan dengan pemilihan tanggal jatuh temponya kapan"
+    },
+    {
+      "segment_id": 10,
+      "start_time": "00:01:03.340",
+      "end_time": "00:01:24.390",
+      "speech_content": "Pada contoh kali ini kita gunakan dulu pembelian cash Jadi bedanya antara pembelian cash dengan kredit adalah nantinya ini akan berdampak pada proses di keuangan Jadi kalau misalkan kita pilihnya kredit atau reguler tadi maka secara otomatis di dalam proses keuangan akan ada pencatatan hutang supplier"
+    },
+    {
+      "segment_id": 11,
+      "start_time": "00:01:26.120",
+      "end_time": "00:01:29.420",
+      "speech_content": "Sekarang kalau sudah sampai di sini kita klik tombol simpan"
+    },
+    {
+      "segment_id": 12,
+      "start_time": "00:01:37.920",
+      "end_time": "00:01:50.200",
+      "speech_content": "bisa memasukkan kode suku cadang atau nama suku cadang sesuai dengan nota pembelian kita Kemudian kita pilih Setelah itu kita"
+    },
+    {
+      "segment_id": 13,
+      "start_time": "00:01:50.200",
+      "end_time": "00:01:54.780",
+      "speech_content": "masukkan harga pembelian sesuai dengan nota"
+    },
+    {
+      "segment_id": 14,
+      "start_time": "00:01:58.240",
+      "end_time": "00:02:01.760",
+      "speech_content": "pembelian kita Kemudian kita pastikan jika"
+    },
+    {
+      "segment_id": 15,
+      "start_time": "00:02:06.960",
+      "end_time": "00:02:18.440",
+      "speech_content": "apakah dalam bentuk persentase atau dalam nilai rupiah Kalau sudah kita Oke"
+    },
+    {
+      "segment_id": 16,
+      "start_time": "00:02:19.940",
+      "end_time": "00:02:28.600",
+      "speech_content": "cadang lain di dalam satu nota maka itu bisa langsung ditambahkan Jadi kita cari lagi suku cadangnya bisa ketik kode atau nama seperti tadi kemudian kita"
+    },
+    {
+      "segment_id": 17,
+      "start_time": "00:02:29.420",
+      "end_time": "00:02:36.480",
+      "speech_content": "Kemudian kita masukkan harga pembeliannya berapa di sini sesuai dengan nota"
+    }
+  ]
+}

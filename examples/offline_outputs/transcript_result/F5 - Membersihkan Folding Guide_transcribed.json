@@ -1,0 +1,900 @@
+{
+  "video_path": "video\\F5 - Membersihkan Folding Guide.mp4",
+  "model": "whisper-1",
+  "text": "Focke 550, membersihkan folding guide, pastikan mesin dalam keadaan off, buka guard mesin Focke 550, buka folding guide, bersihkan folding guide menggunakan lap yang dibasai dengan aqua demineral, gunakan scraper jika terdapat kerak lem yang susah dipersihkan, jika sudah bersih, tutup kembali folding guide pertama, buka folding guide kedua dengan menarik tuas, bersihkan juga folding guide kedua dengan cara yang sama, bersihkan folding guide kedua dengan cara yang sama, tarik tuas lalu dorong folding guide kedua untuk mengembalikan posisinya, tutupkan mesin Focke 550 kemudian mesin bisa dioperasikan kembali.",
+  "words": [
+    {
+      "word": "Focke",
+      "start": 4.980000019073486,
+      "end": 6.099999904632568
+    },
+    {
+      "word": "550",
+      "start": 6.099999904632568,
+      "end": 7.0
+    },
+    {
+      "word": "membersihkan",
+      "start": 7.760000228881836,
+      "end": 8.5
+    },
+    {
+      "word": "folding",
+      "start": 8.5,
+      "end": 8.880000114440918
+    },
+    {
+      "word": "guide",
+      "start": 8.880000114440918,
+      "end": 9.920000076293945
+    },
+    {
+      "word": "pastikan",
+      "start": 16.040000915527344,
+      "end": 16.700000762939453
+    },
+    {
+      "word": "mesin",
+      "start": 16.700000762939453,
+      "end": 17.15999984741211
+    },
+    {
+      "word": "dalam",
+      "start": 17.15999984741211,
+      "end": 17.579999923706055
+    },
+    {
+      "word": "keadaan",
+      "start": 17.579999923706055,
+      "end": 18.100000381469727
+    },
+    {
+      "word": "off",
+      "start": 18.100000381469727,
+      "end": 18.440000534057617
+    },
+    {
+      "word": "buka",
+      "start": 21.520000457763672,
+      "end": 21.579999923706055
+    },
+    {
+      "word": "guard",
+      "start": 21.579999923706055,
+      "end": 21.979999542236328
+    },
+    {
+      "word": "mesin",
+      "start": 21.979999542236328,
+      "end": 22.360000610351562
+    },
+    {
+      "word": "Focke",
+      "start": 22.360000610351562,
+      "end": 22.700000762939453
+    },
+    {
+      "word": "550",
+      "start": 22.700000762939453,
+      "end": 23.260000228881836
+    },
+    {
+      "word": "buka",
+      "start": 32.86000061035156,
+      "end": 33.91999816894531
+    },
+    {
+      "word": "folding",
+      "start": 33.91999816894531,
+      "end": 34.47999954223633
+    },
+    {
+      "word": "guide",
+      "start": 34.47999954223633,
+      "end": 35.29999923706055
+    },
+    {
+      "word": "bersihkan",
+      "start": 35.29999923706055,
+      "end": 38.97999954223633
+    },
+    {
+      "word": "folding",
+      "start": 38.97999954223633,
+      "end": 39.400001525878906
+    },
+    {
+      "word": "guide",
+      "start": 39.400001525878906,
+      "end": 39.63999938964844
+    },
+    {
+      "word": "menggunakan",
+      "start": 39.63999938964844,
+      "end": 40.29999923706055
+    },
+    {
+      "word": "lap",
+      "start": 40.29999923706055,
+      "end": 40.560001373291016
+    },
+    {
+      "word": "yang",
+      "start": 40.560001373291016,
+      "end": 40.959999084472656
+    },
+    {
+      "word": "dibasai",
+      "start": 40.959999084472656,
+      "end": 41.279998779296875
+    },
+    {
+      "word": "dengan",
+      "start": 41.279998779296875,
+      "end": 41.779998779296875
+    },
+    {
+      "word": "aqua",
+      "start": 41.779998779296875,
+      "end": 42.099998474121094
+    },
+    {
+      "word": "demineral",
+      "start": 42.099998474121094,
+      "end": 42.86000061035156
+    },
+    {
+      "word": "gunakan",
+      "start": 57.880001068115234,
+      "end": 58.91999816894531
+    },
+    {
+      "word": "scraper",
+      "start": 58.91999816894531,
+      "end": 59.459999084472656
+    },
+    {
+      "word": "jika",
+      "start": 59.459999084472656,
+      "end": 59.97999954223633
+    },
+    {
+      "word": "terdapat",
+      "start": 59.97999954223633,
+      "end": 60.5
+    },
+    {
+      "word": "kerak",
+      "start": 60.5,
+      "end": 60.84000015258789
+    },
+    {
+      "word": "lem",
+      "start": 60.84000015258789,
+      "end": 61.040000915527344
+    },
+    {
+      "word": "yang",
+      "start": 61.040000915527344,
+      "end": 61.36000061035156
+    },
+    {
+      "word": "susah",
+      "start": 61.36000061035156,
+      "end": 61.599998474121094
+    },
+    {
+      "word": "dipersihkan",
+      "start": 61.599998474121094,
+      "end": 62.86000061035156
+    },
+    {
+      "word": "jika",
+      "start": 69.04000091552734,
+      "end": 69.83999633789062
+    },
+    {
+      "word": "sudah",
+      "start": 69.83999633789062,
+      "end": 70.22000122070312
+    },
+    {
+      "word": "bersih",
+      "start": 70.22000122070312,
+      "end": 70.66000366210938
+    },
+    {
+      "word": "tutup",
+      "start": 71.05999755859375,
+      "end": 71.18000030517578
+    },
+    {
+      "word": "kembali",
+      "start": 71.18000030517578,
+      "end": 71.58000183105469
+    },
+    {
+      "word": "folding",
+      "start": 71.58000183105469,
+      "end": 71.94000244140625
+    },
+    {
+      "word": "guide",
+      "start": 71.94000244140625,
+      "end": 72.12000274658203
+    },
+    {
+      "word": "pertama",
+      "start": 72.12000274658203,
+      "end": 73.63999938964844
+    },
+    {
+      "word": "buka",
+      "start": 74.63999938964844,
+      "end": 75.0199966430664
+    },
+    {
+      "word": "folding",
+      "start": 75.0199966430664,
+      "end": 75.41999816894531
+    },
+    {
+      "word": "guide",
+      "start": 75.41999816894531,
+      "end": 75.5999984741211
+    },
+    {
+      "word": "kedua",
+      "start": 75.5999984741211,
+      "end": 76.19999694824219
+    },
+    {
+      "word": "dengan",
+      "start": 76.19999694824219,
+      "end": 76.63999938964844
+    },
+    {
+      "word": "menarik",
+      "start": 76.63999938964844,
+      "end": 77.05999755859375
+    },
+    {
+      "word": "tuas",
+      "start": 77.05999755859375,
+      "end": 77.5999984741211
+    },
+    {
+      "word": "bersihkan",
+      "start": 83.19999694824219,
+      "end": 83.55999755859375
+    },
+    {
+      "word": "juga",
+      "start": 83.55999755859375,
+      "end": 84.08000183105469
+    },
+    {
+      "word": "folding",
+      "start": 84.08000183105469,
+      "end": 84.19999694824219
+    },
+    {
+      "word": "guide",
+      "start": 84.19999694824219,
+      "end": 84.37999725341797
+    },
+    {
+      "word": "kedua",
+      "start": 84.37999725341797,
+      "end": 84.95999908447266
+    },
+    {
+      "word": "dengan",
+      "start": 84.95999908447266,
+      "end": 85.44000244140625
+    },
+    {
+      "word": "cara",
+      "start": 85.44000244140625,
+      "end": 85.63999938964844
+    },
+    {
+      "word": "yang",
+      "start": 85.63999938964844,
+      "end": 85.9000015258789
+    },
+    {
+      "word": "sama",
+      "start": 85.9000015258789,
+      "end": 86.19999694824219
+    },
+    {
+      "word": "bersihkan",
+      "start": 92.86000061035156,
+      "end": 92.86000061035156
+    },
+    {
+      "word": "folding",
+      "start": 92.86000061035156,
+      "end": 92.86000061035156
+    },
+    {
+      "word": "guide",
+      "start": 92.86000061035156,
+      "end": 92.86000061035156
+    },
+    {
+      "word": "kedua",
+      "start": 92.86000061035156,
+      "end": 93.05999755859375
+    },
+    {
+      "word": "dengan",
+      "start": 93.05999755859375,
+      "end": 93.33999633789062
+    },
+    {
+      "word": "cara",
+      "start": 93.33999633789062,
+      "end": 93.33999633789062
+    },
+    {
+      "word": "yang",
+      "start": 93.33999633789062,
+      "end": 97.13999938964844
+    },
+    {
+      "word": "sama",
+      "start": 97.13999938964844,
+      "end": 118.86000061035156
+    },
+    {
+      "word": "tarik",
+      "start": 118.86000061035156,
+      "end": 120.41999816894531
+    },
+    {
+      "word": "tuas",
+      "start": 120.41999816894531,
+      "end": 120.80000305175781
+    },
+    {
+      "word": "lalu",
+      "start": 120.80000305175781,
+      "end": 121.13999938964844
+    },
+    {
+      "word": "dorong",
+      "start": 121.13999938964844,
+      "end": 121.45999908447266
+    },
+    {
+      "word": "folding",
+      "start": 121.45999908447266,
+      "end": 121.83999633789062
+    },
+    {
+      "word": "guide",
+      "start": 121.83999633789062,
+      "end": 121.9800033569336
+    },
+    {
+      "word": "kedua",
+      "start": 121.9800033569336,
+      "end": 122.5
+    },
+    {
+      "word": "untuk",
+      "start": 122.5,
+      "end": 122.9800033569336
+    },
+    {
+      "word": "mengembalikan",
+      "start": 122.9800033569336,
+      "end": 123.5999984741211
+    },
+    {
+      "word": "posisinya",
+      "start": 123.5999984741211,
+      "end": 124.80000305175781
+    },
+    {
+      "word": "tutupkan",
+      "start": 127.5999984741211,
+      "end": 128.0399932861328
+    },
+    {
+      "word": "mesin",
+      "start": 128.0399932861328,
+      "end": 128.44000244140625
+    },
+    {
+      "word": "Focke",
+      "start": 128.44000244140625,
+      "end": 128.83999633789062
+    },
+    {
+      "word": "550",
+      "start": 128.83999633789062,
+      "end": 129.5
+    },
+    {
+      "word": "kemudian",
+      "start": 129.5,
+      "end": 130.32000732421875
+    },
+    {
+      "word": "mesin",
+      "start": 130.32000732421875,
+      "end": 130.60000610351562
+    },
+    {
+      "word": "bisa",
+      "start": 130.60000610351562,
+      "end": 130.94000244140625
+    },
+    {
+      "word": "dioperasikan",
+      "start": 130.94000244140625,
+      "end": 131.5800018310547
+    },
+    {
+      "word": "kembali",
+      "start": 131.5800018310547,
+      "end": 132.05999755859375
+    }
+  ],
+  "raw_result": {
+    "duration": 141.99000549316406,
+    "language": "indonesian",
+    "text": "Focke 550, membersihkan folding guide, pastikan mesin dalam keadaan off, buka guard mesin Focke 550, buka folding guide, bersihkan folding guide menggunakan lap yang dibasai dengan aqua demineral, gunakan scraper jika terdapat kerak lem yang susah dipersihkan, jika sudah bersih, tutup kembali folding guide pertama, buka folding guide kedua dengan menarik tuas, bersihkan juga folding guide kedua dengan cara yang sama, bersihkan folding guide kedua dengan cara yang sama, tarik tuas lalu dorong folding guide kedua untuk mengembalikan posisinya, tutupkan mesin Focke 550 kemudian mesin bisa dioperasikan kembali.",
+    "segments": null,
+    "usage": {
+      "seconds": 142.0,
+      "type": "duration"
+    },
+    "words": [
+      {
+        "end": 6.099999904632568,
+        "start": 4.980000019073486,
+        "word": "Focke"
+      },
+      {
+        "end": 7.0,
+        "start": 6.099999904632568,
+        "word": "550"
+      },
+      {
+        "end": 8.5,
+        "start": 7.760000228881836,
+        "word": "membersihkan"
+      },
+      {
+        "end": 8.880000114440918,
+        "start": 8.5,
+        "word": "folding"
+      },
+      {
+        "end": 9.920000076293945,
+        "start": 8.880000114440918,
+        "word": "guide"
+      },
+      {
+        "end": 16.700000762939453,
+        "start": 16.040000915527344,
+        "word": "pastikan"
+      },
+      {
+        "end": 17.15999984741211,
+        "start": 16.700000762939453,
+        "word": "mesin"
+      },
+      {
+        "end": 17.579999923706055,
+        "start": 17.15999984741211,
+        "word": "dalam"
+      },
+      {
+        "end": 18.100000381469727,
+        "start": 17.579999923706055,
+        "word": "keadaan"
+      },
+      {
+        "end": 18.440000534057617,
+        "start": 18.100000381469727,
+        "word": "off"
+      },
+      {
+        "end": 21.579999923706055,
+        "start": 21.520000457763672,
+        "word": "buka"
+      },
+      {
+        "end": 21.979999542236328,
+        "start": 21.579999923706055,
+        "word": "guard"
+      },
+      {
+        "end": 22.360000610351562,
+        "start": 21.979999542236328,
+        "word": "mesin"
+      },
+      {
+        "end": 22.700000762939453,
+        "start": 22.360000610351562,
+        "word": "Focke"
+      },
+      {
+        "end": 23.260000228881836,
+        "start": 22.700000762939453,
+        "word": "550"
+      },
+      {
+        "end": 33.91999816894531,
+        "start": 32.86000061035156,
+        "word": "buka"
+      },
+      {
+        "end": 34.47999954223633,
+        "start": 33.91999816894531,
+        "word": "folding"
+      },
+      {
+        "end": 35.29999923706055,
+        "start": 34.47999954223633,
+        "word": "guide"
+      },
+      {
+        "end": 38.97999954223633,
+        "start": 35.29999923706055,
+        "word": "bersihkan"
+      },
+      {
+        "end": 39.400001525878906,
+        "start": 38.97999954223633,
+        "word": "folding"
+      },
+      {
+        "end": 39.63999938964844,
+        "start": 39.400001525878906,
+        "word": "guide"
+      },
+      {
+        "end": 40.29999923706055,
+        "start": 39.63999938964844,
+        "word": "menggunakan"
+      },
+      {
+        "end": 40.560001373291016,
+        "start": 40.29999923706055,
+        "word": "lap"
+      },
+      {
+        "end": 40.959999084472656,
+        "start": 40.560001373291016,
+        "word": "yang"
+      },
+      {
+        "end": 41.279998779296875,
+        "start": 40.959999084472656,
+        "word": "dibasai"
+      },
+      {
+        "end": 41.779998779296875,
+        "start": 41.279998779296875,
+        "word": "dengan"
+      },
+      {
+        "end": 42.099998474121094,
+        "start": 41.779998779296875,
+        "word": "aqua"
+      },
+      {
+        "end": 42.86000061035156,
+        "start": 42.099998474121094,
+        "word": "demineral"
+      },
+      {
+        "end": 58.91999816894531,
+        "start": 57.880001068115234,
+        "word": "gunakan"
+      },
+      {
+        "end": 59.459999084472656,
+        "start": 58.91999816894531,
+        "word": "scraper"
+      },
+      {
+        "end": 59.97999954223633,
+        "start": 59.459999084472656,
+        "word": "jika"
+      },
+      {
+        "end": 60.5,
+        "start": 59.97999954223633,
+        "word": "terdapat"
+      },
+      {
+        "end": 60.84000015258789,
+        "start": 60.5,
+        "word": "kerak"
+      },
+      {
+        "end": 61.040000915527344,
+        "start": 60.84000015258789,
+        "word": "lem"
+      },
+      {
+        "end": 61.36000061035156,
+        "start": 61.040000915527344,
+        "word": "yang"
+      },
+      {
+        "end": 61.599998474121094,
+        "start": 61.36000061035156,
+        "word": "susah"
+      },
+      {
+        "end": 62.86000061035156,
+        "start": 61.599998474121094,
+        "word": "dipersihkan"
+      },
+      {
+        "end": 69.83999633789062,
+        "start": 69.04000091552734,
+        "word": "jika"
+      },
+      {
+        "end": 70.22000122070312,
+        "start": 69.83999633789062,
+        "word": "sudah"
+      },
+      {
+        "end": 70.66000366210938,
+        "start": 70.22000122070312,
+        "word": "bersih"
+      },
+      {
+        "end": 71.18000030517578,
+        "start": 71.05999755859375,
+        "word": "tutup"
+      },
+      {
+        "end": 71.58000183105469,
+        "start": 71.18000030517578,
+        "word": "kembali"
+      },
+      {
+        "end": 71.94000244140625,
+        "start": 71.58000183105469,
+        "word": "folding"
+      },
+      {
+        "end": 72.12000274658203,
+        "start": 71.94000244140625,
+        "word": "guide"
+      },
+      {
+        "end": 73.63999938964844,
+        "start": 72.12000274658203,
+        "word": "pertama"
+      },
+      {
+        "end": 75.0199966430664,
+        "start": 74.63999938964844,
+        "word": "buka"
+      },
+      {
+        "end": 75.41999816894531,
+        "start": 75.0199966430664,
+        "word": "folding"
+      },
+      {
+        "end": 75.5999984741211,
+        "start": 75.41999816894531,
+        "word": "guide"
+      },
+      {
+        "end": 76.19999694824219,
+        "start": 75.5999984741211,
+        "word": "kedua"
+      },
+      {
+        "end": 76.63999938964844,
+        "start": 76.19999694824219,
+        "word": "dengan"
+      },
+      {
+        "end": 77.05999755859375,
+        "start": 76.63999938964844,
+        "word": "menarik"
+      },
+      {
+        "end": 77.5999984741211,
+        "start": 77.05999755859375,
+        "word": "tuas"
+      },
+      {
+        "end": 83.55999755859375,
+        "start": 83.19999694824219,
+        "word": "bersihkan"
+      },
+      {
+        "end": 84.08000183105469,
+        "start": 83.55999755859375,
+        "word": "juga"
+      },
+      {
+        "end": 84.19999694824219,
+        "start": 84.08000183105469,
+        "word": "folding"
+      },
+      {
+        "end": 84.37999725341797,
+        "start": 84.19999694824219,
+        "word": "guide"
+      },
+      {
+        "end": 84.95999908447266,
+        "start": 84.37999725341797,
+        "word": "kedua"
+      },
+      {
+        "end": 85.44000244140625,
+        "start": 84.95999908447266,
+        "word": "dengan"
+      },
+      {
+        "end": 85.63999938964844,
+        "start": 85.44000244140625,
+        "word": "cara"
+      },
+      {
+        "end": 85.9000015258789,
+        "start": 85.63999938964844,
+        "word": "yang"
+      },
+      {
+        "end": 86.19999694824219,
+        "start": 85.9000015258789,
+        "word": "sama"
+      },
+      {
+        "end": 92.86000061035156,
+        "start": 92.86000061035156,
+        "word": "bersihkan"
+      },
+      {
+        "end": 92.86000061035156,
+        "start": 92.86000061035156,
+        "word": "folding"
+      },
+      {
+        "end": 92.86000061035156,
+        "start": 92.86000061035156,
+        "word": "guide"
+      },
+      {
+        "end": 93.05999755859375,
+        "start": 92.86000061035156,
+        "word": "kedua"
+      },
+      {
+        "end": 93.33999633789062,
+        "start": 93.05999755859375,
+        "word": "dengan"
+      },
+      {
+        "end": 93.33999633789062,
+        "start": 93.33999633789062,
+        "word": "cara"
+      },
+      {
+        "end": 97.13999938964844,
+        "start": 93.33999633789062,
+        "word": "yang"
+      },
+      {
+        "end": 118.86000061035156,
+        "start": 97.13999938964844,
+        "word": "sama"
+      },
+      {
+        "end": 120.41999816894531,
+        "start": 118.86000061035156,
+        "word": "tarik"
+      },
+      {
+        "end": 120.80000305175781,
+        "start": 120.41999816894531,
+        "word": "tuas"
+      },
+      {
+        "end": 121.13999938964844,
+        "start": 120.80000305175781,
+        "word": "lalu"
+      },
+      {
+        "end": 121.45999908447266,
+        "start": 121.13999938964844,
+        "word": "dorong"
+      },
+      {
+        "end": 121.83999633789062,
+        "start": 121.45999908447266,
+        "word": "folding"
+      },
+      {
+        "end": 121.9800033569336,
+        "start": 121.83999633789062,
+        "word": "guide"
+      },
+      {
+        "end": 122.5,
+        "start": 121.9800033569336,
+        "word": "kedua"
+      },
+      {
+        "end": 122.9800033569336,
+        "start": 122.5,
+        "word": "untuk"
+      },
+      {
+        "end": 123.5999984741211,
+        "start": 122.9800033569336,
+        "word": "mengembalikan"
+      },
+      {
+        "end": 124.80000305175781,
+        "start": 123.5999984741211,
+        "word": "posisinya"
+      },
+      {
+        "end": 128.0399932861328,
+        "start": 127.5999984741211,
+        "word": "tutupkan"
+      },
+      {
+        "end": 128.44000244140625,
+        "start": 128.0399932861328,
+        "word": "mesin"
+      },
+      {
+        "end": 128.83999633789062,
+        "start": 128.44000244140625,
+        "word": "Focke"
+      },
+      {
+        "end": 129.5,
+        "start": 128.83999633789062,
+        "word": "550"
+      },
+      {
+        "end": 130.32000732421875,
+        "start": 129.5,
+        "word": "kemudian"
+      },
+      {
+        "end": 130.60000610351562,
+        "start": 130.32000732421875,
+        "word": "mesin"
+      },
+      {
+        "end": 130.94000244140625,
+        "start": 130.60000610351562,
+        "word": "bisa"
+      },
+      {
+        "end": 131.5800018310547,
+        "start": 130.94000244140625,
+        "word": "dioperasikan"
+      },
+      {
+        "end": 132.05999755859375,
+        "start": 131.5800018310547,
+        "word": "kembali"
+      }
+    ],
+    "task": "transcribe"
+  }
+}

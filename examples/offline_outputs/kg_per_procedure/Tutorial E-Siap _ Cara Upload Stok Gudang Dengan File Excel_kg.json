@@ -1,0 +1,716 @@
+{
+  "schema_version": "0.2",
+  "cloud_id": "cloud:multi",
+  "clouds": [
+    {
+      "id": "cloud:e_siap_tutorial",
+      "type": "Cloud",
+      "props": {
+        "name": "E-Siap Tutorial",
+        "description": "Tutorials for the E-Siap application."
+      },
+      "procedures": [
+        {
+          "id": "proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel",
+          "type": "Procedure",
+          "props": {
+            "title": "Tutorial E-Siap _ Cara Upload Stok Gudang Dengan File Excel",
+            "summary": "Tutorial ini menjelaskan cara mengunggah data stok gudang menggunakan file Excel di aplikasi E-Siap. Prosesnya meliputi masuk ke menu master, memilih impor stok dari Excel, mengunduh template, mengisi data pada template Excel, memastikan format angka benar (tanpa titik atau simbol rupiah), menyimpan file, kembali ke menu upload data, dan memilih opsi replace atau tambah stok.",
+            "source_type": "video",
+            "video_index_in_file": null
+          },
+          "actions": [
+            {
+              "id": "act:buka_file_downloaded",
+              "type": "Action",
+              "props": {
+                "name": "buka_file_downloaded"
+              }
+            },
+            {
+              "id": "act:copy_paste_data",
+              "type": "Action",
+              "props": {
+                "name": "copy_paste_data"
+              }
+            },
+            {
+              "id": "act:download_template",
+              "type": "Action",
+              "props": {
+                "name": "download_template"
+              }
+            },
+            {
+              "id": "act:gunakan_format_general",
+              "type": "Action",
+              "props": {
+                "name": "gunakan_format_general"
+              }
+            },
+            {
+              "id": "act:isi_kolom_data",
+              "type": "Action",
+              "props": {
+                "name": "isi_kolom_data"
+              }
+            },
+            {
+              "id": "act:kembali_menu_upload_data",
+              "type": "Action",
+              "props": {
+                "name": "kembali_menu_upload_data"
+              }
+            },
+            {
+              "id": "act:kosongkan_kolom_opsional",
+              "type": "Action",
+              "props": {
+                "name": "kosongkan_kolom_opsional"
+              }
+            },
+            {
+              "id": "act:masuk_menu_master",
+              "type": "Action",
+              "props": {
+                "name": "masuk_menu_master"
+              }
+            },
+            {
+              "id": "act:pastikan_format_angka",
+              "type": "Action",
+              "props": {
+                "name": "pastikan_format_angka"
+              }
+            },
+            {
+              "id": "act:pilih_import_stok_excel",
+              "type": "Action",
+              "props": {
+                "name": "pilih_import_stok_excel"
+              }
+            },
+            {
+              "id": "act:pilih_opsi_upload",
+              "type": "Action",
+              "props": {
+                "name": "pilih_opsi_upload"
+              }
+            },
+            {
+              "id": "act:simpan_file",
+              "type": "Action",
+              "props": {
+                "name": "simpan_file"
+              }
+            }
+          ],
+          "entities": [
+            {
+              "id": "ent:data_stok",
+              "type": "Entity",
+              "props": {
+                "name": "Data Stok",
+                "canonical": "data_stok",
+                "entity_class": "data"
+              }
+            },
+            {
+              "id": "ent:file_excel",
+              "type": "Entity",
+              "props": {
+                "name": "File Excel",
+                "canonical": "file_excel",
+                "entity_class": "dokumen"
+              }
+            },
+            {
+              "id": "ent:format_general",
+              "type": "Entity",
+              "props": {
+                "name": "Format General",
+                "canonical": "format_general",
+                "entity_class": "format_angka"
+              }
+            },
+            {
+              "id": "ent:harga_beli",
+              "type": "Entity",
+              "props": {
+                "name": "Harga Beli",
+                "canonical": "harga_beli",
+                "entity_class": "kolom_data"
+              }
+            },
+            {
+              "id": "ent:harga_jual",
+              "type": "Entity",
+              "props": {
+                "name": "Harga Jual",
+                "canonical": "harga_jual",
+                "entity_class": "kolom_data"
+              }
+            },
+            {
+              "id": "ent:import_stok_dari_excel",
+              "type": "Entity",
+              "props": {
+                "name": "Import Stok dari Excel",
+                "canonical": "import_stok_dari_excel",
+                "entity_class": "fitur"
+              }
+            },
+            {
+              "id": "ent:kolom",
+              "type": "Entity",
+              "props": {
+                "name": "Kolom",
+                "canonical": "kolom",
+                "entity_class": "elemen_ui"
+              }
+            },
+            {
+              "id": "ent:menu_home",
+              "type": "Entity",
+              "props": {
+                "name": "Menu Home",
+                "canonical": "menu_home",
+                "entity_class": "menu"
+              }
+            },
+            {
+              "id": "ent:menu_master",
+              "type": "Entity",
+              "props": {
+                "name": "Menu Master",
+                "canonical": "menu_master",
+                "entity_class": "menu"
+              }
+            },
+            {
+              "id": "ent:menu_upload_data",
+              "type": "Entity",
+              "props": {
+                "name": "Menu Upload Data",
+                "canonical": "menu_upload_data",
+                "entity_class": "menu"
+              }
+            },
+            {
+              "id": "ent:nama_lain",
+              "type": "Entity",
+              "props": {
+                "name": "Nama lain",
+                "canonical": "nama_lain",
+                "entity_class": "kolom_data"
+              }
+            },
+            {
+              "id": "ent:rak",
+              "type": "Entity",
+              "props": {
+                "name": "Rak",
+                "canonical": "rak",
+                "entity_class": "kolom_data"
+              }
+            },
+            {
+              "id": "ent:replace",
+              "type": "Entity",
+              "props": {
+                "name": "Replace",
+                "canonical": "replace",
+                "entity_class": "opsi_upload"
+              }
+            },
+            {
+              "id": "ent:simbol_rupiah",
+              "type": "Entity",
+              "props": {
+                "name": "Simbol Rupiah",
+                "canonical": "simbol_rupiah",
+                "entity_class": "simbol"
+              }
+            },
+            {
+              "id": "ent:sistem",
+              "type": "Entity",
+              "props": {
+                "name": "Sistem",
+                "canonical": "sistem",
+                "entity_class": "sistem"
+              }
+            },
+            {
+              "id": "ent:tambah_stok",
+              "type": "Entity",
+              "props": {
+                "name": "Tambah Stok",
+                "canonical": "tambah_stok",
+                "entity_class": "opsi_upload"
+              }
+            },
+            {
+              "id": "ent:tanda_titik",
+              "type": "Entity",
+              "props": {
+                "name": "Tanda Titik",
+                "canonical": "tanda_titik",
+                "entity_class": "simbol"
+              }
+            },
+            {
+              "id": "ent:template",
+              "type": "Entity",
+              "props": {
+                "name": "Template",
+                "canonical": "template",
+                "entity_class": "dokumen"
+              }
+            },
+            {
+              "id": "ent:tombol_simpan",
+              "type": "Entity",
+              "props": {
+                "name": "Tombol Simpan",
+                "canonical": "tombol_simpan",
+                "entity_class": "tombol"
+              }
+            }
+          ],
+          "timeline": [
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:1",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:02.100",
+                  "end_time": "00:00:09.580",
+                  "segment_id_local": 1,
+                  "caption": "",
+                  "speech": "Sekarang kita akan membahas tentang bagaimana proses mengupload data stok awal dengan menggunakan file Excel"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:00",
+                "type": "Step",
+                "props": {
+                  "idx": 0,
+                  "label": "Membahas proses mengupload data stok awal menggunakan file Excel."
+                },
+                "action_bindings": [],
+                "entity_bindings": [
+                  {
+                    "id": "ent:data_stok",
+                    "edge_props": {
+                      "role": "data_target"
+                    }
+                  },
+                  {
+                    "id": "ent:file_excel",
+                    "edge_props": {
+                      "role": "metode_upload"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:2",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:11.320",
+                  "end_time": "00:00:17.170",
+                  "segment_id_local": 2,
+                  "caption": "",
+                  "speech": "Silahkan masuk ke menu master kemudian di sana ada pilihan import stok dari Excel"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:01",
+                "type": "Step",
+                "props": {
+                  "idx": 1,
+                  "label": "Masuk ke menu master dan pilih fitur import stok dari Excel."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:masuk_menu_master",
+                    "edge_props": {}
+                  },
+                  {
+                    "id": "act:pilih_import_stok_excel",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:menu_master",
+                    "edge_props": {
+                      "role": "menu_navigasi"
+                    }
+                  },
+                  {
+                    "id": "ent:import_stok_dari_excel",
+                    "edge_props": {
+                      "role": "fitur_dipilih"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:3",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:22.320",
+                  "end_time": "00:00:25.660",
+                  "segment_id_local": 3,
+                  "caption": "",
+                  "speech": "Lalu kita pilih download template di sini"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:02",
+                "type": "Step",
+                "props": {
+                  "idx": 2,
+                  "label": "Pilih untuk mengunduh template."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:download_template",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:template",
+                    "edge_props": {
+                      "role": "dokumen_diunduh"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:4",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:28.860",
+                  "end_time": "00:00:36.900",
+                  "segment_id_local": 4,
+                  "caption": "",
+                  "speech": "Kemudian setelah file selesai didownload kemudian kita buka file yang sudah kita download tadi"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:03",
+                "type": "Step",
+                "props": {
+                  "idx": 3,
+                  "label": "Buka file template yang sudah diunduh."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:buka_file_downloaded",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:file_excel",
+                    "edge_props": {
+                      "role": "file_dibuka"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:5",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:37.880",
+                  "end_time": "00:00:48.420",
+                  "segment_id_local": 5,
+                  "caption": "",
+                  "speech": "Kemudian di sini ada kolom kolom yang perlu diisi Jadi kalau misalkan kita sudah punya data silahkan tinggal di copy paste menyesuaikan kolom yang ada"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:04",
+                "type": "Step",
+                "props": {
+                  "idx": 4,
+                  "label": "Isi kolom-kolom yang diperlukan atau salin tempel data yang sudah ada."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:isi_kolom_data",
+                    "edge_props": {}
+                  },
+                  {
+                    "id": "act:copy_paste_data",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:kolom",
+                    "edge_props": {
+                      "role": "elemen_diisi"
+                    }
+                  },
+                  {
+                    "id": "ent:data_stok",
+                    "edge_props": {
+                      "role": "data_sumber"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:6",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:51.120",
+                  "end_time": "00:00:57.180",
+                  "segment_id_local": 6,
+                  "caption": "",
+                  "speech": "Untuk nama lain dan rak itu boleh dikosongkan Dan kolom harga beli dan harga jual dipastikan"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:05",
+                "type": "Step",
+                "props": {
+                  "idx": 5,
+                  "label": "Kolom nama lain dan rak boleh dikosongkan, pastikan kolom harga beli dan harga jual."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:kosongkan_kolom_opsional",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:nama_lain",
+                    "edge_props": {
+                      "role": "kolom_opsional"
+                    }
+                  },
+                  {
+                    "id": "ent:rak",
+                    "edge_props": {
+                      "role": "kolom_opsional"
+                    }
+                  },
+                  {
+                    "id": "ent:harga_beli",
+                    "edge_props": {
+                      "role": "kolom_dipastikan"
+                    }
+                  },
+                  {
+                    "id": "ent:harga_jual",
+                    "edge_props": {
+                      "role": "kolom_dipastikan"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:7",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:58.520",
+                  "end_time": "00:01:11.540",
+                  "segment_id_local": 7,
+                  "caption": "",
+                  "speech": "Jangan ada tanda titik atau simbol rupiah Jika misalkan masih ada maka silahkan masuk ke menu home dan kita gunakan format general sehingga bentuk angkanya menjadi seperti ini"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:06",
+                "type": "Step",
+                "props": {
+                  "idx": 6,
+                  "label": "Pastikan tidak ada tanda titik atau simbol rupiah, gunakan format general jika perlu."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:pastikan_format_angka",
+                    "edge_props": {}
+                  },
+                  {
+                    "id": "act:gunakan_format_general",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:tanda_titik",
+                    "edge_props": {
+                      "role": "simbol_dihindari"
+                    }
+                  },
+                  {
+                    "id": "ent:simbol_rupiah",
+                    "edge_props": {
+                      "role": "simbol_dihindari"
+                    }
+                  },
+                  {
+                    "id": "ent:menu_home",
+                    "edge_props": {
+                      "role": "menu_navigasi"
+                    }
+                  },
+                  {
+                    "id": "ent:format_general",
+                    "edge_props": {
+                      "role": "format_dipilih"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:8",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:01:12.880",
+                  "end_time": "00:01:15.280",
+                  "segment_id_local": 8,
+                  "caption": "",
+                  "speech": "Nah jika sudah silahkan klik tombol simpan"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:07",
+                "type": "Step",
+                "props": {
+                  "idx": 7,
+                  "label": "Klik tombol simpan."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:simpan_file",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:tombol_simpan",
+                    "edge_props": {
+                      "role": "tombol_diklik"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:9",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:01:17.720",
+                  "end_time": "00:01:20.780",
+                  "segment_id_local": 9,
+                  "caption": "",
+                  "speech": "Selanjutnya kita kembali ke menu upload data"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:08",
+                "type": "Step",
+                "props": {
+                  "idx": 8,
+                  "label": "Kembali ke menu upload data."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:kembali_menu_upload_data",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:menu_upload_data",
+                    "edge_props": {
+                      "role": "menu_navigasi"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:10",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:01:22.040",
+                  "end_time": "00:01:35.720",
+                  "segment_id_local": 10,
+                  "caption": "",
+                  "speech": "Di sini ada dua pilihan replace atau tambah stok Jadi kalau misalkan kita pilih yang replace maka data stok yang sudah ada di sistem itu akan dihapus dan akan diganti dengan jumlah stok yang ada di Excel yang akan kita upload"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:09",
+                "type": "Step",
+                "props": {
+                  "idx": 9,
+                  "label": "Pilih opsi upload: replace (menghapus data lama dan mengganti dengan data baru) atau tambah stok."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:pilih_opsi_upload",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:replace",
+                    "edge_props": {
+                      "role": "opsi_upload_dipilih"
+                    }
+                  },
+                  {
+                    "id": "ent:tambah_stok",
+                    "edge_props": {
+                      "role": "opsi_upload_dipilih"
+                    }
+                  },
+                  {
+                    "id": "ent:sistem",
+                    "edge_props": {
+                      "role": "sistem_terkait"
+                    }
+                  },
+                  {
+                    "id": "ent:file_excel",
+                    "edge_props": {
+                      "role": "file_sumber_upload"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

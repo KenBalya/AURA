@@ -1,0 +1,952 @@
+{
+  "schema_version": "0.2",
+  "cloud_id": "cloud:multi",
+  "clouds": [
+    {
+      "id": "cloud:e_siap_tutorial",
+      "type": "Cloud",
+      "props": {
+        "name": "E-Siap Tutorial",
+        "description": "Tutorials for the E-Siap application."
+      },
+      "procedures": [
+        {
+          "id": "proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang",
+          "type": "Procedure",
+          "props": {
+            "title": "Tutorial E-Siap _ Direct Sales - Penjualan Suku Cadang",
+            "summary": "This tutorial explains the direct sales process for spare parts in the E-Siap application. It covers entering the spare parts menu, selecting retail expenses, searching for spare parts by code or name, checking stock availability and price, and then proceeding with either installation at the workshop or direct takeaway by the customer. For direct takeaway, the process involves adding a new transaction, selecting 'direct sales', entering customer details, saving, selecting the spare part, choosing the payment method (cash, bank transfer, or credit), applying discounts if any, and finally saving the transaction.",
+            "source_type": "video",
+            "video_index_in_file": null
+          },
+          "actions": [
+            {
+              "id": "act:berikan_diskon",
+              "type": "Action",
+              "props": {
+                "name": "berikan_diskon"
+              }
+            },
+            {
+              "id": "act:ketik_kode_atau_nama_suku_cadang",
+              "type": "Action",
+              "props": {
+                "name": "ketik_kode_atau_nama_suku_cadang"
+              }
+            },
+            {
+              "id": "act:ketik_nama_konsumen",
+              "type": "Action",
+              "props": {
+                "name": "ketik_nama_konsumen"
+              }
+            },
+            {
+              "id": "act:klik_tombol_simpan",
+              "type": "Action",
+              "props": {
+                "name": "klik_tombol_simpan"
+              }
+            },
+            {
+              "id": "act:klik_tombol_tambah",
+              "type": "Action",
+              "props": {
+                "name": "klik_tombol_tambah"
+              }
+            },
+            {
+              "id": "act:lakukan_pembayaran",
+              "type": "Action",
+              "props": {
+                "name": "lakukan_pembayaran"
+              }
+            },
+            {
+              "id": "act:lanjutkan_ke_penerimaan_servis",
+              "type": "Action",
+              "props": {
+                "name": "lanjutkan_ke_penerimaan_servis"
+              }
+            },
+            {
+              "id": "act:masuk_menu_suku_cadang",
+              "type": "Action",
+              "props": {
+                "name": "masuk_menu_suku_cadang"
+              }
+            },
+            {
+              "id": "act:pastikan_ketersediaan_stok",
+              "type": "Action",
+              "props": {
+                "name": "pastikan_ketersediaan_stok"
+              }
+            },
+            {
+              "id": "act:pilih_jenis_pembayaran",
+              "type": "Action",
+              "props": {
+                "name": "pilih_jenis_pembayaran"
+              }
+            },
+            {
+              "id": "act:pilih_jenis_transaksi_direct_sales",
+              "type": "Action",
+              "props": {
+                "name": "pilih_jenis_transaksi_direct_sales"
+              }
+            },
+            {
+              "id": "act:pilih_pengeluaran_retail",
+              "type": "Action",
+              "props": {
+                "name": "pilih_pengeluaran_retail"
+              }
+            },
+            {
+              "id": "act:pilih_suku_cadang",
+              "type": "Action",
+              "props": {
+                "name": "pilih_suku_cadang"
+              }
+            },
+            {
+              "id": "act:sampaikan_harga_ke_konsumen",
+              "type": "Action",
+              "props": {
+                "name": "sampaikan_harga_ke_konsumen"
+              }
+            },
+            {
+              "id": "act:tanyakan_pemasangan_atau_dibawa_pulang",
+              "type": "Action",
+              "props": {
+                "name": "tanyakan_pemasangan_atau_dibawa_pulang"
+              }
+            }
+          ],
+          "entities": [
+            {
+              "id": "ent:atkes",
+              "type": "Entity",
+              "props": {
+                "name": "atkes",
+                "canonical": "atkes",
+                "entity_class": "metode_pembayaran"
+              }
+            },
+            {
+              "id": "ent:bengkel",
+              "type": "Entity",
+              "props": {
+                "name": "bengkel",
+                "canonical": "bengkel",
+                "entity_class": "lokasi"
+              }
+            },
+            {
+              "id": "ent:direct_sales",
+              "type": "Entity",
+              "props": {
+                "name": "direct sales",
+                "canonical": "direct_sales",
+                "entity_class": "jenis_transaksi"
+              }
+            },
+            {
+              "id": "ent:diskon",
+              "type": "Entity",
+              "props": {
+                "name": "diskon",
+                "canonical": "diskon",
+                "entity_class": "informasi"
+              }
+            },
+            {
+              "id": "ent:harga_jual",
+              "type": "Entity",
+              "props": {
+                "name": "harga jual",
+                "canonical": "harga_jual",
+                "entity_class": "informasi"
+              }
+            },
+            {
+              "id": "ent:jenis_pembayaran",
+              "type": "Entity",
+              "props": {
+                "name": "jenis pembayaran",
+                "canonical": "jenis_pembayaran",
+                "entity_class": "informasi"
+              }
+            },
+            {
+              "id": "ent:jenis_transaksi",
+              "type": "Entity",
+              "props": {
+                "name": "jenis transaksi",
+                "canonical": "jenis_transaksi",
+                "entity_class": "informasi"
+              }
+            },
+            {
+              "id": "ent:ketersediaan_stok",
+              "type": "Entity",
+              "props": {
+                "name": "ketersediaan stok",
+                "canonical": "ketersediaan_stok",
+                "entity_class": "informasi"
+              }
+            },
+            {
+              "id": "ent:kode_suku_cadang",
+              "type": "Entity",
+              "props": {
+                "name": "kode suku cadang",
+                "canonical": "kode_suku_cadang",
+                "entity_class": "identifikasi"
+              }
+            },
+            {
+              "id": "ent:konsumen",
+              "type": "Entity",
+              "props": {
+                "name": "konsumen",
+                "canonical": "konsumen",
+                "entity_class": "pelanggan"
+              }
+            },
+            {
+              "id": "ent:kredit",
+              "type": "Entity",
+              "props": {
+                "name": "kredit",
+                "canonical": "kredit",
+                "entity_class": "metode_pembayaran"
+              }
+            },
+            {
+              "id": "ent:nama_konsumen",
+              "type": "Entity",
+              "props": {
+                "name": "nama konsumen",
+                "canonical": "nama_konsumen",
+                "entity_class": "identifikasi"
+              }
+            },
+            {
+              "id": "ent:nama_perusahaan",
+              "type": "Entity",
+              "props": {
+                "name": "nama perusahaan",
+                "canonical": "nama_perusahaan",
+                "entity_class": "identifikasi"
+              }
+            },
+            {
+              "id": "ent:nama_suku_cadang",
+              "type": "Entity",
+              "props": {
+                "name": "nama suku cadang",
+                "canonical": "nama_suku_cadang",
+                "entity_class": "identifikasi"
+              }
+            },
+            {
+              "id": "ent:penerimaan_servis",
+              "type": "Entity",
+              "props": {
+                "name": "penerimaan servis",
+                "canonical": "penerimaan_servis",
+                "entity_class": "proses"
+              }
+            },
+            {
+              "id": "ent:pengeluaran_retail",
+              "type": "Entity",
+              "props": {
+                "name": "pengeluaran retail",
+                "canonical": "pengeluaran_retail",
+                "entity_class": "transaksi"
+              }
+            },
+            {
+              "id": "ent:suku_cadang",
+              "type": "Entity",
+              "props": {
+                "name": "suku cadang",
+                "canonical": "suku_cadang",
+                "entity_class": "komponen_mesin"
+              }
+            },
+            {
+              "id": "ent:tombol_simpan",
+              "type": "Entity",
+              "props": {
+                "name": "tombol simpan",
+                "canonical": "tombol_simpan",
+                "entity_class": "kontrol_mesin"
+              }
+            },
+            {
+              "id": "ent:tombol_tambah",
+              "type": "Entity",
+              "props": {
+                "name": "tombol tambah",
+                "canonical": "tombol_tambah",
+                "entity_class": "kontrol_mesin"
+              }
+            },
+            {
+              "id": "ent:tunai",
+              "type": "Entity",
+              "props": {
+                "name": "tunai",
+                "canonical": "tunai",
+                "entity_class": "metode_pembayaran"
+              }
+            }
+          ],
+          "timeline": [
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:1",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:02.260",
+                  "end_time": "00:00:08.780",
+                  "segment_id_local": 1,
+                  "caption": "",
+                  "speech": "Kali ini kita akan menjelaskan tentang proses penjualan suku cadang secara langsung atau direct sales"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:00",
+                "type": "Step",
+                "props": {
+                  "idx": 0,
+                  "label": "Penjelasan tentang proses penjualan suku cadang secara langsung (direct sales)."
+                },
+                "action_bindings": [],
+                "entity_bindings": [
+                  {
+                    "id": "ent:suku_cadang",
+                    "edge_props": {
+                      "role": "target_prosedur"
+                    }
+                  },
+                  {
+                    "id": "ent:direct_sales",
+                    "edge_props": {
+                      "role": "jenis_penjualan"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:2",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:09.440",
+                  "end_time": "00:00:15.100",
+                  "segment_id_local": 2,
+                  "caption": "",
+                  "speech": "kata lain konsumen membeli suku cadang atau aksesoris kemudian langsung dibawa pulang"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:01",
+                "type": "Step",
+                "props": {
+                  "idx": 1,
+                  "label": "Definisi direct sales: konsumen membeli suku cadang/aksesoris dan langsung dibawa pulang."
+                },
+                "action_bindings": [],
+                "entity_bindings": [
+                  {
+                    "id": "ent:konsumen",
+                    "edge_props": {
+                      "role": "pelaku"
+                    }
+                  },
+                  {
+                    "id": "ent:suku_cadang",
+                    "edge_props": {
+                      "role": "objek_dibeli"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:3",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:17.800",
+                  "end_time": "00:00:21.920",
+                  "segment_id_local": 3,
+                  "caption": "",
+                  "speech": "Kita bisa masuk ke menu suku cadang kemudian pilih pengeluaran retail"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:02",
+                "type": "Step",
+                "props": {
+                  "idx": 2,
+                  "label": "Masuk ke menu suku cadang dan pilih pengeluaran retail."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:masuk_menu_suku_cadang",
+                    "edge_props": {}
+                  },
+                  {
+                    "id": "act:pilih_pengeluaran_retail",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:suku_cadang",
+                    "edge_props": {
+                      "role": "menu"
+                    }
+                  },
+                  {
+                    "id": "ent:pengeluaran_retail",
+                    "edge_props": {
+                      "role": "pilihan_menu"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:4",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:27.460",
+                  "end_time": "00:00:40.380",
+                  "segment_id_local": 4,
+                  "caption": "",
+                  "speech": "Kemudian pada saat ada konsumen yang datang bertanya terkait dengan suku cadang admin bisa mengetikkan kode suku cadang atau nama suku cadang yang dicari di sini Kemudian memastikan ketersediaan stok"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:03",
+                "type": "Step",
+                "props": {
+                  "idx": 3,
+                  "label": "Admin mengetikkan kode/nama suku cadang dan memastikan ketersediaan stok saat konsumen bertanya."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:ketik_kode_atau_nama_suku_cadang",
+                    "edge_props": {}
+                  },
+                  {
+                    "id": "act:pastikan_ketersediaan_stok",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:konsumen",
+                    "edge_props": {
+                      "role": "penanya"
+                    }
+                  },
+                  {
+                    "id": "ent:suku_cadang",
+                    "edge_props": {
+                      "role": "objek_dicari"
+                    }
+                  },
+                  {
+                    "id": "ent:kode_suku_cadang",
+                    "edge_props": {
+                      "role": "kriteria_pencarian"
+                    }
+                  },
+                  {
+                    "id": "ent:nama_suku_cadang",
+                    "edge_props": {
+                      "role": "kriteria_pencarian"
+                    }
+                  },
+                  {
+                    "id": "ent:ketersediaan_stok",
+                    "edge_props": {
+                      "role": "informasi_dicari"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:5",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:40.840",
+                  "end_time": "00:00:49.660",
+                  "segment_id_local": 5,
+                  "caption": "",
+                  "speech": "ada dan harga jual Pada saat kita sampaikan ke konsumen dan konsumen setuju dengan harga yang kita tawarkan"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:04",
+                "type": "Step",
+                "props": {
+                  "idx": 4,
+                  "label": "Menyampaikan harga jual ke konsumen dan menunggu persetujuan."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:sampaikan_harga_ke_konsumen",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:harga_jual",
+                    "edge_props": {
+                      "role": "informasi_disampaikan"
+                    }
+                  },
+                  {
+                    "id": "ent:konsumen",
+                    "edge_props": {
+                      "role": "penerima_informasi"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:6",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:50.420",
+                  "end_time": "00:00:56.620",
+                  "segment_id_local": 6,
+                  "caption": "",
+                  "speech": "kemudian kita bisa menanyakan apakah suku cadang tersebut ingin dipasang sekalian di bengkel atau langsung dibawa pulang"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:05",
+                "type": "Step",
+                "props": {
+                  "idx": 5,
+                  "label": "Menanyakan apakah suku cadang ingin dipasang di bengkel atau dibawa pulang."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:tanyakan_pemasangan_atau_dibawa_pulang",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:suku_cadang",
+                    "edge_props": {
+                      "role": "objek_pertanyaan"
+                    }
+                  },
+                  {
+                    "id": "ent:bengkel",
+                    "edge_props": {
+                      "role": "opsi_lokasi_pemasangan"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:7",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:57.760",
+                  "end_time": "00:01:04.060",
+                  "segment_id_local": 7,
+                  "caption": "",
+                  "speech": "Jika konsumen menginginkan suku cadang tersebut dipasang di bengkel maka proses cukup sampai di sini"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:06",
+                "type": "Step",
+                "props": {
+                  "idx": 6,
+                  "label": "Jika konsumen ingin dipasang di bengkel, proses selesai."
+                },
+                "action_bindings": [],
+                "entity_bindings": [
+                  {
+                    "id": "ent:konsumen",
+                    "edge_props": {
+                      "role": "pemilih_opsi"
+                    }
+                  },
+                  {
+                    "id": "ent:suku_cadang",
+                    "edge_props": {
+                      "role": "objek_dipasang"
+                    }
+                  },
+                  {
+                    "id": "ent:bengkel",
+                    "edge_props": {
+                      "role": "lokasi_pemasangan"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:8",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:01:04.420",
+                  "end_time": "00:01:15.820",
+                  "segment_id_local": 8,
+                  "caption": "",
+                  "speech": "kemudian kita bisa melanjutkan ke proses penerimaan servis Namun jika konsumen hanya ingin membeli suku cadang tersebut dan langsung dibawa pulang"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:07",
+                "type": "Step",
+                "props": {
+                  "idx": 7,
+                  "label": "Jika konsumen hanya membeli suku cadang untuk dibawa pulang, lanjutkan ke proses penerimaan servis."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:lanjutkan_ke_penerimaan_servis",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:konsumen",
+                    "edge_props": {
+                      "role": "pembeli"
+                    }
+                  },
+                  {
+                    "id": "ent:suku_cadang",
+                    "edge_props": {
+                      "role": "objek_dibeli"
+                    }
+                  },
+                  {
+                    "id": "ent:penerimaan_servis",
+                    "edge_props": {
+                      "role": "proses_selanjutnya"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:9",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:01:16.460",
+                  "end_time": "00:01:32.720",
+                  "segment_id_local": 9,
+                  "caption": "",
+                  "speech": "maka proses dilanjutkan dengan klik tombol tambah Kemudian kita pilih jenis transaksinya direct sales Kemudian di sini bisa kita ketikkan nama konsumennya atau nama perusahaan juga bisa"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:08",
+                "type": "Step",
+                "props": {
+                  "idx": 8,
+                  "label": "Klik tombol tambah, pilih jenis transaksi 'direct sales', dan ketik nama konsumen/perusahaan."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:klik_tombol_tambah",
+                    "edge_props": {}
+                  },
+                  {
+                    "id": "act:pilih_jenis_transaksi_direct_sales",
+                    "edge_props": {}
+                  },
+                  {
+                    "id": "act:ketik_nama_konsumen",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:tombol_tambah",
+                    "edge_props": {
+                      "role": "kontrol_aksi"
+                    }
+                  },
+                  {
+                    "id": "ent:jenis_transaksi",
+                    "edge_props": {
+                      "role": "tipe_transaksi"
+                    }
+                  },
+                  {
+                    "id": "ent:direct_sales",
+                    "edge_props": {
+                      "role": "pilihan_jenis_transaksi"
+                    }
+                  },
+                  {
+                    "id": "ent:nama_konsumen",
+                    "edge_props": {
+                      "role": "input_data"
+                    }
+                  },
+                  {
+                    "id": "ent:nama_perusahaan",
+                    "edge_props": {
+                      "role": "input_data"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:10",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:01:33.000",
+                  "end_time": "00:01:41.720",
+                  "segment_id_local": 10,
+                  "caption": "",
+                  "speech": "Setelah itu kita klik dulu tombol simpan Setelah nomor"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:09",
+                "type": "Step",
+                "props": {
+                  "idx": 9,
+                  "label": "Klik tombol simpan."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:klik_tombol_simpan",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:tombol_simpan",
+                    "edge_props": {
+                      "role": "kontrol_aksi"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:11",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:01:42.520",
+                  "end_time": "00:02:00.080",
+                  "segment_id_local": 11,
+                  "caption": "",
+                  "speech": "maka kita pilih atau kita klik suku cadang yang kita cari tadi Kemudian bisa dipilih jenis pembayarannya akan dilakukan apakah tunai atkes atau kredit Setelah lakukan pembayaran tunai"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:10",
+                "type": "Step",
+                "props": {
+                  "idx": 10,
+                  "label": "Pilih suku cadang yang dicari, lalu pilih jenis pembayaran (tunai, atkes, atau kredit)."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:pilih_suku_cadang",
+                    "edge_props": {}
+                  },
+                  {
+                    "id": "act:pilih_jenis_pembayaran",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:suku_cadang",
+                    "edge_props": {
+                      "role": "objek_dipilih"
+                    }
+                  },
+                  {
+                    "id": "ent:jenis_pembayaran",
+                    "edge_props": {
+                      "role": "informasi_dipilih"
+                    }
+                  },
+                  {
+                    "id": "ent:tunai",
+                    "edge_props": {
+                      "role": "opsi_pembayaran"
+                    }
+                  },
+                  {
+                    "id": "ent:atkes",
+                    "edge_props": {
+                      "role": "opsi_pembayaran"
+                    }
+                  },
+                  {
+                    "id": "ent:kredit",
+                    "edge_props": {
+                      "role": "opsi_pembayaran"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:12",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:02:03.040",
+                  "end_time": "00:02:06.060",
+                  "segment_id_local": 12,
+                  "caption": "",
+                  "speech": "dibeli kemudian bisa memberikan diskon"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:11",
+                "type": "Step",
+                "props": {
+                  "idx": 11,
+                  "label": "Lakukan pembayaran dan berikan diskon jika perlu."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:lakukan_pembayaran",
+                    "edge_props": {}
+                  },
+                  {
+                    "id": "act:berikan_diskon",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:diskon",
+                    "edge_props": {
+                      "role": "opsi_tambahan"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:13",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:02:07.260",
+                  "end_time": "00:02:12.200",
+                  "segment_id_local": 13,
+                  "caption": "",
+                  "speech": "kemudian klik tombol simpan"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:12",
+                "type": "Step",
+                "props": {
+                  "idx": 12,
+                  "label": "Klik tombol simpan."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:klik_tombol_simpan",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:tombol_simpan",
+                    "edge_props": {
+                      "role": "kontrol_aksi"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:14",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:02:14.680",
+                  "end_time": "00:02:23.940",
+                  "segment_id_local": 14,
+                  "caption": "",
+                  "speech": "suku cadang yang ingin dibeli lagi oleh konsumen kita bisa kembali mengetikkan suku cadang yang Kemudian kita pilih"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:13",
+                "type": "Step",
+                "props": {
+                  "idx": 13,
+                  "label": "Untuk membeli suku cadang lagi, ketik dan pilih suku cadang yang diinginkan."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:ketik_kode_atau_nama_suku_cadang",
+                    "edge_props": {}
+                  },
+                  {
+                    "id": "act:pilih_suku_cadang",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:suku_cadang",
+                    "edge_props": {
+                      "role": "objek_dibeli_lagi"
+                    }
+                  },
+                  {
+                    "id": "ent:konsumen",
+                    "edge_props": {
+                      "role": "pembeli_berulang"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

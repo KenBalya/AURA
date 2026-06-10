@@ -1,0 +1,3720 @@
+{
+  "video_path": "video\\Tutorial E-Siap _ Direct Sales - Penjualan Suku Cadang.mp4",
+  "model": "whisper-1",
+  "text": "Kali ini kita akan menjelaskan tentang proses penjualan suku cadang secara langsung atau direct sales. Dengan kata lain, konsumen membeli suku cadang atau aksesoris, kemudian langsung dibawa pulang. Kita bisa masuk ke menu suku cadang, kemudian pilih pengeluaran retail. Kemudian pada saat ada konsumen yang datang bertanya terkait dengan suku cadang, admin bisa mengetikkan kode suku cadang atau nama suku cadang yang dicari di sini. Kemudian memastikan ketersediaan stok yang ada dan harga jual. Pada saat kita sampaikan ke konsumen dan konsumen setuju dengan harga yang kita tawarkan, kemudian kita bisa menanyakan apakah suku cadang tersebut ingin dipasang sekalian di bengkel atau langsung dibawa pulang. Jika konsumen menginginkan suku cadang tersebut dipasang di bengkel, maka proses cukup sampai di sini, kemudian kita bisa melanjutkan ke proses penerimaan servis. Namun jika konsumen hanya ingin membeli suku cadang tersebut dan langsung dibawa pulang, maka proses dilanjutkan dengan klik tombol tambah. Kemudian kita pilih jenis transaksinya, direct sales. Kemudian di sini bisa kita ketikkan nama konsumennya atau nama perusahaan juga bisa. Setelah itu kita klik dulu tombol simpan. Setelah nomor NFC keluar, maka kita pilih atau kita klik suku cadang yang kita cari tadi. Kemudian bisa dipilih jenis pembayarannya akan dilakukan, apakah tunai, atkes, atau pembayar secara kredit. Setelah ini kita lakukan pembayaran tunai, kemudian berapa kuantiti yang ingin dibeli, kemudian bisa memberikan diskon jika ada, kemudian klik tombol simpan. Selanjutnya jika misalkan masih ada suku cadang yang ingin dibeli lagi oleh konsumen, kita bisa kembali mengetikkan suku cadang yang diinginkan. Kemudian kita pilih suku cadang tersebut, kemudian berapa kuantiti yang ingin dibeli, kemudian memberikan diskon jika memang ada dalam persen maupun dalam rupiah, kemudian klik tombol simpan. Jika semua suku cadang yang diinginkan sudah dimasukkan ke dalam data, maka proses selanjutnya adalah klik tombol pembayaran. Pada pembayaran, kita bisa memastikan apakah konsumen membayar secara tunai, atau jika konsumen ingin melakukan pembayaran via debit atau transfer, maka kita bisa memilih pilihan bank mana yang akan dituju. Kemudian kita memasukkan nilai pembayarannya. Jika sudah, klik simpan pembayaran. Proses selanjutnya adalah cetak nota. Ini adalah tampilan dari nota suku cadang untuk penjualan langsung. Ya, dibegian proses untuk direct sales atau penjualan superpot secara langsung. Semoga dapat membantu, dan sampai ketemu pada modul berikutnya. Terima kasih.",
+  "words": [
+    {
+      "word": "Kali",
+      "start": 2.259999990463257,
+      "end": 2.940000057220459
+    },
+    {
+      "word": "ini",
+      "start": 2.940000057220459,
+      "end": 3.119999885559082
+    },
+    {
+      "word": "kita",
+      "start": 3.119999885559082,
+      "end": 3.380000114440918
+    },
+    {
+      "word": "akan",
+      "start": 3.380000114440918,
+      "end": 3.619999885559082
+    },
+    {
+      "word": "menjelaskan",
+      "start": 3.619999885559082,
+      "end": 4.659999847412109
+    },
+    {
+      "word": "tentang",
+      "start": 4.659999847412109,
+      "end": 5.360000133514404
+    },
+    {
+      "word": "proses",
+      "start": 5.360000133514404,
+      "end": 5.900000095367432
+    },
+    {
+      "word": "penjualan",
+      "start": 5.900000095367432,
+      "end": 6.760000228881836
+    },
+    {
+      "word": "suku",
+      "start": 6.760000228881836,
+      "end": 6.920000076293945
+    },
+    {
+      "word": "cadang",
+      "start": 6.920000076293945,
+      "end": 7.139999866485596
+    },
+    {
+      "word": "secara",
+      "start": 7.139999866485596,
+      "end": 7.440000057220459
+    },
+    {
+      "word": "langsung",
+      "start": 7.440000057220459,
+      "end": 7.739999771118164
+    },
+    {
+      "word": "atau",
+      "start": 7.739999771118164,
+      "end": 8.039999961853027
+    },
+    {
+      "word": "direct",
+      "start": 8.039999961853027,
+      "end": 8.479999542236328
+    },
+    {
+      "word": "sales",
+      "start": 8.479999542236328,
+      "end": 8.779999732971191
+    },
+    {
+      "word": "Dengan",
+      "start": 9.4399995803833,
+      "end": 9.4399995803833
+    },
+    {
+      "word": "kata",
+      "start": 9.4399995803833,
+      "end": 9.65999984741211
+    },
+    {
+      "word": "lain",
+      "start": 9.65999984741211,
+      "end": 10.0
+    },
+    {
+      "word": "konsumen",
+      "start": 10.739999771118164,
+      "end": 11.0
+    },
+    {
+      "word": "membeli",
+      "start": 11.0,
+      "end": 11.819999694824219
+    },
+    {
+      "word": "suku",
+      "start": 11.819999694824219,
+      "end": 12.020000457763672
+    },
+    {
+      "word": "cadang",
+      "start": 12.020000457763672,
+      "end": 12.420000076293945
+    },
+    {
+      "word": "atau",
+      "start": 12.420000076293945,
+      "end": 12.9399995803833
+    },
+    {
+      "word": "aksesoris",
+      "start": 12.9399995803833,
+      "end": 13.479999542236328
+    },
+    {
+      "word": "kemudian",
+      "start": 13.640000343322754,
+      "end": 14.039999961853027
+    },
+    {
+      "word": "langsung",
+      "start": 14.039999961853027,
+      "end": 14.4399995803833
+    },
+    {
+      "word": "dibawa",
+      "start": 14.4399995803833,
+      "end": 14.760000228881836
+    },
+    {
+      "word": "pulang",
+      "start": 14.760000228881836,
+      "end": 15.100000381469727
+    },
+    {
+      "word": "Kita",
+      "start": 17.799999237060547,
+      "end": 17.920000076293945
+    },
+    {
+      "word": "bisa",
+      "start": 17.920000076293945,
+      "end": 18.18000030517578
+    },
+    {
+      "word": "masuk",
+      "start": 18.18000030517578,
+      "end": 18.34000015258789
+    },
+    {
+      "word": "ke",
+      "start": 18.34000015258789,
+      "end": 18.559999465942383
+    },
+    {
+      "word": "menu",
+      "start": 18.559999465942383,
+      "end": 18.639999389648438
+    },
+    {
+      "word": "suku",
+      "start": 18.639999389648438,
+      "end": 18.8799991607666
+    },
+    {
+      "word": "cadang",
+      "start": 18.8799991607666,
+      "end": 19.239999771118164
+    },
+    {
+      "word": "kemudian",
+      "start": 19.920000076293945,
+      "end": 20.420000076293945
+    },
+    {
+      "word": "pilih",
+      "start": 20.420000076293945,
+      "end": 20.760000228881836
+    },
+    {
+      "word": "pengeluaran",
+      "start": 20.760000228881836,
+      "end": 21.399999618530273
+    },
+    {
+      "word": "retail",
+      "start": 21.399999618530273,
+      "end": 21.920000076293945
+    },
+    {
+      "word": "Kemudian",
+      "start": 27.459999084472656,
+      "end": 28.1200008392334
+    },
+    {
+      "word": "pada",
+      "start": 28.1200008392334,
+      "end": 28.34000015258789
+    },
+    {
+      "word": "saat",
+      "start": 28.34000015258789,
+      "end": 28.540000915527344
+    },
+    {
+      "word": "ada",
+      "start": 28.540000915527344,
+      "end": 29.420000076293945
+    },
+    {
+      "word": "konsumen",
+      "start": 29.420000076293945,
+      "end": 29.440000534057617
+    },
+    {
+      "word": "yang",
+      "start": 29.440000534057617,
+      "end": 29.65999984741211
+    },
+    {
+      "word": "datang",
+      "start": 29.65999984741211,
+      "end": 29.81999969482422
+    },
+    {
+      "word": "bertanya",
+      "start": 29.81999969482422,
+      "end": 30.459999084472656
+    },
+    {
+      "word": "terkait",
+      "start": 30.459999084472656,
+      "end": 30.860000610351562
+    },
+    {
+      "word": "dengan",
+      "start": 30.860000610351562,
+      "end": 31.299999237060547
+    },
+    {
+      "word": "suku",
+      "start": 31.299999237060547,
+      "end": 31.299999237060547
+    },
+    {
+      "word": "cadang",
+      "start": 31.299999237060547,
+      "end": 31.719999313354492
+    },
+    {
+      "word": "admin",
+      "start": 32.439998626708984,
+      "end": 32.599998474121094
+    },
+    {
+      "word": "bisa",
+      "start": 32.599998474121094,
+      "end": 33.20000076293945
+    },
+    {
+      "word": "mengetikkan",
+      "start": 33.20000076293945,
+      "end": 34.060001373291016
+    },
+    {
+      "word": "kode",
+      "start": 34.060001373291016,
+      "end": 34.18000030517578
+    },
+    {
+      "word": "suku",
+      "start": 34.18000030517578,
+      "end": 34.459999084472656
+    },
+    {
+      "word": "cadang",
+      "start": 34.459999084472656,
+      "end": 34.70000076293945
+    },
+    {
+      "word": "atau",
+      "start": 34.70000076293945,
+      "end": 35.02000045776367
+    },
+    {
+      "word": "nama",
+      "start": 35.02000045776367,
+      "end": 35.279998779296875
+    },
+    {
+      "word": "suku",
+      "start": 35.279998779296875,
+      "end": 35.5
+    },
+    {
+      "word": "cadang",
+      "start": 35.5,
+      "end": 35.779998779296875
+    },
+    {
+      "word": "yang",
+      "start": 35.779998779296875,
+      "end": 35.91999816894531
+    },
+    {
+      "word": "dicari",
+      "start": 35.91999816894531,
+      "end": 36.220001220703125
+    },
+    {
+      "word": "di",
+      "start": 36.220001220703125,
+      "end": 37.2400016784668
+    },
+    {
+      "word": "sini",
+      "start": 37.2400016784668,
+      "end": 37.2400016784668
+    },
+    {
+      "word": "Kemudian",
+      "start": 38.34000015258789,
+      "end": 38.47999954223633
+    },
+    {
+      "word": "memastikan",
+      "start": 38.47999954223633,
+      "end": 39.060001373291016
+    },
+    {
+      "word": "ketersediaan",
+      "start": 39.060001373291016,
+      "end": 40.040000915527344
+    },
+    {
+      "word": "stok",
+      "start": 40.040000915527344,
+      "end": 40.380001068115234
+    },
+    {
+      "word": "yang",
+      "start": 40.380001068115234,
+      "end": 40.84000015258789
+    },
+    {
+      "word": "ada",
+      "start": 40.84000015258789,
+      "end": 41.13999938964844
+    },
+    {
+      "word": "dan",
+      "start": 41.13999938964844,
+      "end": 41.779998779296875
+    },
+    {
+      "word": "harga",
+      "start": 41.779998779296875,
+      "end": 42.02000045776367
+    },
+    {
+      "word": "jual",
+      "start": 42.02000045776367,
+      "end": 42.63999938964844
+    },
+    {
+      "word": "Pada",
+      "start": 42.63999938964844,
+      "end": 43.439998626708984
+    },
+    {
+      "word": "saat",
+      "start": 43.439998626708984,
+      "end": 43.7400016784668
+    },
+    {
+      "word": "kita",
+      "start": 43.7400016784668,
+      "end": 44.060001373291016
+    },
+    {
+      "word": "sampaikan",
+      "start": 44.060001373291016,
+      "end": 44.29999923706055
+    },
+    {
+      "word": "ke",
+      "start": 44.29999923706055,
+      "end": 44.720001220703125
+    },
+    {
+      "word": "konsumen",
+      "start": 44.720001220703125,
+      "end": 44.84000015258789
+    },
+    {
+      "word": "dan",
+      "start": 44.84000015258789,
+      "end": 45.2599983215332
+    },
+    {
+      "word": "konsumen",
+      "start": 45.2599983215332,
+      "end": 45.779998779296875
+    },
+    {
+      "word": "setuju",
+      "start": 45.779998779296875,
+      "end": 47.040000915527344
+    },
+    {
+      "word": "dengan",
+      "start": 47.040000915527344,
+      "end": 48.20000076293945
+    },
+    {
+      "word": "harga",
+      "start": 48.20000076293945,
+      "end": 48.70000076293945
+    },
+    {
+      "word": "yang",
+      "start": 48.70000076293945,
+      "end": 48.86000061035156
+    },
+    {
+      "word": "kita",
+      "start": 48.86000061035156,
+      "end": 49.220001220703125
+    },
+    {
+      "word": "tawarkan",
+      "start": 49.220001220703125,
+      "end": 49.65999984741211
+    },
+    {
+      "word": "kemudian",
+      "start": 50.41999816894531,
+      "end": 50.560001373291016
+    },
+    {
+      "word": "kita",
+      "start": 50.560001373291016,
+      "end": 50.779998779296875
+    },
+    {
+      "word": "bisa",
+      "start": 50.779998779296875,
+      "end": 51.040000915527344
+    },
+    {
+      "word": "menanyakan",
+      "start": 51.040000915527344,
+      "end": 51.41999816894531
+    },
+    {
+      "word": "apakah",
+      "start": 51.41999816894531,
+      "end": 52.0
+    },
+    {
+      "word": "suku",
+      "start": 52.0,
+      "end": 52.380001068115234
+    },
+    {
+      "word": "cadang",
+      "start": 52.380001068115234,
+      "end": 52.560001373291016
+    },
+    {
+      "word": "tersebut",
+      "start": 52.560001373291016,
+      "end": 52.959999084472656
+    },
+    {
+      "word": "ingin",
+      "start": 52.959999084472656,
+      "end": 53.439998626708984
+    },
+    {
+      "word": "dipasang",
+      "start": 53.439998626708984,
+      "end": 53.900001525878906
+    },
+    {
+      "word": "sekalian",
+      "start": 53.900001525878906,
+      "end": 54.400001525878906
+    },
+    {
+      "word": "di",
+      "start": 54.400001525878906,
+      "end": 54.779998779296875
+    },
+    {
+      "word": "bengkel",
+      "start": 54.779998779296875,
+      "end": 54.97999954223633
+    },
+    {
+      "word": "atau",
+      "start": 54.97999954223633,
+      "end": 55.619998931884766
+    },
+    {
+      "word": "langsung",
+      "start": 55.619998931884766,
+      "end": 56.02000045776367
+    },
+    {
+      "word": "dibawa",
+      "start": 56.02000045776367,
+      "end": 56.29999923706055
+    },
+    {
+      "word": "pulang",
+      "start": 56.29999923706055,
+      "end": 56.619998931884766
+    },
+    {
+      "word": "Jika",
+      "start": 57.7599983215332,
+      "end": 57.79999923706055
+    },
+    {
+      "word": "konsumen",
+      "start": 57.79999923706055,
+      "end": 58.220001220703125
+    },
+    {
+      "word": "menginginkan",
+      "start": 58.220001220703125,
+      "end": 59.400001525878906
+    },
+    {
+      "word": "suku",
+      "start": 59.400001525878906,
+      "end": 59.599998474121094
+    },
+    {
+      "word": "cadang",
+      "start": 59.599998474121094,
+      "end": 59.779998779296875
+    },
+    {
+      "word": "tersebut",
+      "start": 59.779998779296875,
+      "end": 60.2599983215332
+    },
+    {
+      "word": "dipasang",
+      "start": 60.2599983215332,
+      "end": 61.36000061035156
+    },
+    {
+      "word": "di",
+      "start": 61.36000061035156,
+      "end": 61.7599983215332
+    },
+    {
+      "word": "bengkel",
+      "start": 61.7599983215332,
+      "end": 61.939998626708984
+    },
+    {
+      "word": "maka",
+      "start": 62.5,
+      "end": 62.7599983215332
+    },
+    {
+      "word": "proses",
+      "start": 62.7599983215332,
+      "end": 63.060001373291016
+    },
+    {
+      "word": "cukup",
+      "start": 63.060001373291016,
+      "end": 63.36000061035156
+    },
+    {
+      "word": "sampai",
+      "start": 63.36000061035156,
+      "end": 63.68000030517578
+    },
+    {
+      "word": "di",
+      "start": 63.68000030517578,
+      "end": 63.91999816894531
+    },
+    {
+      "word": "sini",
+      "start": 63.91999816894531,
+      "end": 64.05999755859375
+    },
+    {
+      "word": "kemudian",
+      "start": 64.41999816894531,
+      "end": 64.58000183105469
+    },
+    {
+      "word": "kita",
+      "start": 64.58000183105469,
+      "end": 64.86000061035156
+    },
+    {
+      "word": "bisa",
+      "start": 64.86000061035156,
+      "end": 65.16000366210938
+    },
+    {
+      "word": "melanjutkan",
+      "start": 65.16000366210938,
+      "end": 65.81999969482422
+    },
+    {
+      "word": "ke",
+      "start": 65.81999969482422,
+      "end": 66.44000244140625
+    },
+    {
+      "word": "proses",
+      "start": 66.44000244140625,
+      "end": 66.4800033569336
+    },
+    {
+      "word": "penerimaan",
+      "start": 66.4800033569336,
+      "end": 66.9000015258789
+    },
+    {
+      "word": "servis",
+      "start": 66.9000015258789,
+      "end": 67.45999908447266
+    },
+    {
+      "word": "Namun",
+      "start": 69.45999908447266,
+      "end": 70.23999786376953
+    },
+    {
+      "word": "jika",
+      "start": 70.23999786376953,
+      "end": 70.5199966430664
+    },
+    {
+      "word": "konsumen",
+      "start": 70.5199966430664,
+      "end": 71.0999984741211
+    },
+    {
+      "word": "hanya",
+      "start": 71.0999984741211,
+      "end": 72.73999786376953
+    },
+    {
+      "word": "ingin",
+      "start": 72.73999786376953,
+      "end": 72.9000015258789
+    },
+    {
+      "word": "membeli",
+      "start": 72.9000015258789,
+      "end": 73.5999984741211
+    },
+    {
+      "word": "suku",
+      "start": 73.5999984741211,
+      "end": 73.86000061035156
+    },
+    {
+      "word": "cadang",
+      "start": 73.86000061035156,
+      "end": 74.0199966430664
+    },
+    {
+      "word": "tersebut",
+      "start": 74.0199966430664,
+      "end": 74.41999816894531
+    },
+    {
+      "word": "dan",
+      "start": 74.41999816894531,
+      "end": 74.80000305175781
+    },
+    {
+      "word": "langsung",
+      "start": 74.80000305175781,
+      "end": 75.12000274658203
+    },
+    {
+      "word": "dibawa",
+      "start": 75.12000274658203,
+      "end": 75.45999908447266
+    },
+    {
+      "word": "pulang",
+      "start": 75.45999908447266,
+      "end": 75.81999969482422
+    },
+    {
+      "word": "maka",
+      "start": 76.45999908447266,
+      "end": 76.83999633789062
+    },
+    {
+      "word": "proses",
+      "start": 76.83999633789062,
+      "end": 77.26000213623047
+    },
+    {
+      "word": "dilanjutkan",
+      "start": 77.26000213623047,
+      "end": 78.5999984741211
+    },
+    {
+      "word": "dengan",
+      "start": 78.5999984741211,
+      "end": 79.05999755859375
+    },
+    {
+      "word": "klik",
+      "start": 79.05999755859375,
+      "end": 79.22000122070312
+    },
+    {
+      "word": "tombol",
+      "start": 79.22000122070312,
+      "end": 79.44000244140625
+    },
+    {
+      "word": "tambah",
+      "start": 79.44000244140625,
+      "end": 79.94000244140625
+    },
+    {
+      "word": "Kemudian",
+      "start": 81.86000061035156,
+      "end": 82.19999694824219
+    },
+    {
+      "word": "kita",
+      "start": 82.19999694824219,
+      "end": 82.80000305175781
+    },
+    {
+      "word": "pilih",
+      "start": 82.80000305175781,
+      "end": 82.94000244140625
+    },
+    {
+      "word": "jenis",
+      "start": 82.94000244140625,
+      "end": 83.33999633789062
+    },
+    {
+      "word": "transaksinya",
+      "start": 83.33999633789062,
+      "end": 84.08000183105469
+    },
+    {
+      "word": "direct",
+      "start": 84.36000061035156,
+      "end": 84.58000183105469
+    },
+    {
+      "word": "sales",
+      "start": 84.58000183105469,
+      "end": 85.0
+    },
+    {
+      "word": "Kemudian",
+      "start": 87.04000091552734,
+      "end": 87.23999786376953
+    },
+    {
+      "word": "di",
+      "start": 87.23999786376953,
+      "end": 88.0
+    },
+    {
+      "word": "sini",
+      "start": 88.0,
+      "end": 88.0
+    },
+    {
+      "word": "bisa",
+      "start": 88.0,
+      "end": 88.22000122070312
+    },
+    {
+      "word": "kita",
+      "start": 88.22000122070312,
+      "end": 88.5199966430664
+    },
+    {
+      "word": "ketikkan",
+      "start": 88.5199966430664,
+      "end": 89.0
+    },
+    {
+      "word": "nama",
+      "start": 89.0,
+      "end": 89.18000030517578
+    },
+    {
+      "word": "konsumennya",
+      "start": 89.18000030517578,
+      "end": 90.31999969482422
+    },
+    {
+      "word": "atau",
+      "start": 90.31999969482422,
+      "end": 91.36000061035156
+    },
+    {
+      "word": "nama",
+      "start": 91.36000061035156,
+      "end": 91.58000183105469
+    },
+    {
+      "word": "perusahaan",
+      "start": 91.58000183105469,
+      "end": 92.16000366210938
+    },
+    {
+      "word": "juga",
+      "start": 92.16000366210938,
+      "end": 92.5199966430664
+    },
+    {
+      "word": "bisa",
+      "start": 92.5199966430664,
+      "end": 92.72000122070312
+    },
+    {
+      "word": "Setelah",
+      "start": 95.31999969482422,
+      "end": 96.16000366210938
+    },
+    {
+      "word": "itu",
+      "start": 96.16000366210938,
+      "end": 96.33999633789062
+    },
+    {
+      "word": "kita",
+      "start": 96.33999633789062,
+      "end": 96.77999877929688
+    },
+    {
+      "word": "klik",
+      "start": 96.77999877929688,
+      "end": 96.87999725341797
+    },
+    {
+      "word": "dulu",
+      "start": 96.87999725341797,
+      "end": 97.27999877929688
+    },
+    {
+      "word": "tombol",
+      "start": 97.27999877929688,
+      "end": 97.4000015258789
+    },
+    {
+      "word": "simpan",
+      "start": 97.4000015258789,
+      "end": 97.81999969482422
+    },
+    {
+      "word": "Setelah",
+      "start": 101.0199966430664,
+      "end": 101.19999694824219
+    },
+    {
+      "word": "nomor",
+      "start": 101.19999694824219,
+      "end": 101.5
+    },
+    {
+      "word": "NFC",
+      "start": 101.5,
+      "end": 101.94000244140625
+    },
+    {
+      "word": "keluar",
+      "start": 101.94000244140625,
+      "end": 102.37999725341797
+    },
+    {
+      "word": "maka",
+      "start": 102.9800033569336,
+      "end": 103.18000030517578
+    },
+    {
+      "word": "kita",
+      "start": 103.18000030517578,
+      "end": 103.81999969482422
+    },
+    {
+      "word": "pilih",
+      "start": 103.81999969482422,
+      "end": 104.13999938964844
+    },
+    {
+      "word": "atau",
+      "start": 104.13999938964844,
+      "end": 104.27999877929688
+    },
+    {
+      "word": "kita",
+      "start": 104.27999877929688,
+      "end": 104.80000305175781
+    },
+    {
+      "word": "klik",
+      "start": 104.80000305175781,
+      "end": 104.86000061035156
+    },
+    {
+      "word": "suku",
+      "start": 104.86000061035156,
+      "end": 105.37999725341797
+    },
+    {
+      "word": "cadang",
+      "start": 105.37999725341797,
+      "end": 105.5
+    },
+    {
+      "word": "yang",
+      "start": 105.5,
+      "end": 105.63999938964844
+    },
+    {
+      "word": "kita",
+      "start": 105.63999938964844,
+      "end": 106.30000305175781
+    },
+    {
+      "word": "cari",
+      "start": 106.30000305175781,
+      "end": 106.44000244140625
+    },
+    {
+      "word": "tadi",
+      "start": 106.44000244140625,
+      "end": 106.69999694824219
+    },
+    {
+      "word": "Kemudian",
+      "start": 108.58000183105469,
+      "end": 109.0
+    },
+    {
+      "word": "bisa",
+      "start": 109.0,
+      "end": 109.62000274658203
+    },
+    {
+      "word": "dipilih",
+      "start": 109.62000274658203,
+      "end": 110.44000244140625
+    },
+    {
+      "word": "jenis",
+      "start": 110.44000244140625,
+      "end": 111.0199966430664
+    },
+    {
+      "word": "pembayarannya",
+      "start": 111.0199966430664,
+      "end": 111.58000183105469
+    },
+    {
+      "word": "akan",
+      "start": 111.58000183105469,
+      "end": 111.77999877929688
+    },
+    {
+      "word": "dilakukan",
+      "start": 111.77999877929688,
+      "end": 112.0999984741211
+    },
+    {
+      "word": "apakah",
+      "start": 112.30000305175781,
+      "end": 113.0199966430664
+    },
+    {
+      "word": "tunai",
+      "start": 113.0199966430664,
+      "end": 113.58000183105469
+    },
+    {
+      "word": "atkes",
+      "start": 114.12000274658203,
+      "end": 114.18000030517578
+    },
+    {
+      "word": "atau",
+      "start": 114.5,
+      "end": 114.80000305175781
+    },
+    {
+      "word": "pembayar",
+      "start": 114.80000305175781,
+      "end": 115.27999877929688
+    },
+    {
+      "word": "secara",
+      "start": 115.27999877929688,
+      "end": 115.69999694824219
+    },
+    {
+      "word": "kredit",
+      "start": 115.69999694824219,
+      "end": 116.04000091552734
+    },
+    {
+      "word": "Setelah",
+      "start": 116.9800033569336,
+      "end": 117.33999633789062
+    },
+    {
+      "word": "ini",
+      "start": 117.33999633789062,
+      "end": 117.69999694824219
+    },
+    {
+      "word": "kita",
+      "start": 117.69999694824219,
+      "end": 118.19999694824219
+    },
+    {
+      "word": "lakukan",
+      "start": 118.19999694824219,
+      "end": 118.80000305175781
+    },
+    {
+      "word": "pembayaran",
+      "start": 118.80000305175781,
+      "end": 119.31999969482422
+    },
+    {
+      "word": "tunai",
+      "start": 119.31999969482422,
+      "end": 119.76000213623047
+    },
+    {
+      "word": "kemudian",
+      "start": 120.31999969482422,
+      "end": 121.63999938964844
+    },
+    {
+      "word": "berapa",
+      "start": 121.63999938964844,
+      "end": 122.0
+    },
+    {
+      "word": "kuantiti",
+      "start": 122.0,
+      "end": 122.5
+    },
+    {
+      "word": "yang",
+      "start": 122.5,
+      "end": 122.66000366210938
+    },
+    {
+      "word": "ingin",
+      "start": 122.66000366210938,
+      "end": 122.86000061035156
+    },
+    {
+      "word": "dibeli",
+      "start": 122.86000061035156,
+      "end": 123.22000122070312
+    },
+    {
+      "word": "kemudian",
+      "start": 124.5199966430664,
+      "end": 124.86000061035156
+    },
+    {
+      "word": "bisa",
+      "start": 124.86000061035156,
+      "end": 125.19999694824219
+    },
+    {
+      "word": "memberikan",
+      "start": 125.19999694824219,
+      "end": 125.54000091552734
+    },
+    {
+      "word": "diskon",
+      "start": 125.54000091552734,
+      "end": 126.0999984741211
+    },
+    {
+      "word": "jika",
+      "start": 126.0999984741211,
+      "end": 126.72000122070312
+    },
+    {
+      "word": "ada",
+      "start": 126.72000122070312,
+      "end": 127.18000030517578
+    },
+    {
+      "word": "kemudian",
+      "start": 129.02000427246094,
+      "end": 129.17999267578125
+    },
+    {
+      "word": "klik",
+      "start": 129.17999267578125,
+      "end": 129.32000732421875
+    },
+    {
+      "word": "tombol",
+      "start": 129.32000732421875,
+      "end": 129.55999755859375
+    },
+    {
+      "word": "simpan",
+      "start": 129.55999755859375,
+      "end": 129.9199981689453
+    },
+    {
+      "word": "Selanjutnya",
+      "start": 133.0,
+      "end": 133.27999877929688
+    },
+    {
+      "word": "jika",
+      "start": 133.27999877929688,
+      "end": 133.4600067138672
+    },
+    {
+      "word": "misalkan",
+      "start": 133.4600067138672,
+      "end": 134.1199951171875
+    },
+    {
+      "word": "masih",
+      "start": 134.1199951171875,
+      "end": 134.36000061035156
+    },
+    {
+      "word": "ada",
+      "start": 134.36000061035156,
+      "end": 134.94000244140625
+    },
+    {
+      "word": "suku",
+      "start": 134.94000244140625,
+      "end": 135.17999267578125
+    },
+    {
+      "word": "cadang",
+      "start": 135.17999267578125,
+      "end": 135.33999633789062
+    },
+    {
+      "word": "yang",
+      "start": 135.33999633789062,
+      "end": 135.55999755859375
+    },
+    {
+      "word": "ingin",
+      "start": 135.55999755859375,
+      "end": 135.82000732421875
+    },
+    {
+      "word": "dibeli",
+      "start": 135.82000732421875,
+      "end": 136.16000366210938
+    },
+    {
+      "word": "lagi",
+      "start": 136.16000366210938,
+      "end": 136.52000427246094
+    },
+    {
+      "word": "oleh",
+      "start": 136.52000427246094,
+      "end": 136.67999267578125
+    },
+    {
+      "word": "konsumen",
+      "start": 136.67999267578125,
+      "end": 137.1199951171875
+    },
+    {
+      "word": "kita",
+      "start": 137.8000030517578,
+      "end": 138.0
+    },
+    {
+      "word": "bisa",
+      "start": 138.0,
+      "end": 138.63999938964844
+    },
+    {
+      "word": "kembali",
+      "start": 138.63999938964844,
+      "end": 139.16000366210938
+    },
+    {
+      "word": "mengetikkan",
+      "start": 139.16000366210938,
+      "end": 139.89999389648438
+    },
+    {
+      "word": "suku",
+      "start": 139.89999389648438,
+      "end": 139.9199981689453
+    },
+    {
+      "word": "cadang",
+      "start": 139.9199981689453,
+      "end": 140.22000122070312
+    },
+    {
+      "word": "yang",
+      "start": 140.22000122070312,
+      "end": 141.17999267578125
+    },
+    {
+      "word": "diinginkan",
+      "start": 141.17999267578125,
+      "end": 141.72000122070312
+    },
+    {
+      "word": "Kemudian",
+      "start": 142.52000427246094,
+      "end": 143.27999877929688
+    },
+    {
+      "word": "kita",
+      "start": 143.27999877929688,
+      "end": 143.83999633789062
+    },
+    {
+      "word": "pilih",
+      "start": 143.83999633789062,
+      "end": 143.9199981689453
+    },
+    {
+      "word": "suku",
+      "start": 143.9199981689453,
+      "end": 144.13999938964844
+    },
+    {
+      "word": "cadang",
+      "start": 144.13999938964844,
+      "end": 144.32000732421875
+    },
+    {
+      "word": "tersebut",
+      "start": 144.32000732421875,
+      "end": 144.83999633789062
+    },
+    {
+      "word": "kemudian",
+      "start": 146.97999572753906,
+      "end": 147.36000061035156
+    },
+    {
+      "word": "berapa",
+      "start": 147.36000061035156,
+      "end": 147.5399932861328
+    },
+    {
+      "word": "kuantiti",
+      "start": 147.5399932861328,
+      "end": 148.0399932861328
+    },
+    {
+      "word": "yang",
+      "start": 148.0399932861328,
+      "end": 148.3000030517578
+    },
+    {
+      "word": "ingin",
+      "start": 148.3000030517578,
+      "end": 148.5800018310547
+    },
+    {
+      "word": "dibeli",
+      "start": 148.5800018310547,
+      "end": 148.9600067138672
+    },
+    {
+      "word": "kemudian",
+      "start": 150.4199981689453,
+      "end": 150.8000030517578
+    },
+    {
+      "word": "memberikan",
+      "start": 150.8000030517578,
+      "end": 151.05999755859375
+    },
+    {
+      "word": "diskon",
+      "start": 151.05999755859375,
+      "end": 151.4600067138672
+    },
+    {
+      "word": "jika",
+      "start": 151.4600067138672,
+      "end": 152.27999877929688
+    },
+    {
+      "word": "memang",
+      "start": 152.27999877929688,
+      "end": 152.5
+    },
+    {
+      "word": "ada",
+      "start": 152.5,
+      "end": 152.8800048828125
+    },
+    {
+      "word": "dalam",
+      "start": 152.8800048828125,
+      "end": 153.22000122070312
+    },
+    {
+      "word": "persen",
+      "start": 153.22000122070312,
+      "end": 153.9600067138672
+    },
+    {
+      "word": "maupun",
+      "start": 153.9600067138672,
+      "end": 154.13999938964844
+    },
+    {
+      "word": "dalam",
+      "start": 154.13999938964844,
+      "end": 154.6199951171875
+    },
+    {
+      "word": "rupiah",
+      "start": 154.6199951171875,
+      "end": 154.8000030517578
+    },
+    {
+      "word": "kemudian",
+      "start": 155.82000732421875,
+      "end": 156.22000122070312
+    },
+    {
+      "word": "klik",
+      "start": 156.22000122070312,
+      "end": 156.77999877929688
+    },
+    {
+      "word": "tombol",
+      "start": 156.77999877929688,
+      "end": 157.0399932861328
+    },
+    {
+      "word": "simpan",
+      "start": 157.0399932861328,
+      "end": 157.4199981689453
+    },
+    {
+      "word": "Jika",
+      "start": 160.36000061035156,
+      "end": 160.44000244140625
+    },
+    {
+      "word": "semua",
+      "start": 160.44000244140625,
+      "end": 160.8000030517578
+    },
+    {
+      "word": "suku",
+      "start": 160.8000030517578,
+      "end": 161.02000427246094
+    },
+    {
+      "word": "cadang",
+      "start": 161.02000427246094,
+      "end": 161.3000030517578
+    },
+    {
+      "word": "yang",
+      "start": 161.3000030517578,
+      "end": 161.47999572753906
+    },
+    {
+      "word": "diinginkan",
+      "start": 161.47999572753906,
+      "end": 162.0800018310547
+    },
+    {
+      "word": "sudah",
+      "start": 162.0800018310547,
+      "end": 162.67999267578125
+    },
+    {
+      "word": "dimasukkan",
+      "start": 162.67999267578125,
+      "end": 163.25999450683594
+    },
+    {
+      "word": "ke",
+      "start": 163.25999450683594,
+      "end": 163.52000427246094
+    },
+    {
+      "word": "dalam",
+      "start": 163.52000427246094,
+      "end": 163.9199981689453
+    },
+    {
+      "word": "data",
+      "start": 163.9199981689453,
+      "end": 164.83999633789062
+    },
+    {
+      "word": "maka",
+      "start": 165.82000732421875,
+      "end": 166.10000610351562
+    },
+    {
+      "word": "proses",
+      "start": 166.10000610351562,
+      "end": 166.3800048828125
+    },
+    {
+      "word": "selanjutnya",
+      "start": 166.3800048828125,
+      "end": 166.75999450683594
+    },
+    {
+      "word": "adalah",
+      "start": 166.75999450683594,
+      "end": 167.39999389648438
+    },
+    {
+      "word": "klik",
+      "start": 167.39999389648438,
+      "end": 167.60000610351562
+    },
+    {
+      "word": "tombol",
+      "start": 167.60000610351562,
+      "end": 167.9199981689453
+    },
+    {
+      "word": "pembayaran",
+      "start": 167.9199981689453,
+      "end": 168.5
+    },
+    {
+      "word": "Pada",
+      "start": 171.72000122070312,
+      "end": 171.8000030517578
+    },
+    {
+      "word": "pembayaran",
+      "start": 171.8000030517578,
+      "end": 172.39999389648438
+    },
+    {
+      "word": "kita",
+      "start": 173.17999267578125,
+      "end": 173.32000732421875
+    },
+    {
+      "word": "bisa",
+      "start": 173.32000732421875,
+      "end": 173.74000549316406
+    },
+    {
+      "word": "memastikan",
+      "start": 173.74000549316406,
+      "end": 174.33999633789062
+    },
+    {
+      "word": "apakah",
+      "start": 174.33999633789062,
+      "end": 174.94000244140625
+    },
+    {
+      "word": "konsumen",
+      "start": 174.94000244140625,
+      "end": 175.74000549316406
+    },
+    {
+      "word": "membayar",
+      "start": 175.74000549316406,
+      "end": 176.27999877929688
+    },
+    {
+      "word": "secara",
+      "start": 176.27999877929688,
+      "end": 176.6199951171875
+    },
+    {
+      "word": "tunai",
+      "start": 176.6199951171875,
+      "end": 177.47999572753906
+    },
+    {
+      "word": "atau",
+      "start": 178.36000061035156,
+      "end": 182.4199981689453
+    },
+    {
+      "word": "jika",
+      "start": 182.4199981689453,
+      "end": 182.74000549316406
+    },
+    {
+      "word": "konsumen",
+      "start": 182.74000549316406,
+      "end": 183.32000732421875
+    },
+    {
+      "word": "ingin",
+      "start": 183.32000732421875,
+      "end": 184.1199951171875
+    },
+    {
+      "word": "melakukan",
+      "start": 184.1199951171875,
+      "end": 184.60000610351562
+    },
+    {
+      "word": "pembayaran",
+      "start": 184.60000610351562,
+      "end": 185.25999450683594
+    },
+    {
+      "word": "via",
+      "start": 185.25999450683594,
+      "end": 186.16000366210938
+    },
+    {
+      "word": "debit",
+      "start": 186.16000366210938,
+      "end": 186.75999450683594
+    },
+    {
+      "word": "atau",
+      "start": 186.75999450683594,
+      "end": 187.0800018310547
+    },
+    {
+      "word": "transfer",
+      "start": 187.0800018310547,
+      "end": 187.47999572753906
+    },
+    {
+      "word": "maka",
+      "start": 187.72000122070312,
+      "end": 187.83999633789062
+    },
+    {
+      "word": "kita",
+      "start": 187.83999633789062,
+      "end": 188.0800018310547
+    },
+    {
+      "word": "bisa",
+      "start": 188.0800018310547,
+      "end": 188.4600067138672
+    },
+    {
+      "word": "memilih",
+      "start": 188.4600067138672,
+      "end": 189.1199951171875
+    },
+    {
+      "word": "pilihan",
+      "start": 189.1199951171875,
+      "end": 189.6999969482422
+    },
+    {
+      "word": "bank",
+      "start": 189.6999969482422,
+      "end": 190.0800018310547
+    },
+    {
+      "word": "mana",
+      "start": 190.0800018310547,
+      "end": 190.3000030517578
+    },
+    {
+      "word": "yang",
+      "start": 190.3000030517578,
+      "end": 190.44000244140625
+    },
+    {
+      "word": "akan",
+      "start": 190.44000244140625,
+      "end": 190.63999938964844
+    },
+    {
+      "word": "dituju",
+      "start": 190.63999938964844,
+      "end": 190.94000244140625
+    },
+    {
+      "word": "Kemudian",
+      "start": 191.22000122070312,
+      "end": 191.5399932861328
+    },
+    {
+      "word": "kita",
+      "start": 191.5399932861328,
+      "end": 191.8000030517578
+    },
+    {
+      "word": "memasukkan",
+      "start": 191.8000030517578,
+      "end": 193.6199951171875
+    },
+    {
+      "word": "nilai",
+      "start": 193.6199951171875,
+      "end": 194.27999877929688
+    },
+    {
+      "word": "pembayarannya",
+      "start": 194.27999877929688,
+      "end": 195.39999389648438
+    },
+    {
+      "word": "Jika",
+      "start": 198.0,
+      "end": 198.0
+    },
+    {
+      "word": "sudah",
+      "start": 198.0,
+      "end": 198.4600067138672
+    },
+    {
+      "word": "klik",
+      "start": 199.02000427246094,
+      "end": 199.25999450683594
+    },
+    {
+      "word": "simpan",
+      "start": 199.25999450683594,
+      "end": 199.60000610351562
+    },
+    {
+      "word": "pembayaran",
+      "start": 199.60000610351562,
+      "end": 200.0800018310547
+    },
+    {
+      "word": "Proses",
+      "start": 203.0399932861328,
+      "end": 203.8800048828125
+    },
+    {
+      "word": "selanjutnya",
+      "start": 203.8800048828125,
+      "end": 204.27999877929688
+    },
+    {
+      "word": "adalah",
+      "start": 204.27999877929688,
+      "end": 205.3800048828125
+    },
+    {
+      "word": "cetak",
+      "start": 205.3800048828125,
+      "end": 205.8000030517578
+    },
+    {
+      "word": "nota",
+      "start": 205.8000030517578,
+      "end": 206.05999755859375
+    },
+    {
+      "word": "Ini",
+      "start": 207.25999450683594,
+      "end": 207.33999633789062
+    },
+    {
+      "word": "adalah",
+      "start": 207.33999633789062,
+      "end": 207.89999389648438
+    },
+    {
+      "word": "tampilan",
+      "start": 207.89999389648438,
+      "end": 209.0
+    },
+    {
+      "word": "dari",
+      "start": 209.0,
+      "end": 209.66000366210938
+    },
+    {
+      "word": "nota",
+      "start": 209.66000366210938,
+      "end": 209.8800048828125
+    },
+    {
+      "word": "suku",
+      "start": 209.8800048828125,
+      "end": 210.1999969482422
+    },
+    {
+      "word": "cadang",
+      "start": 210.1999969482422,
+      "end": 210.72000122070312
+    },
+    {
+      "word": "untuk",
+      "start": 210.72000122070312,
+      "end": 211.39999389648438
+    },
+    {
+      "word": "penjualan",
+      "start": 211.39999389648438,
+      "end": 211.83999633789062
+    },
+    {
+      "word": "langsung",
+      "start": 211.83999633789062,
+      "end": 212.1999969482422
+    },
+    {
+      "word": "Ya",
+      "start": 214.67999267578125,
+      "end": 214.77999877929688
+    },
+    {
+      "word": "dibegian",
+      "start": 214.77999877929688,
+      "end": 214.97999572753906
+    },
+    {
+      "word": "proses",
+      "start": 214.97999572753906,
+      "end": 215.6199951171875
+    },
+    {
+      "word": "untuk",
+      "start": 215.6199951171875,
+      "end": 216.6999969482422
+    },
+    {
+      "word": "direct",
+      "start": 216.6999969482422,
+      "end": 217.74000549316406
+    },
+    {
+      "word": "sales",
+      "start": 217.74000549316406,
+      "end": 217.97999572753906
+    },
+    {
+      "word": "atau",
+      "start": 217.97999572753906,
+      "end": 218.25999450683594
+    },
+    {
+      "word": "penjualan",
+      "start": 218.25999450683594,
+      "end": 218.75999450683594
+    },
+    {
+      "word": "superpot",
+      "start": 218.75999450683594,
+      "end": 219.1199951171875
+    },
+    {
+      "word": "secara",
+      "start": 219.1199951171875,
+      "end": 219.39999389648438
+    },
+    {
+      "word": "langsung",
+      "start": 219.39999389648438,
+      "end": 220.16000366210938
+    },
+    {
+      "word": "Semoga",
+      "start": 220.55999755859375,
+      "end": 220.55999755859375
+    },
+    {
+      "word": "dapat",
+      "start": 220.55999755859375,
+      "end": 220.82000732421875
+    },
+    {
+      "word": "membantu",
+      "start": 220.82000732421875,
+      "end": 221.32000732421875
+    },
+    {
+      "word": "dan",
+      "start": 221.86000061035156,
+      "end": 222.74000549316406
+    },
+    {
+      "word": "sampai",
+      "start": 222.74000549316406,
+      "end": 222.83999633789062
+    },
+    {
+      "word": "ketemu",
+      "start": 222.83999633789062,
+      "end": 223.1199951171875
+    },
+    {
+      "word": "pada",
+      "start": 223.1199951171875,
+      "end": 223.5399932861328
+    },
+    {
+      "word": "modul",
+      "start": 223.5399932861328,
+      "end": 223.94000244140625
+    },
+    {
+      "word": "berikutnya",
+      "start": 223.94000244140625,
+      "end": 224.52000427246094
+    },
+    {
+      "word": "Terima",
+      "start": 224.8000030517578,
+      "end": 224.8000030517578
+    },
+    {
+      "word": "kasih",
+      "start": 224.8000030517578,
+      "end": 225.0399932861328
+    }
+  ],
+  "raw_result": {
+    "duration": 227.32000732421875,
+    "language": "indonesian",
+    "text": "Kali ini kita akan menjelaskan tentang proses penjualan suku cadang secara langsung atau direct sales. Dengan kata lain, konsumen membeli suku cadang atau aksesoris, kemudian langsung dibawa pulang. Kita bisa masuk ke menu suku cadang, kemudian pilih pengeluaran retail. Kemudian pada saat ada konsumen yang datang bertanya terkait dengan suku cadang, admin bisa mengetikkan kode suku cadang atau nama suku cadang yang dicari di sini. Kemudian memastikan ketersediaan stok yang ada dan harga jual. Pada saat kita sampaikan ke konsumen dan konsumen setuju dengan harga yang kita tawarkan, kemudian kita bisa menanyakan apakah suku cadang tersebut ingin dipasang sekalian di bengkel atau langsung dibawa pulang. Jika konsumen menginginkan suku cadang tersebut dipasang di bengkel, maka proses cukup sampai di sini, kemudian kita bisa melanjutkan ke proses penerimaan servis. Namun jika konsumen hanya ingin membeli suku cadang tersebut dan langsung dibawa pulang, maka proses dilanjutkan dengan klik tombol tambah. Kemudian kita pilih jenis transaksinya, direct sales. Kemudian di sini bisa kita ketikkan nama konsumennya atau nama perusahaan juga bisa. Setelah itu kita klik dulu tombol simpan. Setelah nomor NFC keluar, maka kita pilih atau kita klik suku cadang yang kita cari tadi. Kemudian bisa dipilih jenis pembayarannya akan dilakukan, apakah tunai, atkes, atau pembayar secara kredit. Setelah ini kita lakukan pembayaran tunai, kemudian berapa kuantiti yang ingin dibeli, kemudian bisa memberikan diskon jika ada, kemudian klik tombol simpan. Selanjutnya jika misalkan masih ada suku cadang yang ingin dibeli lagi oleh konsumen, kita bisa kembali mengetikkan suku cadang yang diinginkan. Kemudian kita pilih suku cadang tersebut, kemudian berapa kuantiti yang ingin dibeli, kemudian memberikan diskon jika memang ada dalam persen maupun dalam rupiah, kemudian klik tombol simpan. Jika semua suku cadang yang diinginkan sudah dimasukkan ke dalam data, maka proses selanjutnya adalah klik tombol pembayaran. Pada pembayaran, kita bisa memastikan apakah konsumen membayar secara tunai, atau jika konsumen ingin melakukan pembayaran via debit atau transfer, maka kita bisa memilih pilihan bank mana yang akan dituju. Kemudian kita memasukkan nilai pembayarannya. Jika sudah, klik simpan pembayaran. Proses selanjutnya adalah cetak nota. Ini adalah tampilan dari nota suku cadang untuk penjualan langsung. Ya, dibegian proses untuk direct sales atau penjualan superpot secara langsung. Semoga dapat membantu, dan sampai ketemu pada modul berikutnya. Terima kasih.",
+    "segments": null,
+    "usage": {
+      "seconds": 228.0,
+      "type": "duration"
+    },
+    "words": [
+      {
+        "end": 2.940000057220459,
+        "start": 2.259999990463257,
+        "word": "Kali"
+      },
+      {
+        "end": 3.119999885559082,
+        "start": 2.940000057220459,
+        "word": "ini"
+      },
+      {
+        "end": 3.380000114440918,
+        "start": 3.119999885559082,
+        "word": "kita"
+      },
+      {
+        "end": 3.619999885559082,
+        "start": 3.380000114440918,
+        "word": "akan"
+      },
+      {
+        "end": 4.659999847412109,
+        "start": 3.619999885559082,
+        "word": "menjelaskan"
+      },
+      {
+        "end": 5.360000133514404,
+        "start": 4.659999847412109,
+        "word": "tentang"
+      },
+      {
+        "end": 5.900000095367432,
+        "start": 5.360000133514404,
+        "word": "proses"
+      },
+      {
+        "end": 6.760000228881836,
+        "start": 5.900000095367432,
+        "word": "penjualan"
+      },
+      {
+        "end": 6.920000076293945,
+        "start": 6.760000228881836,
+        "word": "suku"
+      },
+      {
+        "end": 7.139999866485596,
+        "start": 6.920000076293945,
+        "word": "cadang"
+      },
+      {
+        "end": 7.440000057220459,
+        "start": 7.139999866485596,
+        "word": "secara"
+      },
+      {
+        "end": 7.739999771118164,
+        "start": 7.440000057220459,
+        "word": "langsung"
+      },
+      {
+        "end": 8.039999961853027,
+        "start": 7.739999771118164,
+        "word": "atau"
+      },
+      {
+        "end": 8.479999542236328,
+        "start": 8.039999961853027,
+        "word": "direct"
+      },
+      {
+        "end": 8.779999732971191,
+        "start": 8.479999542236328,
+        "word": "sales"
+      },
+      {
+        "end": 9.4399995803833,
+        "start": 9.4399995803833,
+        "word": "Dengan"
+      },
+      {
+        "end": 9.65999984741211,
+        "start": 9.4399995803833,
+        "word": "kata"
+      },
+      {
+        "end": 10.0,
+        "start": 9.65999984741211,
+        "word": "lain"
+      },
+      {
+        "end": 11.0,
+        "start": 10.739999771118164,
+        "word": "konsumen"
+      },
+      {
+        "end": 11.819999694824219,
+        "start": 11.0,
+        "word": "membeli"
+      },
+      {
+        "end": 12.020000457763672,
+        "start": 11.819999694824219,
+        "word": "suku"
+      },
+      {
+        "end": 12.420000076293945,
+        "start": 12.020000457763672,
+        "word": "cadang"
+      },
+      {
+        "end": 12.9399995803833,
+        "start": 12.420000076293945,
+        "word": "atau"
+      },
+      {
+        "end": 13.479999542236328,
+        "start": 12.9399995803833,
+        "word": "aksesoris"
+      },
+      {
+        "end": 14.039999961853027,
+        "start": 13.640000343322754,
+        "word": "kemudian"
+      },
+      {
+        "end": 14.4399995803833,
+        "start": 14.039999961853027,
+        "word": "langsung"
+      },
+      {
+        "end": 14.760000228881836,
+        "start": 14.4399995803833,
+        "word": "dibawa"
+      },
+      {
+        "end": 15.100000381469727,
+        "start": 14.760000228881836,
+        "word": "pulang"
+      },
+      {
+        "end": 17.920000076293945,
+        "start": 17.799999237060547,
+        "word": "Kita"
+      },
+      {
+        "end": 18.18000030517578,
+        "start": 17.920000076293945,
+        "word": "bisa"
+      },
+      {
+        "end": 18.34000015258789,
+        "start": 18.18000030517578,
+        "word": "masuk"
+      },
+      {
+        "end": 18.559999465942383,
+        "start": 18.34000015258789,
+        "word": "ke"
+      },
+      {
+        "end": 18.639999389648438,
+        "start": 18.559999465942383,
+        "word": "menu"
+      },
+      {
+        "end": 18.8799991607666,
+        "start": 18.639999389648438,
+        "word": "suku"
+      },
+      {
+        "end": 19.239999771118164,
+        "start": 18.8799991607666,
+        "word": "cadang"
+      },
+      {
+        "end": 20.420000076293945,
+        "start": 19.920000076293945,
+        "word": "kemudian"
+      },
+      {
+        "end": 20.760000228881836,
+        "start": 20.420000076293945,
+        "word": "pilih"
+      },
+      {
+        "end": 21.399999618530273,
+        "start": 20.760000228881836,
+        "word": "pengeluaran"
+      },
+      {
+        "end": 21.920000076293945,
+        "start": 21.399999618530273,
+        "word": "retail"
+      },
+      {
+        "end": 28.1200008392334,
+        "start": 27.459999084472656,
+        "word": "Kemudian"
+      },
+      {
+        "end": 28.34000015258789,
+        "start": 28.1200008392334,
+        "word": "pada"
+      },
+      {
+        "end": 28.540000915527344,
+        "start": 28.34000015258789,
+        "word": "saat"
+      },
+      {
+        "end": 29.420000076293945,
+        "start": 28.540000915527344,
+        "word": "ada"
+      },
+      {
+        "end": 29.440000534057617,
+        "start": 29.420000076293945,
+        "word": "konsumen"
+      },
+      {
+        "end": 29.65999984741211,
+        "start": 29.440000534057617,
+        "word": "yang"
+      },
+      {
+        "end": 29.81999969482422,
+        "start": 29.65999984741211,
+        "word": "datang"
+      },
+      {
+        "end": 30.459999084472656,
+        "start": 29.81999969482422,
+        "word": "bertanya"
+      },
+      {
+        "end": 30.860000610351562,
+        "start": 30.459999084472656,
+        "word": "terkait"
+      },
+      {
+        "end": 31.299999237060547,
+        "start": 30.860000610351562,
+        "word": "dengan"
+      },
+      {
+        "end": 31.299999237060547,
+        "start": 31.299999237060547,
+        "word": "suku"
+      },
+      {
+        "end": 31.719999313354492,
+        "start": 31.299999237060547,
+        "word": "cadang"
+      },
+      {
+        "end": 32.599998474121094,
+        "start": 32.439998626708984,
+        "word": "admin"
+      },
+      {
+        "end": 33.20000076293945,
+        "start": 32.599998474121094,
+        "word": "bisa"
+      },
+      {
+        "end": 34.060001373291016,
+        "start": 33.20000076293945,
+        "word": "mengetikkan"
+      },
+      {
+        "end": 34.18000030517578,
+        "start": 34.060001373291016,
+        "word": "kode"
+      },
+      {
+        "end": 34.459999084472656,
+        "start": 34.18000030517578,
+        "word": "suku"
+      },
+      {
+        "end": 34.70000076293945,
+        "start": 34.459999084472656,
+        "word": "cadang"
+      },
+      {
+        "end": 35.02000045776367,
+        "start": 34.70000076293945,
+        "word": "atau"
+      },
+      {
+        "end": 35.279998779296875,
+        "start": 35.02000045776367,
+        "word": "nama"
+      },
+      {
+        "end": 35.5,
+        "start": 35.279998779296875,
+        "word": "suku"
+      },
+      {
+        "end": 35.779998779296875,
+        "start": 35.5,
+        "word": "cadang"
+      },
+      {
+        "end": 35.91999816894531,
+        "start": 35.779998779296875,
+        "word": "yang"
+      },
+      {
+        "end": 36.220001220703125,
+        "start": 35.91999816894531,
+        "word": "dicari"
+      },
+      {
+        "end": 37.2400016784668,
+        "start": 36.220001220703125,
+        "word": "di"
+      },
+      {
+        "end": 37.2400016784668,
+        "start": 37.2400016784668,
+        "word": "sini"
+      },
+      {
+        "end": 38.47999954223633,
+        "start": 38.34000015258789,
+        "word": "Kemudian"
+      },
+      {
+        "end": 39.060001373291016,
+        "start": 38.47999954223633,
+        "word": "memastikan"
+      },
+      {
+        "end": 40.040000915527344,
+        "start": 39.060001373291016,
+        "word": "ketersediaan"
+      },
+      {
+        "end": 40.380001068115234,
+        "start": 40.040000915527344,
+        "word": "stok"
+      },
+      {
+        "end": 40.84000015258789,
+        "start": 40.380001068115234,
+        "word": "yang"
+      },
+      {
+        "end": 41.13999938964844,
+        "start": 40.84000015258789,
+        "word": "ada"
+      },
+      {
+        "end": 41.779998779296875,
+        "start": 41.13999938964844,
+        "word": "dan"
+      },
+      {
+        "end": 42.02000045776367,
+        "start": 41.779998779296875,
+        "word": "harga"
+      },
+      {
+        "end": 42.63999938964844,
+        "start": 42.02000045776367,
+        "word": "jual"
+      },
+      {
+        "end": 43.439998626708984,
+        "start": 42.63999938964844,
+        "word": "Pada"
+      },
+      {
+        "end": 43.7400016784668,
+        "start": 43.439998626708984,
+        "word": "saat"
+      },
+      {
+        "end": 44.060001373291016,
+        "start": 43.7400016784668,
+        "word": "kita"
+      },
+      {
+        "end": 44.29999923706055,
+        "start": 44.060001373291016,
+        "word": "sampaikan"
+      },
+      {
+        "end": 44.720001220703125,
+        "start": 44.29999923706055,
+        "word": "ke"
+      },
+      {
+        "end": 44.84000015258789,
+        "start": 44.720001220703125,
+        "word": "konsumen"
+      },
+      {
+        "end": 45.2599983215332,
+        "start": 44.84000015258789,
+        "word": "dan"
+      },
+      {
+        "end": 45.779998779296875,
+        "start": 45.2599983215332,
+        "word": "konsumen"
+      },
+      {
+        "end": 47.040000915527344,
+        "start": 45.779998779296875,
+        "word": "setuju"
+      },
+      {
+        "end": 48.20000076293945,
+        "start": 47.040000915527344,
+        "word": "dengan"
+      },
+      {
+        "end": 48.70000076293945,
+        "start": 48.20000076293945,
+        "word": "harga"
+      },
+      {
+        "end": 48.86000061035156,
+        "start": 48.70000076293945,
+        "word": "yang"
+      },
+      {
+        "end": 49.220001220703125,
+        "start": 48.86000061035156,
+        "word": "kita"
+      },
+      {
+        "end": 49.65999984741211,
+        "start": 49.220001220703125,
+        "word": "tawarkan"
+      },
+      {
+        "end": 50.560001373291016,
+        "start": 50.41999816894531,
+        "word": "kemudian"
+      },
+      {
+        "end": 50.779998779296875,
+        "start": 50.560001373291016,
+        "word": "kita"
+      },
+      {
+        "end": 51.040000915527344,
+        "start": 50.779998779296875,
+        "word": "bisa"
+      },
+      {
+        "end": 51.41999816894531,
+        "start": 51.040000915527344,
+        "word": "menanyakan"
+      },
+      {
+        "end": 52.0,
+        "start": 51.41999816894531,
+        "word": "apakah"
+      },
+      {
+        "end": 52.380001068115234,
+        "start": 52.0,
+        "word": "suku"
+      },
+      {
+        "end": 52.560001373291016,
+        "start": 52.380001068115234,
+        "word": "cadang"
+      },
+      {
+        "end": 52.959999084472656,
+        "start": 52.560001373291016,
+        "word": "tersebut"
+      },
+      {
+        "end": 53.439998626708984,
+        "start": 52.959999084472656,
+        "word": "ingin"
+      },
+      {
+        "end": 53.900001525878906,
+        "start": 53.439998626708984,
+        "word": "dipasang"
+      },
+      {
+        "end": 54.400001525878906,
+        "start": 53.900001525878906,
+        "word": "sekalian"
+      },
+      {
+        "end": 54.779998779296875,
+        "start": 54.400001525878906,
+        "word": "di"
+      },
+      {
+        "end": 54.97999954223633,
+        "start": 54.779998779296875,
+        "word": "bengkel"
+      },
+      {
+        "end": 55.619998931884766,
+        "start": 54.97999954223633,
+        "word": "atau"
+      },
+      {
+        "end": 56.02000045776367,
+        "start": 55.619998931884766,
+        "word": "langsung"
+      },
+      {
+        "end": 56.29999923706055,
+        "start": 56.02000045776367,
+        "word": "dibawa"
+      },
+      {
+        "end": 56.619998931884766,
+        "start": 56.29999923706055,
+        "word": "pulang"
+      },
+      {
+        "end": 57.79999923706055,
+        "start": 57.7599983215332,
+        "word": "Jika"
+      },
+      {
+        "end": 58.220001220703125,
+        "start": 57.79999923706055,
+        "word": "konsumen"
+      },
+      {
+        "end": 59.400001525878906,
+        "start": 58.220001220703125,
+        "word": "menginginkan"
+      },
+      {
+        "end": 59.599998474121094,
+        "start": 59.400001525878906,
+        "word": "suku"
+      },
+      {
+        "end": 59.779998779296875,
+        "start": 59.599998474121094,
+        "word": "cadang"
+      },
+      {
+        "end": 60.2599983215332,
+        "start": 59.779998779296875,
+        "word": "tersebut"
+      },
+      {
+        "end": 61.36000061035156,
+        "start": 60.2599983215332,
+        "word": "dipasang"
+      },
+      {
+        "end": 61.7599983215332,
+        "start": 61.36000061035156,
+        "word": "di"
+      },
+      {
+        "end": 61.939998626708984,
+        "start": 61.7599983215332,
+        "word": "bengkel"
+      },
+      {
+        "end": 62.7599983215332,
+        "start": 62.5,
+        "word": "maka"
+      },
+      {
+        "end": 63.060001373291016,
+        "start": 62.7599983215332,
+        "word": "proses"
+      },
+      {
+        "end": 63.36000061035156,
+        "start": 63.060001373291016,
+        "word": "cukup"
+      },
+      {
+        "end": 63.68000030517578,
+        "start": 63.36000061035156,
+        "word": "sampai"
+      },
+      {
+        "end": 63.91999816894531,
+        "start": 63.68000030517578,
+        "word": "di"
+      },
+      {
+        "end": 64.05999755859375,
+        "start": 63.91999816894531,
+        "word": "sini"
+      },
+      {
+        "end": 64.58000183105469,
+        "start": 64.41999816894531,
+        "word": "kemudian"
+      },
+      {
+        "end": 64.86000061035156,
+        "start": 64.58000183105469,
+        "word": "kita"
+      },
+      {
+        "end": 65.16000366210938,
+        "start": 64.86000061035156,
+        "word": "bisa"
+      },
+      {
+        "end": 65.81999969482422,
+        "start": 65.16000366210938,
+        "word": "melanjutkan"
+      },
+      {
+        "end": 66.44000244140625,
+        "start": 65.81999969482422,
+        "word": "ke"
+      },
+      {
+        "end": 66.4800033569336,
+        "start": 66.44000244140625,
+        "word": "proses"
+      },
+      {
+        "end": 66.9000015258789,
+        "start": 66.4800033569336,
+        "word": "penerimaan"
+      },
+      {
+        "end": 67.45999908447266,
+        "start": 66.9000015258789,
+        "word": "servis"
+      },
+      {
+        "end": 70.23999786376953,
+        "start": 69.45999908447266,
+        "word": "Namun"
+      },
+      {
+        "end": 70.5199966430664,
+        "start": 70.23999786376953,
+        "word": "jika"
+      },
+      {
+        "end": 71.0999984741211,
+        "start": 70.5199966430664,
+        "word": "konsumen"
+      },
+      {
+        "end": 72.73999786376953,
+        "start": 71.0999984741211,
+        "word": "hanya"
+      },
+      {
+        "end": 72.9000015258789,
+        "start": 72.73999786376953,
+        "word": "ingin"
+      },
+      {
+        "end": 73.5999984741211,
+        "start": 72.9000015258789,
+        "word": "membeli"
+      },
+      {
+        "end": 73.86000061035156,
+        "start": 73.5999984741211,
+        "word": "suku"
+      },
+      {
+        "end": 74.0199966430664,
+        "start": 73.86000061035156,
+        "word": "cadang"
+      },
+      {
+        "end": 74.41999816894531,
+        "start": 74.0199966430664,
+        "word": "tersebut"
+      },
+      {
+        "end": 74.80000305175781,
+        "start": 74.41999816894531,
+        "word": "dan"
+      },
+      {
+        "end": 75.12000274658203,
+        "start": 74.80000305175781,
+        "word": "langsung"
+      },
+      {
+        "end": 75.45999908447266,
+        "start": 75.12000274658203,
+        "word": "dibawa"
+      },
+      {
+        "end": 75.81999969482422,
+        "start": 75.45999908447266,
+        "word": "pulang"
+      },
+      {
+        "end": 76.83999633789062,
+        "start": 76.45999908447266,
+        "word": "maka"
+      },
+      {
+        "end": 77.26000213623047,
+        "start": 76.83999633789062,
+        "word": "proses"
+      },
+      {
+        "end": 78.5999984741211,
+        "start": 77.26000213623047,
+        "word": "dilanjutkan"
+      },
+      {
+        "end": 79.05999755859375,
+        "start": 78.5999984741211,
+        "word": "dengan"
+      },
+      {
+        "end": 79.22000122070312,
+        "start": 79.05999755859375,
+        "word": "klik"
+      },
+      {
+        "end": 79.44000244140625,
+        "start": 79.22000122070312,
+        "word": "tombol"
+      },
+      {
+        "end": 79.94000244140625,
+        "start": 79.44000244140625,
+        "word": "tambah"
+      },
+      {
+        "end": 82.19999694824219,
+        "start": 81.86000061035156,
+        "word": "Kemudian"
+      },
+      {
+        "end": 82.80000305175781,
+        "start": 82.19999694824219,
+        "word": "kita"
+      },
+      {
+        "end": 82.94000244140625,
+        "start": 82.80000305175781,
+        "word": "pilih"
+      },
+      {
+        "end": 83.33999633789062,
+        "start": 82.94000244140625,
+        "word": "jenis"
+      },
+      {
+        "end": 84.08000183105469,
+        "start": 83.33999633789062,
+        "word": "transaksinya"
+      },
+      {
+        "end": 84.58000183105469,
+        "start": 84.36000061035156,
+        "word": "direct"
+      },
+      {
+        "end": 85.0,
+        "start": 84.58000183105469,
+        "word": "sales"
+      },
+      {
+        "end": 87.23999786376953,
+        "start": 87.04000091552734,
+        "word": "Kemudian"
+      },
+      {
+        "end": 88.0,
+        "start": 87.23999786376953,
+        "word": "di"
+      },
+      {
+        "end": 88.0,
+        "start": 88.0,
+        "word": "sini"
+      },
+      {
+        "end": 88.22000122070312,
+        "start": 88.0,
+        "word": "bisa"
+      },
+      {
+        "end": 88.5199966430664,
+        "start": 88.22000122070312,
+        "word": "kita"
+      },
+      {
+        "end": 89.0,
+        "start": 88.5199966430664,
+        "word": "ketikkan"
+      },
+      {
+        "end": 89.18000030517578,
+        "start": 89.0,
+        "word": "nama"
+      },
+      {
+        "end": 90.31999969482422,
+        "start": 89.18000030517578,
+        "word": "konsumennya"
+      },
+      {
+        "end": 91.36000061035156,
+        "start": 90.31999969482422,
+        "word": "atau"
+      },
+      {
+        "end": 91.58000183105469,
+        "start": 91.36000061035156,
+        "word": "nama"
+      },
+      {
+        "end": 92.16000366210938,
+        "start": 91.58000183105469,
+        "word": "perusahaan"
+      },
+      {
+        "end": 92.5199966430664,
+        "start": 92.16000366210938,
+        "word": "juga"
+      },
+      {
+        "end": 92.72000122070312,
+        "start": 92.5199966430664,
+        "word": "bisa"
+      },
+      {
+        "end": 96.16000366210938,
+        "start": 95.31999969482422,
+        "word": "Setelah"
+      },
+      {
+        "end": 96.33999633789062,
+        "start": 96.16000366210938,
+        "word": "itu"
+      },
+      {
+        "end": 96.77999877929688,
+        "start": 96.33999633789062,
+        "word": "kita"
+      },
+      {
+        "end": 96.87999725341797,
+        "start": 96.77999877929688,
+        "word": "klik"
+      },
+      {
+        "end": 97.27999877929688,
+        "start": 96.87999725341797,
+        "word": "dulu"
+      },
+      {
+        "end": 97.4000015258789,
+        "start": 97.27999877929688,
+        "word": "tombol"
+      },
+      {
+        "end": 97.81999969482422,
+        "start": 97.4000015258789,
+        "word": "simpan"
+      },
+      {
+        "end": 101.19999694824219,
+        "start": 101.0199966430664,
+        "word": "Setelah"
+      },
+      {
+        "end": 101.5,
+        "start": 101.19999694824219,
+        "word": "nomor"
+      },
+      {
+        "end": 101.94000244140625,
+        "start": 101.5,
+        "word": "NFC"
+      },
+      {
+        "end": 102.37999725341797,
+        "start": 101.94000244140625,
+        "word": "keluar"
+      },
+      {
+        "end": 103.18000030517578,
+        "start": 102.9800033569336,
+        "word": "maka"
+      },
+      {
+        "end": 103.81999969482422,
+        "start": 103.18000030517578,
+        "word": "kita"
+      },
+      {
+        "end": 104.13999938964844,
+        "start": 103.81999969482422,
+        "word": "pilih"
+      },
+      {
+        "end": 104.27999877929688,
+        "start": 104.13999938964844,
+        "word": "atau"
+      },
+      {
+        "end": 104.80000305175781,
+        "start": 104.27999877929688,
+        "word": "kita"
+      },
+      {
+        "end": 104.86000061035156,
+        "start": 104.80000305175781,
+        "word": "klik"
+      },
+      {
+        "end": 105.37999725341797,
+        "start": 104.86000061035156,
+        "word": "suku"
+      },
+      {
+        "end": 105.5,
+        "start": 105.37999725341797,
+        "word": "cadang"
+      },
+      {
+        "end": 105.63999938964844,
+        "start": 105.5,
+        "word": "yang"
+      },
+      {
+        "end": 106.30000305175781,
+        "start": 105.63999938964844,
+        "word": "kita"
+      },
+      {
+        "end": 106.44000244140625,
+        "start": 106.30000305175781,
+        "word": "cari"
+      },
+      {
+        "end": 106.69999694824219,
+        "start": 106.44000244140625,
+        "word": "tadi"
+      },
+      {
+        "end": 109.0,
+        "start": 108.58000183105469,
+        "word": "Kemudian"
+      },
+      {
+        "end": 109.62000274658203,
+        "start": 109.0,
+        "word": "bisa"
+      },
+      {
+        "end": 110.44000244140625,
+        "start": 109.62000274658203,
+        "word": "dipilih"
+      },
+      {
+        "end": 111.0199966430664,
+        "start": 110.44000244140625,
+        "word": "jenis"
+      },
+      {
+        "end": 111.58000183105469,
+        "start": 111.0199966430664,
+        "word": "pembayarannya"
+      },
+      {
+        "end": 111.77999877929688,
+        "start": 111.58000183105469,
+        "word": "akan"
+      },
+      {
+        "end": 112.0999984741211,
+        "start": 111.77999877929688,
+        "word": "dilakukan"
+      },
+      {
+        "end": 113.0199966430664,
+        "start": 112.30000305175781,
+        "word": "apakah"
+      },
+      {
+        "end": 113.58000183105469,
+        "start": 113.0199966430664,
+        "word": "tunai"
+      },
+      {
+        "end": 114.18000030517578,
+        "start": 114.12000274658203,
+        "word": "atkes"
+      },
+      {
+        "end": 114.80000305175781,
+        "start": 114.5,
+        "word": "atau"
+      },
+      {
+        "end": 115.27999877929688,
+        "start": 114.80000305175781,
+        "word": "pembayar"
+      },
+      {
+        "end": 115.69999694824219,
+        "start": 115.27999877929688,
+        "word": "secara"
+      },
+      {
+        "end": 116.04000091552734,
+        "start": 115.69999694824219,
+        "word": "kredit"
+      },
+      {
+        "end": 117.33999633789062,
+        "start": 116.9800033569336,
+        "word": "Setelah"
+      },
+      {
+        "end": 117.69999694824219,
+        "start": 117.33999633789062,
+        "word": "ini"
+      },
+      {
+        "end": 118.19999694824219,
+        "start": 117.69999694824219,
+        "word": "kita"
+      },
+      {
+        "end": 118.80000305175781,
+        "start": 118.19999694824219,
+        "word": "lakukan"
+      },
+      {
+        "end": 119.31999969482422,
+        "start": 118.80000305175781,
+        "word": "pembayaran"
+      },
+      {
+        "end": 119.76000213623047,
+        "start": 119.31999969482422,
+        "word": "tunai"
+      },
+      {
+        "end": 121.63999938964844,
+        "start": 120.31999969482422,
+        "word": "kemudian"
+      },
+      {
+        "end": 122.0,
+        "start": 121.63999938964844,
+        "word": "berapa"
+      },
+      {
+        "end": 122.5,
+        "start": 122.0,
+        "word": "kuantiti"
+      },
+      {
+        "end": 122.66000366210938,
+        "start": 122.5,
+        "word": "yang"
+      },
+      {
+        "end": 122.86000061035156,
+        "start": 122.66000366210938,
+        "word": "ingin"
+      },
+      {
+        "end": 123.22000122070312,
+        "start": 122.86000061035156,
+        "word": "dibeli"
+      },
+      {
+        "end": 124.86000061035156,
+        "start": 124.5199966430664,
+        "word": "kemudian"
+      },
+      {
+        "end": 125.19999694824219,
+        "start": 124.86000061035156,
+        "word": "bisa"
+      },
+      {
+        "end": 125.54000091552734,
+        "start": 125.19999694824219,
+        "word": "memberikan"
+      },
+      {
+        "end": 126.0999984741211,
+        "start": 125.54000091552734,
+        "word": "diskon"
+      },
+      {
+        "end": 126.72000122070312,
+        "start": 126.0999984741211,
+        "word": "jika"
+      },
+      {
+        "end": 127.18000030517578,
+        "start": 126.72000122070312,
+        "word": "ada"
+      },
+      {
+        "end": 129.17999267578125,
+        "start": 129.02000427246094,
+        "word": "kemudian"
+      },
+      {
+        "end": 129.32000732421875,
+        "start": 129.17999267578125,
+        "word": "klik"
+      },
+      {
+        "end": 129.55999755859375,
+        "start": 129.32000732421875,
+        "word": "tombol"
+      },
+      {
+        "end": 129.9199981689453,
+        "start": 129.55999755859375,
+        "word": "simpan"
+      },
+      {
+        "end": 133.27999877929688,
+        "start": 133.0,
+        "word": "Selanjutnya"
+      },
+      {
+        "end": 133.4600067138672,
+        "start": 133.27999877929688,
+        "word": "jika"
+      },
+      {
+        "end": 134.1199951171875,
+        "start": 133.4600067138672,
+        "word": "misalkan"
+      },
+      {
+        "end": 134.36000061035156,
+        "start": 134.1199951171875,
+        "word": "masih"
+      },
+      {
+        "end": 134.94000244140625,
+        "start": 134.36000061035156,
+        "word": "ada"
+      },
+      {
+        "end": 135.17999267578125,
+        "start": 134.94000244140625,
+        "word": "suku"
+      },
+      {
+        "end": 135.33999633789062,
+        "start": 135.17999267578125,
+        "word": "cadang"
+      },
+      {
+        "end": 135.55999755859375,
+        "start": 135.33999633789062,
+        "word": "yang"
+      },
+      {
+        "end": 135.82000732421875,
+        "start": 135.55999755859375,
+        "word": "ingin"
+      },
+      {
+        "end": 136.16000366210938,
+        "start": 135.82000732421875,
+        "word": "dibeli"
+      },
+      {
+        "end": 136.52000427246094,
+        "start": 136.16000366210938,
+        "word": "lagi"
+      },
+      {
+        "end": 136.67999267578125,
+        "start": 136.52000427246094,
+        "word": "oleh"
+      },
+      {
+        "end": 137.1199951171875,
+        "start": 136.67999267578125,
+        "word": "konsumen"
+      },
+      {
+        "end": 138.0,
+        "start": 137.8000030517578,
+        "word": "kita"
+      },
+      {
+        "end": 138.63999938964844,
+        "start": 138.0,
+        "word": "bisa"
+      },
+      {
+        "end": 139.16000366210938,
+        "start": 138.63999938964844,
+        "word": "kembali"
+      },
+      {
+        "end": 139.89999389648438,
+        "start": 139.16000366210938,
+        "word": "mengetikkan"
+      },
+      {
+        "end": 139.9199981689453,
+        "start": 139.89999389648438,
+        "word": "suku"
+      },
+      {
+        "end": 140.22000122070312,
+        "start": 139.9199981689453,
+        "word": "cadang"
+      },
+      {
+        "end": 141.17999267578125,
+        "start": 140.22000122070312,
+        "word": "yang"
+      },
+      {
+        "end": 141.72000122070312,
+        "start": 141.17999267578125,
+        "word": "diinginkan"
+      },
+      {
+        "end": 143.27999877929688,
+        "start": 142.52000427246094,
+        "word": "Kemudian"
+      },
+      {
+        "end": 143.83999633789062,
+        "start": 143.27999877929688,
+        "word": "kita"
+      },
+      {
+        "end": 143.9199981689453,
+        "start": 143.83999633789062,
+        "word": "pilih"
+      },
+      {
+        "end": 144.13999938964844,
+        "start": 143.9199981689453,
+        "word": "suku"
+      },
+      {
+        "end": 144.32000732421875,
+        "start": 144.13999938964844,
+        "word": "cadang"
+      },
+      {
+        "end": 144.83999633789062,
+        "start": 144.32000732421875,
+        "word": "tersebut"
+      },
+      {
+        "end": 147.36000061035156,
+        "start": 146.97999572753906,
+        "word": "kemudian"
+      },
+      {
+        "end": 147.5399932861328,
+        "start": 147.36000061035156,
+        "word": "berapa"
+      },
+      {
+        "end": 148.0399932861328,
+        "start": 147.5399932861328,
+        "word": "kuantiti"
+      },
+      {
+        "end": 148.3000030517578,
+        "start": 148.0399932861328,
+        "word": "yang"
+      },
+      {
+        "end": 148.5800018310547,
+        "start": 148.3000030517578,
+        "word": "ingin"
+      },
+      {
+        "end": 148.9600067138672,
+        "start": 148.5800018310547,
+        "word": "dibeli"
+      },
+      {
+        "end": 150.8000030517578,
+        "start": 150.4199981689453,
+        "word": "kemudian"
+      },
+      {
+        "end": 151.05999755859375,
+        "start": 150.8000030517578,
+        "word": "memberikan"
+      },
+      {
+        "end": 151.4600067138672,
+        "start": 151.05999755859375,
+        "word": "diskon"
+      },
+      {
+        "end": 152.27999877929688,
+        "start": 151.4600067138672,
+        "word": "jika"
+      },
+      {
+        "end": 152.5,
+        "start": 152.27999877929688,
+        "word": "memang"
+      },
+      {
+        "end": 152.8800048828125,
+        "start": 152.5,
+        "word": "ada"
+      },
+      {
+        "end": 153.22000122070312,
+        "start": 152.8800048828125,
+        "word": "dalam"
+      },
+      {
+        "end": 153.9600067138672,
+        "start": 153.22000122070312,
+        "word": "persen"
+      },
+      {
+        "end": 154.13999938964844,
+        "start": 153.9600067138672,
+        "word": "maupun"
+      },
+      {
+        "end": 154.6199951171875,
+        "start": 154.13999938964844,
+        "word": "dalam"
+      },
+      {
+        "end": 154.8000030517578,
+        "start": 154.6199951171875,
+        "word": "rupiah"
+      },
+      {
+        "end": 156.22000122070312,
+        "start": 155.82000732421875,
+        "word": "kemudian"
+      },
+      {
+        "end": 156.77999877929688,
+        "start": 156.22000122070312,
+        "word": "klik"
+      },
+      {
+        "end": 157.0399932861328,
+        "start": 156.77999877929688,
+        "word": "tombol"
+      },
+      {
+        "end": 157.4199981689453,
+        "start": 157.0399932861328,
+        "word": "simpan"
+      },
+      {
+        "end": 160.44000244140625,
+        "start": 160.36000061035156,
+        "word": "Jika"
+      },
+      {
+        "end": 160.8000030517578,
+        "start": 160.44000244140625,
+        "word": "semua"
+      },
+      {
+        "end": 161.02000427246094,
+        "start": 160.8000030517578,
+        "word": "suku"
+      },
+      {
+        "end": 161.3000030517578,
+        "start": 161.02000427246094,
+        "word": "cadang"
+      },
+      {
+        "end": 161.47999572753906,
+        "start": 161.3000030517578,
+        "word": "yang"
+      },
+      {
+        "end": 162.0800018310547,
+        "start": 161.47999572753906,
+        "word": "diinginkan"
+      },
+      {
+        "end": 162.67999267578125,
+        "start": 162.0800018310547,
+        "word": "sudah"
+      },
+      {
+        "end": 163.25999450683594,
+        "start": 162.67999267578125,
+        "word": "dimasukkan"
+      },
+      {
+        "end": 163.52000427246094,
+        "start": 163.25999450683594,
+        "word": "ke"
+      },
+      {
+        "end": 163.9199981689453,
+        "start": 163.52000427246094,
+        "word": "dalam"
+      },
+      {
+        "end": 164.83999633789062,
+        "start": 163.9199981689453,
+        "word": "data"
+      },
+      {
+        "end": 166.10000610351562,
+        "start": 165.82000732421875,
+        "word": "maka"
+      },
+      {
+        "end": 166.3800048828125,
+        "start": 166.10000610351562,
+        "word": "proses"
+      },
+      {
+        "end": 166.75999450683594,
+        "start": 166.3800048828125,
+        "word": "selanjutnya"
+      },
+      {
+        "end": 167.39999389648438,
+        "start": 166.75999450683594,
+        "word": "adalah"
+      },
+      {
+        "end": 167.60000610351562,
+        "start": 167.39999389648438,
+        "word": "klik"
+      },
+      {
+        "end": 167.9199981689453,
+        "start": 167.60000610351562,
+        "word": "tombol"
+      },
+      {
+        "end": 168.5,
+        "start": 167.9199981689453,
+        "word": "pembayaran"
+      },
+      {
+        "end": 171.8000030517578,
+        "start": 171.72000122070312,
+        "word": "Pada"
+      },
+      {
+        "end": 172.39999389648438,
+        "start": 171.8000030517578,
+        "word": "pembayaran"
+      },
+      {
+        "end": 173.32000732421875,
+        "start": 173.17999267578125,
+        "word": "kita"
+      },
+      {
+        "end": 173.74000549316406,
+        "start": 173.32000732421875,
+        "word": "bisa"
+      },
+      {
+        "end": 174.33999633789062,
+        "start": 173.74000549316406,
+        "word": "memastikan"
+      },
+      {
+        "end": 174.94000244140625,
+        "start": 174.33999633789062,
+        "word": "apakah"
+      },
+      {
+        "end": 175.74000549316406,
+        "start": 174.94000244140625,
+        "word": "konsumen"
+      },
+      {
+        "end": 176.27999877929688,
+        "start": 175.74000549316406,
+        "word": "membayar"
+      },
+      {
+        "end": 176.6199951171875,
+        "start": 176.27999877929688,
+        "word": "secara"
+      },
+      {
+        "end": 177.47999572753906,
+        "start": 176.6199951171875,
+        "word": "tunai"
+      },
+      {
+        "end": 182.4199981689453,
+        "start": 178.36000061035156,
+        "word": "atau"
+      },
+      {
+        "end": 182.74000549316406,
+        "start": 182.4199981689453,
+        "word": "jika"
+      },
+      {
+        "end": 183.32000732421875,
+        "start": 182.74000549316406,
+        "word": "konsumen"
+      },
+      {
+        "end": 184.1199951171875,
+        "start": 183.32000732421875,
+        "word": "ingin"
+      },
+      {
+        "end": 184.60000610351562,
+        "start": 184.1199951171875,
+        "word": "melakukan"
+      },
+      {
+        "end": 185.25999450683594,
+        "start": 184.60000610351562,
+        "word": "pembayaran"
+      },
+      {
+        "end": 186.16000366210938,
+        "start": 185.25999450683594,
+        "word": "via"
+      },
+      {
+        "end": 186.75999450683594,
+        "start": 186.16000366210938,
+        "word": "debit"
+      },
+      {
+        "end": 187.0800018310547,
+        "start": 186.75999450683594,
+        "word": "atau"
+      },
+      {
+        "end": 187.47999572753906,
+        "start": 187.0800018310547,
+        "word": "transfer"
+      },
+      {
+        "end": 187.83999633789062,
+        "start": 187.72000122070312,
+        "word": "maka"
+      },
+      {
+        "end": 188.0800018310547,
+        "start": 187.83999633789062,
+        "word": "kita"
+      },
+      {
+        "end": 188.4600067138672,
+        "start": 188.0800018310547,
+        "word": "bisa"
+      },
+      {
+        "end": 189.1199951171875,
+        "start": 188.4600067138672,
+        "word": "memilih"
+      },
+      {
+        "end": 189.6999969482422,
+        "start": 189.1199951171875,
+        "word": "pilihan"
+      },
+      {
+        "end": 190.0800018310547,
+        "start": 189.6999969482422,
+        "word": "bank"
+      },
+      {
+        "end": 190.3000030517578,
+        "start": 190.0800018310547,
+        "word": "mana"
+      },
+      {
+        "end": 190.44000244140625,
+        "start": 190.3000030517578,
+        "word": "yang"
+      },
+      {
+        "end": 190.63999938964844,
+        "start": 190.44000244140625,
+        "word": "akan"
+      },
+      {
+        "end": 190.94000244140625,
+        "start": 190.63999938964844,
+        "word": "dituju"
+      },
+      {
+        "end": 191.5399932861328,
+        "start": 191.22000122070312,
+        "word": "Kemudian"
+      },
+      {
+        "end": 191.8000030517578,
+        "start": 191.5399932861328,
+        "word": "kita"
+      },
+      {
+        "end": 193.6199951171875,
+        "start": 191.8000030517578,
+        "word": "memasukkan"
+      },
+      {
+        "end": 194.27999877929688,
+        "start": 193.6199951171875,
+        "word": "nilai"
+      },
+      {
+        "end": 195.39999389648438,
+        "start": 194.27999877929688,
+        "word": "pembayarannya"
+      },
+      {
+        "end": 198.0,
+        "start": 198.0,
+        "word": "Jika"
+      },
+      {
+        "end": 198.4600067138672,
+        "start": 198.0,
+        "word": "sudah"
+      },
+      {
+        "end": 199.25999450683594,
+        "start": 199.02000427246094,
+        "word": "klik"
+      },
+      {
+        "end": 199.60000610351562,
+        "start": 199.25999450683594,
+        "word": "simpan"
+      },
+      {
+        "end": 200.0800018310547,
+        "start": 199.60000610351562,
+        "word": "pembayaran"
+      },
+      {
+        "end": 203.8800048828125,
+        "start": 203.0399932861328,
+        "word": "Proses"
+      },
+      {
+        "end": 204.27999877929688,
+        "start": 203.8800048828125,
+        "word": "selanjutnya"
+      },
+      {
+        "end": 205.3800048828125,
+        "start": 204.27999877929688,
+        "word": "adalah"
+      },
+      {
+        "end": 205.8000030517578,
+        "start": 205.3800048828125,
+        "word": "cetak"
+      },
+      {
+        "end": 206.05999755859375,
+        "start": 205.8000030517578,
+        "word": "nota"
+      },
+      {
+        "end": 207.33999633789062,
+        "start": 207.25999450683594,
+        "word": "Ini"
+      },
+      {
+        "end": 207.89999389648438,
+        "start": 207.33999633789062,
+        "word": "adalah"
+      },
+      {
+        "end": 209.0,
+        "start": 207.89999389648438,
+        "word": "tampilan"
+      },
+      {
+        "end": 209.66000366210938,
+        "start": 209.0,
+        "word": "dari"
+      },
+      {
+        "end": 209.8800048828125,
+        "start": 209.66000366210938,
+        "word": "nota"
+      },
+      {
+        "end": 210.1999969482422,
+        "start": 209.8800048828125,
+        "word": "suku"
+      },
+      {
+        "end": 210.72000122070312,
+        "start": 210.1999969482422,
+        "word": "cadang"
+      },
+      {
+        "end": 211.39999389648438,
+        "start": 210.72000122070312,
+        "word": "untuk"
+      },
+      {
+        "end": 211.83999633789062,
+        "start": 211.39999389648438,
+        "word": "penjualan"
+      },
+      {
+        "end": 212.1999969482422,
+        "start": 211.83999633789062,
+        "word": "langsung"
+      },
+      {
+        "end": 214.77999877929688,
+        "start": 214.67999267578125,
+        "word": "Ya"
+      },
+      {
+        "end": 214.97999572753906,
+        "start": 214.77999877929688,
+        "word": "dibegian"
+      },
+      {
+        "end": 215.6199951171875,
+        "start": 214.97999572753906,
+        "word": "proses"
+      },
+      {
+        "end": 216.6999969482422,
+        "start": 215.6199951171875,
+        "word": "untuk"
+      },
+      {
+        "end": 217.74000549316406,
+        "start": 216.6999969482422,
+        "word": "direct"
+      },
+      {
+        "end": 217.97999572753906,
+        "start": 217.74000549316406,
+        "word": "sales"
+      },
+      {
+        "end": 218.25999450683594,
+        "start": 217.97999572753906,
+        "word": "atau"
+      },
+      {
+        "end": 218.75999450683594,
+        "start": 218.25999450683594,
+        "word": "penjualan"
+      },
+      {
+        "end": 219.1199951171875,
+        "start": 218.75999450683594,
+        "word": "superpot"
+      },
+      {
+        "end": 219.39999389648438,
+        "start": 219.1199951171875,
+        "word": "secara"
+      },
+      {
+        "end": 220.16000366210938,
+        "start": 219.39999389648438,
+        "word": "langsung"
+      },
+      {
+        "end": 220.55999755859375,
+        "start": 220.55999755859375,
+        "word": "Semoga"
+      },
+      {
+        "end": 220.82000732421875,
+        "start": 220.55999755859375,
+        "word": "dapat"
+      },
+      {
+        "end": 221.32000732421875,
+        "start": 220.82000732421875,
+        "word": "membantu"
+      },
+      {
+        "end": 222.74000549316406,
+        "start": 221.86000061035156,
+        "word": "dan"
+      },
+      {
+        "end": 222.83999633789062,
+        "start": 222.74000549316406,
+        "word": "sampai"
+      },
+      {
+        "end": 223.1199951171875,
+        "start": 222.83999633789062,
+        "word": "ketemu"
+      },
+      {
+        "end": 223.5399932861328,
+        "start": 223.1199951171875,
+        "word": "pada"
+      },
+      {
+        "end": 223.94000244140625,
+        "start": 223.5399932861328,
+        "word": "modul"
+      },
+      {
+        "end": 224.52000427246094,
+        "start": 223.94000244140625,
+        "word": "berikutnya"
+      },
+      {
+        "end": 224.8000030517578,
+        "start": 224.8000030517578,
+        "word": "Terima"
+      },
+      {
+        "end": 225.0399932861328,
+        "start": 224.8000030517578,
+        "word": "kasih"
+      }
+    ],
+    "task": "transcribe"
+  }
+}

@@ -1,0 +1,1048 @@
+{
+  "schema_version": "0.2",
+  "cloud_id": "cloud:multi",
+  "clouds": [
+    {
+      "id": "cloud:e_siap_tutorial",
+      "type": "Cloud",
+      "props": {
+        "name": "E-Siap Tutorial",
+        "description": "Tutorials for the E-Siap application."
+      },
+      "procedures": [
+        {
+          "id": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+          "type": "Procedure",
+          "props": {
+            "title": "Tutorial E-Siap _ Penerimaan Stok Gudang",
+            "summary": "This tutorial explains the process of receiving spare parts or purchasing spare parts in the E-Siap application. It covers navigating to the stock receipt menu, adding new entries, inputting invoice and delivery order numbers, selecting the supplier, confirming the invoice date, choosing the purchase type (cash or credit), and saving the initial entry. It then details how to add spare parts, including entering the part code or name, purchase price, and any applicable discounts (percentage or fixed value). The process also allows for adding multiple spare parts from the same purchase order.",
+            "source_type": "video",
+            "video_index_in_file": null
+          },
+          "actions": [
+            {
+              "id": "act:klik_tombol",
+              "type": "Action",
+              "props": {
+                "name": "klik_tombol"
+              }
+            },
+            {
+              "id": "act:masuk_menu",
+              "type": "Action",
+              "props": {
+                "name": "masuk_menu"
+              }
+            },
+            {
+              "id": "act:masukkan_harga_pembelian",
+              "type": "Action",
+              "props": {
+                "name": "masukkan_harga_pembelian"
+              }
+            },
+            {
+              "id": "act:masukkan_nomor",
+              "type": "Action",
+              "props": {
+                "name": "masukkan_nomor"
+              }
+            },
+            {
+              "id": "act:masukkan_suku_cadang",
+              "type": "Action",
+              "props": {
+                "name": "masukkan_suku_cadang"
+              }
+            },
+            {
+              "id": "act:pastikan_diskon",
+              "type": "Action",
+              "props": {
+                "name": "pastikan_diskon"
+              }
+            },
+            {
+              "id": "act:pastikan_tanggal",
+              "type": "Action",
+              "props": {
+                "name": "pastikan_tanggal"
+              }
+            },
+            {
+              "id": "act:pilih_jenis_pembelian",
+              "type": "Action",
+              "props": {
+                "name": "pilih_jenis_pembelian"
+              }
+            },
+            {
+              "id": "act:pilih_kode",
+              "type": "Action",
+              "props": {
+                "name": "pilih_kode"
+              }
+            },
+            {
+              "id": "act:pilih_menu",
+              "type": "Action",
+              "props": {
+                "name": "pilih_menu"
+              }
+            },
+            {
+              "id": "act:simpan",
+              "type": "Action",
+              "props": {
+                "name": "simpan"
+              }
+            },
+            {
+              "id": "act:tambahkan_suku_cadang_lain",
+              "type": "Action",
+              "props": {
+                "name": "tambahkan_suku_cadang_lain"
+              }
+            }
+          ],
+          "entities": [
+            {
+              "id": "ent:harga_pembelian",
+              "type": "Entity",
+              "props": {
+                "name": "harga pembelian",
+                "canonical": "harga_pembelian",
+                "entity_class": "harga"
+              }
+            },
+            {
+              "id": "ent:hutang_supplier",
+              "type": "Entity",
+              "props": {
+                "name": "hutang supplier",
+                "canonical": "hutang_supplier",
+                "entity_class": "akun_keuangan"
+              }
+            },
+            {
+              "id": "ent:jenis_pembelian",
+              "type": "Entity",
+              "props": {
+                "name": "jenis pembelian",
+                "canonical": "jenis_pembelian",
+                "entity_class": "tipe_transaksi"
+              }
+            },
+            {
+              "id": "ent:kode_suku_cadang",
+              "type": "Entity",
+              "props": {
+                "name": "kode suku cadang",
+                "canonical": "kode_suku_cadang",
+                "entity_class": "kode"
+              }
+            },
+            {
+              "id": "ent:kode_supplier",
+              "type": "Entity",
+              "props": {
+                "name": "kode supplier",
+                "canonical": "kode_supplier",
+                "entity_class": "kode"
+              }
+            },
+            {
+              "id": "ent:menu_penerimaan_stok_gudang",
+              "type": "Entity",
+              "props": {
+                "name": "menu penerimaan stok gudang",
+                "canonical": "menu_penerimaan_stok_gudang",
+                "entity_class": "menu"
+              }
+            },
+            {
+              "id": "ent:menu_suku_cadang",
+              "type": "Entity",
+              "props": {
+                "name": "menu suku cadang",
+                "canonical": "menu_suku_cadang",
+                "entity_class": "menu"
+              }
+            },
+            {
+              "id": "ent:nama_suku_cadang",
+              "type": "Entity",
+              "props": {
+                "name": "nama suku cadang",
+                "canonical": "nama_suku_cadang",
+                "entity_class": "nama"
+              }
+            },
+            {
+              "id": "ent:nilai_rupiah",
+              "type": "Entity",
+              "props": {
+                "name": "nilai rupiah",
+                "canonical": "nilai_rupiah",
+                "entity_class": "mata_uang"
+              }
+            },
+            {
+              "id": "ent:nomor_faktur",
+              "type": "Entity",
+              "props": {
+                "name": "nomor faktur",
+                "canonical": "nomor_faktur",
+                "entity_class": "nomor_dokumen"
+              }
+            },
+            {
+              "id": "ent:nomor_nota_pembelian",
+              "type": "Entity",
+              "props": {
+                "name": "nomor nota pembelian",
+                "canonical": "nomor_nota_pembelian",
+                "entity_class": "nomor_dokumen"
+              }
+            },
+            {
+              "id": "ent:nomor_surat_jalan",
+              "type": "Entity",
+              "props": {
+                "name": "nomor surat jalan",
+                "canonical": "nomor_surat_jalan",
+                "entity_class": "nomor_dokumen"
+              }
+            },
+            {
+              "id": "ent:nota_pembelian",
+              "type": "Entity",
+              "props": {
+                "name": "nota pembelian",
+                "canonical": "nota_pembelian",
+                "entity_class": "dokumen"
+              }
+            },
+            {
+              "id": "ent:pembelian_cash",
+              "type": "Entity",
+              "props": {
+                "name": "pembelian cash",
+                "canonical": "pembelian_cash",
+                "entity_class": "tipe_transaksi"
+              }
+            },
+            {
+              "id": "ent:pembelian_kredit",
+              "type": "Entity",
+              "props": {
+                "name": "pembelian kredit",
+                "canonical": "pembelian_kredit",
+                "entity_class": "tipe_transaksi"
+              }
+            },
+            {
+              "id": "ent:pembelian_suku_cadang",
+              "type": "Entity",
+              "props": {
+                "name": "pembelian suku cadang",
+                "canonical": "pembelian_suku_cadang",
+                "entity_class": "entity"
+              }
+            },
+            {
+              "id": "ent:pembelian_tunai",
+              "type": "Entity",
+              "props": {
+                "name": "pembelian tunai",
+                "canonical": "pembelian_tunai",
+                "entity_class": "tipe_transaksi"
+              }
+            },
+            {
+              "id": "ent:persentase",
+              "type": "Entity",
+              "props": {
+                "name": "persentase",
+                "canonical": "persentase",
+                "entity_class": "unit_ukuran"
+              }
+            },
+            {
+              "id": "ent:proses_keuangan",
+              "type": "Entity",
+              "props": {
+                "name": "proses keuangan",
+                "canonical": "proses_keuangan",
+                "entity_class": "proses_bisnis"
+              }
+            },
+            {
+              "id": "ent:suku_cadang",
+              "type": "Entity",
+              "props": {
+                "name": "suku cadang",
+                "canonical": "suku_cadang",
+                "entity_class": "entity"
+              }
+            },
+            {
+              "id": "ent:suku_cadang_lain",
+              "type": "Entity",
+              "props": {
+                "name": "suku cadang lain",
+                "canonical": "suku_cadang_lain",
+                "entity_class": "item_stok"
+              }
+            },
+            {
+              "id": "ent:supplier",
+              "type": "Entity",
+              "props": {
+                "name": "supplier",
+                "canonical": "supplier",
+                "entity_class": "entitas_bisnis"
+              }
+            },
+            {
+              "id": "ent:tanggal_faktur",
+              "type": "Entity",
+              "props": {
+                "name": "tanggal faktur",
+                "canonical": "tanggal_faktur",
+                "entity_class": "tanggal"
+              }
+            },
+            {
+              "id": "ent:tanggal_jatuh_tempo",
+              "type": "Entity",
+              "props": {
+                "name": "tanggal jatuh tempo",
+                "canonical": "tanggal_jatuh_tempo",
+                "entity_class": "tanggal"
+              }
+            },
+            {
+              "id": "ent:tipe_pembelian_reguler",
+              "type": "Entity",
+              "props": {
+                "name": "tipe pembelian reguler",
+                "canonical": "tipe_pembelian_reguler",
+                "entity_class": "tipe_transaksi"
+              }
+            },
+            {
+              "id": "ent:tombol_simpan",
+              "type": "Entity",
+              "props": {
+                "name": "tombol simpan",
+                "canonical": "tombol_simpan",
+                "entity_class": "tombol"
+              }
+            },
+            {
+              "id": "ent:tombol_tambah",
+              "type": "Entity",
+              "props": {
+                "name": "tombol tambah",
+                "canonical": "tombol_tambah",
+                "entity_class": "tombol"
+              }
+            }
+          ],
+          "timeline": [
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:1",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:01.980",
+                  "end_time": "00:00:09.440",
+                  "segment_id_local": 1,
+                  "caption": "",
+                  "speech": "Berikut ini kita akan menjelaskan tentang proses penerimaan suku cadang atau pembelian suku cadang"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:00",
+                "type": "Step",
+                "props": {
+                  "idx": 0,
+                  "label": "Penjelasan tentang proses penerimaan atau pembelian suku cadang."
+                },
+                "action_bindings": [],
+                "entity_bindings": [
+                  {
+                    "id": "ent:suku_cadang",
+                    "edge_props": {
+                      "role": "target_prosedur"
+                    }
+                  },
+                  {
+                    "id": "ent:pembelian_suku_cadang",
+                    "edge_props": {
+                      "role": "target_prosedur"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:2",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:10.880",
+                  "end_time": "00:00:15.940",
+                  "segment_id_local": 2,
+                  "caption": "",
+                  "speech": "Silakan masuk ke menu suku cadang kemudian pilih menu penerimaan stok gudang"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:01",
+                "type": "Step",
+                "props": {
+                  "idx": 1,
+                  "label": "Masuk ke menu suku cadang dan pilih menu penerimaan stok gudang."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:masuk_menu",
+                    "edge_props": {}
+                  },
+                  {
+                    "id": "act:pilih_menu",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:menu_suku_cadang",
+                    "edge_props": {
+                      "role": "menu_sumber"
+                    }
+                  },
+                  {
+                    "id": "ent:menu_penerimaan_stok_gudang",
+                    "edge_props": {
+                      "role": "menu_target"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:3",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:20.740",
+                  "end_time": "00:00:22.020",
+                  "segment_id_local": 3,
+                  "caption": "",
+                  "speech": "Selanjutnya kita klik tombol tambah"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:02",
+                "type": "Step",
+                "props": {
+                  "idx": 2,
+                  "label": "Klik tombol tambah."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:klik_tombol",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:tombol_tambah",
+                    "edge_props": {
+                      "role": "tombol_aksi"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:4",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:23.260",
+                  "end_time": "00:00:27.860",
+                  "segment_id_local": 4,
+                  "caption": "",
+                  "speech": "kemudian kita masukkan nomor faktur atau nota pembelian dari supplier"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:03",
+                "type": "Step",
+                "props": {
+                  "idx": 3,
+                  "label": "Masukkan nomor faktur atau nota pembelian dari supplier."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:masukkan_nomor",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:nomor_faktur",
+                    "edge_props": {
+                      "role": "nomor_dokumen_input"
+                    }
+                  },
+                  {
+                    "id": "ent:nomor_nota_pembelian",
+                    "edge_props": {
+                      "role": "nomor_dokumen_input"
+                    }
+                  },
+                  {
+                    "id": "ent:supplier",
+                    "edge_props": {
+                      "role": "entitas_asal"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:5",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:28.860",
+                  "end_time": "00:00:31.040",
+                  "segment_id_local": 5,
+                  "caption": "",
+                  "speech": "Kemudian juga nomor surat jalan"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:04",
+                "type": "Step",
+                "props": {
+                  "idx": 4,
+                  "label": "Masukkan nomor surat jalan."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:masukkan_nomor",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:nomor_surat_jalan",
+                    "edge_props": {
+                      "role": "nomor_dokumen_input"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:6",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:33.160",
+                  "end_time": "00:00:35.400",
+                  "segment_id_local": 6,
+                  "caption": "",
+                  "speech": "Kemudian kita pilih kode supplier"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:05",
+                "type": "Step",
+                "props": {
+                  "idx": 5,
+                  "label": "Pilih kode supplier."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:pilih_kode",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:kode_supplier",
+                    "edge_props": {
+                      "role": "kode_input"
+                    }
+                  },
+                  {
+                    "id": "ent:supplier",
+                    "edge_props": {
+                      "role": "entitas_target"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:7",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:39.080",
+                  "end_time": "00:00:41.340",
+                  "segment_id_local": 7,
+                  "caption": "",
+                  "speech": "Selanjutnya kita pastikan tanggal faktur sesuai"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:06",
+                "type": "Step",
+                "props": {
+                  "idx": 6,
+                  "label": "Pastikan tanggal faktur sesuai."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:pastikan_tanggal",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:tanggal_faktur",
+                    "edge_props": {
+                      "role": "tanggal_target"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:8",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:43.720",
+                  "end_time": "00:00:52.500",
+                  "segment_id_local": 8,
+                  "caption": "",
+                  "speech": "Lalu kita pilih jenis pembelian kita apakah kita pembeliannya tunai atau kita pembeliannya secara kredit"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:07",
+                "type": "Step",
+                "props": {
+                  "idx": 7,
+                  "label": "Pilih jenis pembelian: tunai atau kredit."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:pilih_jenis_pembelian",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:jenis_pembelian",
+                    "edge_props": {
+                      "role": "tipe_transaksi_dipilih"
+                    }
+                  },
+                  {
+                    "id": "ent:pembelian_tunai",
+                    "edge_props": {
+                      "role": "opsi_pembelian"
+                    }
+                  },
+                  {
+                    "id": "ent:pembelian_kredit",
+                    "edge_props": {
+                      "role": "opsi_pembelian"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:9",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:52.500",
+                  "end_time": "00:01:02.120",
+                  "segment_id_local": 9,
+                  "caption": "",
+                  "speech": "Jadi kalau misalkan kredit maka Anda bisa memilih tipe pembelian reguler kemudian dilanjutkan dengan pemilihan tanggal jatuh temponya kapan"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:08",
+                "type": "Step",
+                "props": {
+                  "idx": 8,
+                  "label": "Jika kredit, pilih tipe pembelian reguler dan tanggal jatuh tempo."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:pilih_jenis_pembelian",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:tipe_pembelian_reguler",
+                    "edge_props": {
+                      "role": "tipe_pembelian_dipilih"
+                    }
+                  },
+                  {
+                    "id": "ent:tanggal_jatuh_tempo",
+                    "edge_props": {
+                      "role": "tanggal_input"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:10",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:01:03.340",
+                  "end_time": "00:01:24.390",
+                  "segment_id_local": 10,
+                  "caption": "",
+                  "speech": "Pada contoh kali ini kita gunakan dulu pembelian cash Jadi bedanya antara pembelian cash dengan kredit adalah nantinya ini akan berdampak pada proses di keuangan Jadi kalau misalkan kita pilihnya kredit atau reguler tadi maka secara otomatis di dalam proses keuangan akan ada pencatatan hutang supplier"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:09",
+                "type": "Step",
+                "props": {
+                  "idx": 9,
+                  "label": "Gunakan pembelian cash; kredit berdampak pada pencatatan hutang supplier di keuangan."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:pilih_jenis_pembelian",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:pembelian_cash",
+                    "edge_props": {
+                      "role": "tipe_pembelian_dipilih"
+                    }
+                  },
+                  {
+                    "id": "ent:proses_keuangan",
+                    "edge_props": {
+                      "role": "proses_terdampak"
+                    }
+                  },
+                  {
+                    "id": "ent:hutang_supplier",
+                    "edge_props": {
+                      "role": "akun_keuangan_terdampak"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:11",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:01:26.120",
+                  "end_time": "00:01:29.420",
+                  "segment_id_local": 11,
+                  "caption": "",
+                  "speech": "Sekarang kalau sudah sampai di sini kita klik tombol simpan"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:10",
+                "type": "Step",
+                "props": {
+                  "idx": 10,
+                  "label": "Klik tombol simpan."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:klik_tombol",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:tombol_simpan",
+                    "edge_props": {
+                      "role": "tombol_aksi"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:12",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:01:37.920",
+                  "end_time": "00:01:50.200",
+                  "segment_id_local": 12,
+                  "caption": "",
+                  "speech": "bisa memasukkan kode suku cadang atau nama suku cadang sesuai dengan nota pembelian kita Kemudian kita pilih Setelah itu kita"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:11",
+                "type": "Step",
+                "props": {
+                  "idx": 11,
+                  "label": "Masukkan kode atau nama suku cadang sesuai nota pembelian."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:masukkan_suku_cadang",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:kode_suku_cadang",
+                    "edge_props": {
+                      "role": "kode_input"
+                    }
+                  },
+                  {
+                    "id": "ent:nama_suku_cadang",
+                    "edge_props": {
+                      "role": "nama_input"
+                    }
+                  },
+                  {
+                    "id": "ent:nota_pembelian",
+                    "edge_props": {
+                      "role": "dokumen_referensi"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:13",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:01:50.200",
+                  "end_time": "00:01:54.780",
+                  "segment_id_local": 13,
+                  "caption": "",
+                  "speech": "masukkan harga pembelian sesuai dengan nota"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:12",
+                "type": "Step",
+                "props": {
+                  "idx": 12,
+                  "label": "Masukkan harga pembelian sesuai nota."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:masukkan_harga_pembelian",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:harga_pembelian",
+                    "edge_props": {
+                      "role": "harga_input"
+                    }
+                  },
+                  {
+                    "id": "ent:nota_pembelian",
+                    "edge_props": {
+                      "role": "dokumen_referensi"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:14",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:01:58.240",
+                  "end_time": "00:02:01.760",
+                  "segment_id_local": 14,
+                  "caption": "",
+                  "speech": "pembelian kita Kemudian kita pastikan jika"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:13",
+                "type": "Step",
+                "props": {
+                  "idx": 13,
+                  "label": "Pastikan detail pembelian."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:pastikan_diskon",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": []
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:15",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:02:06.960",
+                  "end_time": "00:02:18.440",
+                  "segment_id_local": 15,
+                  "caption": "",
+                  "speech": "apakah dalam bentuk persentase atau dalam nilai rupiah Kalau sudah kita Oke"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:14",
+                "type": "Step",
+                "props": {
+                  "idx": 14,
+                  "label": "Pastikan diskon dalam bentuk persentase atau nilai rupiah."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:pastikan_diskon",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:persentase",
+                    "edge_props": {
+                      "role": "format_diskon"
+                    }
+                  },
+                  {
+                    "id": "ent:nilai_rupiah",
+                    "edge_props": {
+                      "role": "format_diskon"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:16",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:02:19.940",
+                  "end_time": "00:02:28.600",
+                  "segment_id_local": 16,
+                  "caption": "",
+                  "speech": "cadang lain di dalam satu nota maka itu bisa langsung ditambahkan Jadi kita cari lagi suku cadangnya bisa ketik kode atau nama seperti tadi kemudian kita"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:15",
+                "type": "Step",
+                "props": {
+                  "idx": 15,
+                  "label": "Tambahkan suku cadang lain dari nota yang sama."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:tambahkan_suku_cadang_lain",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:suku_cadang_lain",
+                    "edge_props": {
+                      "role": "item_stok_tambahan"
+                    }
+                  },
+                  {
+                    "id": "ent:kode_suku_cadang",
+                    "edge_props": {
+                      "role": "kode_input"
+                    }
+                  },
+                  {
+                    "id": "ent:nama_suku_cadang",
+                    "edge_props": {
+                      "role": "nama_input"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:17",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:02:29.420",
+                  "end_time": "00:02:36.480",
+                  "segment_id_local": 17,
+                  "caption": "",
+                  "speech": "Kemudian kita masukkan harga pembeliannya berapa di sini sesuai dengan nota"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:16",
+                "type": "Step",
+                "props": {
+                  "idx": 16,
+                  "label": "Masukkan harga pembelian sesuai nota."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:masukkan_harga_pembelian",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:harga_pembelian",
+                    "edge_props": {
+                      "role": "harga_input"
+                    }
+                  },
+                  {
+                    "id": "ent:nota_pembelian",
+                    "edge_props": {
+                      "role": "dokumen_referensi"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

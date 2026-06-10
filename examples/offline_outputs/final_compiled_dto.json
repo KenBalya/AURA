@@ -1,0 +1,4445 @@
+{
+  "schema_version": "0.2",
+  "cloud_id": "cloud:multi",
+  "nodes": [
+    {
+      "id": "cloud:e_siap_tutorial",
+      "type": "Cloud",
+      "props": {
+        "name": "E-Siap Tutorial",
+        "description": "Tutorials for the E-Siap application."
+      }
+    },
+    {
+      "id": "proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel",
+      "type": "Procedure",
+      "props": {
+        "title": "Tutorial E-Siap _ Cara Upload Stok Gudang Dengan File Excel",
+        "summary": "Tutorial ini menjelaskan cara mengunggah data stok gudang menggunakan file Excel di aplikasi E-Siap. Prosesnya meliputi masuk ke menu master, memilih impor stok dari Excel, mengunduh template, mengisi data pada template Excel, memastikan format angka benar (tanpa titik atau simbol rupiah), menyimpan file, kembali ke menu upload data, dan memilih opsi replace atau tambah stok.",
+        "source_type": "video",
+        "video_index_in_file": null
+      }
+    },
+    {
+      "id": "act:buka_file_downloaded",
+      "type": "Action",
+      "props": {
+        "name": "buka_file_downloaded"
+      }
+    },
+    {
+      "id": "act:copy_paste_data",
+      "type": "Action",
+      "props": {
+        "name": "copy_paste_data"
+      }
+    },
+    {
+      "id": "act:download_template",
+      "type": "Action",
+      "props": {
+        "name": "download_template"
+      }
+    },
+    {
+      "id": "act:gunakan_format_general",
+      "type": "Action",
+      "props": {
+        "name": "gunakan_format_general"
+      }
+    },
+    {
+      "id": "act:isi_kolom_data",
+      "type": "Action",
+      "props": {
+        "name": "isi_kolom_data"
+      }
+    },
+    {
+      "id": "act:kembali_menu_upload_data",
+      "type": "Action",
+      "props": {
+        "name": "kembali_menu_upload_data"
+      }
+    },
+    {
+      "id": "act:kosongkan_kolom_opsional",
+      "type": "Action",
+      "props": {
+        "name": "kosongkan_kolom_opsional"
+      }
+    },
+    {
+      "id": "act:masuk_menu_master",
+      "type": "Action",
+      "props": {
+        "name": "masuk_menu_master"
+      }
+    },
+    {
+      "id": "act:pastikan_format_angka",
+      "type": "Action",
+      "props": {
+        "name": "pastikan_format_angka"
+      }
+    },
+    {
+      "id": "act:pilih_import_stok_excel",
+      "type": "Action",
+      "props": {
+        "name": "pilih_import_stok_excel"
+      }
+    },
+    {
+      "id": "act:pilih_opsi_upload",
+      "type": "Action",
+      "props": {
+        "name": "pilih_opsi_upload"
+      }
+    },
+    {
+      "id": "act:simpan_file",
+      "type": "Action",
+      "props": {
+        "name": "simpan_file"
+      }
+    },
+    {
+      "id": "ent:data_stok",
+      "type": "Entity",
+      "props": {
+        "name": "Data Stok",
+        "canonical": "data_stok",
+        "entity_class": "data"
+      }
+    },
+    {
+      "id": "ent:file_excel",
+      "type": "Entity",
+      "props": {
+        "name": "File Excel",
+        "canonical": "file_excel",
+        "entity_class": "dokumen"
+      }
+    },
+    {
+      "id": "ent:format_general",
+      "type": "Entity",
+      "props": {
+        "name": "Format General",
+        "canonical": "format_general",
+        "entity_class": "format_angka"
+      }
+    },
+    {
+      "id": "ent:harga_beli",
+      "type": "Entity",
+      "props": {
+        "name": "Harga Beli",
+        "canonical": "harga_beli",
+        "entity_class": "kolom_data"
+      }
+    },
+    {
+      "id": "ent:harga_jual",
+      "type": "Entity",
+      "props": {
+        "name": "Harga Jual",
+        "canonical": "harga_jual",
+        "entity_class": "kolom_data"
+      }
+    },
+    {
+      "id": "ent:import_stok_dari_excel",
+      "type": "Entity",
+      "props": {
+        "name": "Import Stok dari Excel",
+        "canonical": "import_stok_dari_excel",
+        "entity_class": "fitur"
+      }
+    },
+    {
+      "id": "ent:kolom",
+      "type": "Entity",
+      "props": {
+        "name": "Kolom",
+        "canonical": "kolom",
+        "entity_class": "elemen_ui"
+      }
+    },
+    {
+      "id": "ent:menu_home",
+      "type": "Entity",
+      "props": {
+        "name": "Menu Home",
+        "canonical": "menu_home",
+        "entity_class": "menu"
+      }
+    },
+    {
+      "id": "ent:menu_master",
+      "type": "Entity",
+      "props": {
+        "name": "Menu Master",
+        "canonical": "menu_master",
+        "entity_class": "menu"
+      }
+    },
+    {
+      "id": "ent:menu_upload_data",
+      "type": "Entity",
+      "props": {
+        "name": "Menu Upload Data",
+        "canonical": "menu_upload_data",
+        "entity_class": "menu"
+      }
+    },
+    {
+      "id": "ent:nama_lain",
+      "type": "Entity",
+      "props": {
+        "name": "Nama lain",
+        "canonical": "nama_lain",
+        "entity_class": "kolom_data"
+      }
+    },
+    {
+      "id": "ent:rak",
+      "type": "Entity",
+      "props": {
+        "name": "Rak",
+        "canonical": "rak",
+        "entity_class": "kolom_data"
+      }
+    },
+    {
+      "id": "ent:replace",
+      "type": "Entity",
+      "props": {
+        "name": "Replace",
+        "canonical": "replace",
+        "entity_class": "opsi_upload"
+      }
+    },
+    {
+      "id": "ent:simbol_rupiah",
+      "type": "Entity",
+      "props": {
+        "name": "Simbol Rupiah",
+        "canonical": "simbol_rupiah",
+        "entity_class": "simbol"
+      }
+    },
+    {
+      "id": "ent:sistem",
+      "type": "Entity",
+      "props": {
+        "name": "Sistem",
+        "canonical": "sistem",
+        "entity_class": "sistem"
+      }
+    },
+    {
+      "id": "ent:tambah_stok",
+      "type": "Entity",
+      "props": {
+        "name": "Tambah Stok",
+        "canonical": "tambah_stok",
+        "entity_class": "opsi_upload"
+      }
+    },
+    {
+      "id": "ent:tanda_titik",
+      "type": "Entity",
+      "props": {
+        "name": "Tanda Titik",
+        "canonical": "tanda_titik",
+        "entity_class": "simbol"
+      }
+    },
+    {
+      "id": "ent:template",
+      "type": "Entity",
+      "props": {
+        "name": "Template",
+        "canonical": "template",
+        "entity_class": "dokumen"
+      }
+    },
+    {
+      "id": "ent:tombol_simpan",
+      "type": "Entity",
+      "props": {
+        "name": "Tombol Simpan",
+        "canonical": "tombol_simpan",
+        "entity_class": "tombol"
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:1",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:02.100",
+        "end_time": "00:00:09.580",
+        "segment_id_local": 1,
+        "caption": "",
+        "speech": "Sekarang kita akan membahas tentang bagaimana proses mengupload data stok awal dengan menggunakan file Excel"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:00",
+      "type": "Step",
+      "props": {
+        "idx": 0,
+        "label": "Membahas proses mengupload data stok awal menggunakan file Excel."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:2",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:11.320",
+        "end_time": "00:00:17.170",
+        "segment_id_local": 2,
+        "caption": "",
+        "speech": "Silahkan masuk ke menu master kemudian di sana ada pilihan import stok dari Excel"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:01",
+      "type": "Step",
+      "props": {
+        "idx": 1,
+        "label": "Masuk ke menu master dan pilih fitur import stok dari Excel."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:3",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:22.320",
+        "end_time": "00:00:25.660",
+        "segment_id_local": 3,
+        "caption": "",
+        "speech": "Lalu kita pilih download template di sini"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:02",
+      "type": "Step",
+      "props": {
+        "idx": 2,
+        "label": "Pilih untuk mengunduh template."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:4",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:28.860",
+        "end_time": "00:00:36.900",
+        "segment_id_local": 4,
+        "caption": "",
+        "speech": "Kemudian setelah file selesai didownload kemudian kita buka file yang sudah kita download tadi"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:03",
+      "type": "Step",
+      "props": {
+        "idx": 3,
+        "label": "Buka file template yang sudah diunduh."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:5",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:37.880",
+        "end_time": "00:00:48.420",
+        "segment_id_local": 5,
+        "caption": "",
+        "speech": "Kemudian di sini ada kolom kolom yang perlu diisi Jadi kalau misalkan kita sudah punya data silahkan tinggal di copy paste menyesuaikan kolom yang ada"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:04",
+      "type": "Step",
+      "props": {
+        "idx": 4,
+        "label": "Isi kolom-kolom yang diperlukan atau salin tempel data yang sudah ada."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:6",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:51.120",
+        "end_time": "00:00:57.180",
+        "segment_id_local": 6,
+        "caption": "",
+        "speech": "Untuk nama lain dan rak itu boleh dikosongkan Dan kolom harga beli dan harga jual dipastikan"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:05",
+      "type": "Step",
+      "props": {
+        "idx": 5,
+        "label": "Kolom nama lain dan rak boleh dikosongkan, pastikan kolom harga beli dan harga jual."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:7",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:58.520",
+        "end_time": "00:01:11.540",
+        "segment_id_local": 7,
+        "caption": "",
+        "speech": "Jangan ada tanda titik atau simbol rupiah Jika misalkan masih ada maka silahkan masuk ke menu home dan kita gunakan format general sehingga bentuk angkanya menjadi seperti ini"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:06",
+      "type": "Step",
+      "props": {
+        "idx": 6,
+        "label": "Pastikan tidak ada tanda titik atau simbol rupiah, gunakan format general jika perlu."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:8",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:01:12.880",
+        "end_time": "00:01:15.280",
+        "segment_id_local": 8,
+        "caption": "",
+        "speech": "Nah jika sudah silahkan klik tombol simpan"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:07",
+      "type": "Step",
+      "props": {
+        "idx": 7,
+        "label": "Klik tombol simpan."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:9",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:01:17.720",
+        "end_time": "00:01:20.780",
+        "segment_id_local": 9,
+        "caption": "",
+        "speech": "Selanjutnya kita kembali ke menu upload data"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:08",
+      "type": "Step",
+      "props": {
+        "idx": 8,
+        "label": "Kembali ke menu upload data."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:10",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:01:22.040",
+        "end_time": "00:01:35.720",
+        "segment_id_local": 10,
+        "caption": "",
+        "speech": "Di sini ada dua pilihan replace atau tambah stok Jadi kalau misalkan kita pilih yang replace maka data stok yang sudah ada di sistem itu akan dihapus dan akan diganti dengan jumlah stok yang ada di Excel yang akan kita upload"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:09",
+      "type": "Step",
+      "props": {
+        "idx": 9,
+        "label": "Pilih opsi upload: replace (menghapus data lama dan mengganti dengan data baru) atau tambah stok."
+      }
+    },
+    {
+      "id": "proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang",
+      "type": "Procedure",
+      "props": {
+        "title": "Tutorial E-Siap _ Direct Sales - Penjualan Suku Cadang",
+        "summary": "This tutorial explains the direct sales process for spare parts in the E-Siap application. It covers entering the spare parts menu, selecting retail expenses, searching for spare parts by code or name, checking stock availability and price, and then proceeding with either installation at the workshop or direct takeaway by the customer. For direct takeaway, the process involves adding a new transaction, selecting 'direct sales', entering customer details, saving, selecting the spare part, choosing the payment method (cash, bank transfer, or credit), applying discounts if any, and finally saving the transaction.",
+        "source_type": "video",
+        "video_index_in_file": null
+      }
+    },
+    {
+      "id": "act:berikan_diskon",
+      "type": "Action",
+      "props": {
+        "name": "berikan_diskon"
+      }
+    },
+    {
+      "id": "act:ketik_kode_atau_nama_suku_cadang",
+      "type": "Action",
+      "props": {
+        "name": "ketik_kode_atau_nama_suku_cadang"
+      }
+    },
+    {
+      "id": "act:ketik_nama_konsumen",
+      "type": "Action",
+      "props": {
+        "name": "ketik_nama_konsumen"
+      }
+    },
+    {
+      "id": "act:klik_tombol_simpan",
+      "type": "Action",
+      "props": {
+        "name": "klik_tombol_simpan"
+      }
+    },
+    {
+      "id": "act:klik_tombol_tambah",
+      "type": "Action",
+      "props": {
+        "name": "klik_tombol_tambah"
+      }
+    },
+    {
+      "id": "act:lakukan_pembayaran",
+      "type": "Action",
+      "props": {
+        "name": "lakukan_pembayaran"
+      }
+    },
+    {
+      "id": "act:lanjutkan_ke_penerimaan_servis",
+      "type": "Action",
+      "props": {
+        "name": "lanjutkan_ke_penerimaan_servis"
+      }
+    },
+    {
+      "id": "act:masuk_menu_suku_cadang",
+      "type": "Action",
+      "props": {
+        "name": "masuk_menu_suku_cadang"
+      }
+    },
+    {
+      "id": "act:pastikan_ketersediaan_stok",
+      "type": "Action",
+      "props": {
+        "name": "pastikan_ketersediaan_stok"
+      }
+    },
+    {
+      "id": "act:pilih_jenis_pembayaran",
+      "type": "Action",
+      "props": {
+        "name": "pilih_jenis_pembayaran"
+      }
+    },
+    {
+      "id": "act:pilih_jenis_transaksi_direct_sales",
+      "type": "Action",
+      "props": {
+        "name": "pilih_jenis_transaksi_direct_sales"
+      }
+    },
+    {
+      "id": "act:pilih_pengeluaran_retail",
+      "type": "Action",
+      "props": {
+        "name": "pilih_pengeluaran_retail"
+      }
+    },
+    {
+      "id": "act:pilih_suku_cadang",
+      "type": "Action",
+      "props": {
+        "name": "pilih_suku_cadang"
+      }
+    },
+    {
+      "id": "act:sampaikan_harga_ke_konsumen",
+      "type": "Action",
+      "props": {
+        "name": "sampaikan_harga_ke_konsumen"
+      }
+    },
+    {
+      "id": "act:tanyakan_pemasangan_atau_dibawa_pulang",
+      "type": "Action",
+      "props": {
+        "name": "tanyakan_pemasangan_atau_dibawa_pulang"
+      }
+    },
+    {
+      "id": "ent:atkes",
+      "type": "Entity",
+      "props": {
+        "name": "atkes",
+        "canonical": "atkes",
+        "entity_class": "metode_pembayaran"
+      }
+    },
+    {
+      "id": "ent:bengkel",
+      "type": "Entity",
+      "props": {
+        "name": "bengkel",
+        "canonical": "bengkel",
+        "entity_class": "lokasi"
+      }
+    },
+    {
+      "id": "ent:direct_sales",
+      "type": "Entity",
+      "props": {
+        "name": "direct sales",
+        "canonical": "direct_sales",
+        "entity_class": "jenis_transaksi"
+      }
+    },
+    {
+      "id": "ent:diskon",
+      "type": "Entity",
+      "props": {
+        "name": "diskon",
+        "canonical": "diskon",
+        "entity_class": "informasi"
+      }
+    },
+    {
+      "id": "ent:jenis_pembayaran",
+      "type": "Entity",
+      "props": {
+        "name": "jenis pembayaran",
+        "canonical": "jenis_pembayaran",
+        "entity_class": "informasi"
+      }
+    },
+    {
+      "id": "ent:jenis_transaksi",
+      "type": "Entity",
+      "props": {
+        "name": "jenis transaksi",
+        "canonical": "jenis_transaksi",
+        "entity_class": "informasi"
+      }
+    },
+    {
+      "id": "ent:ketersediaan_stok",
+      "type": "Entity",
+      "props": {
+        "name": "ketersediaan stok",
+        "canonical": "ketersediaan_stok",
+        "entity_class": "informasi"
+      }
+    },
+    {
+      "id": "ent:kode_suku_cadang",
+      "type": "Entity",
+      "props": {
+        "name": "kode suku cadang",
+        "canonical": "kode_suku_cadang",
+        "entity_class": "identifikasi"
+      }
+    },
+    {
+      "id": "ent:konsumen",
+      "type": "Entity",
+      "props": {
+        "name": "konsumen",
+        "canonical": "konsumen",
+        "entity_class": "pelanggan"
+      }
+    },
+    {
+      "id": "ent:kredit",
+      "type": "Entity",
+      "props": {
+        "name": "kredit",
+        "canonical": "kredit",
+        "entity_class": "metode_pembayaran"
+      }
+    },
+    {
+      "id": "ent:nama_konsumen",
+      "type": "Entity",
+      "props": {
+        "name": "nama konsumen",
+        "canonical": "nama_konsumen",
+        "entity_class": "identifikasi"
+      }
+    },
+    {
+      "id": "ent:nama_perusahaan",
+      "type": "Entity",
+      "props": {
+        "name": "nama perusahaan",
+        "canonical": "nama_perusahaan",
+        "entity_class": "identifikasi"
+      }
+    },
+    {
+      "id": "ent:nama_suku_cadang",
+      "type": "Entity",
+      "props": {
+        "name": "nama suku cadang",
+        "canonical": "nama_suku_cadang",
+        "entity_class": "identifikasi"
+      }
+    },
+    {
+      "id": "ent:penerimaan_servis",
+      "type": "Entity",
+      "props": {
+        "name": "penerimaan servis",
+        "canonical": "penerimaan_servis",
+        "entity_class": "proses"
+      }
+    },
+    {
+      "id": "ent:pengeluaran_retail",
+      "type": "Entity",
+      "props": {
+        "name": "pengeluaran retail",
+        "canonical": "pengeluaran_retail",
+        "entity_class": "transaksi"
+      }
+    },
+    {
+      "id": "ent:suku_cadang",
+      "type": "Entity",
+      "props": {
+        "name": "suku cadang",
+        "canonical": "suku_cadang",
+        "entity_class": "komponen_mesin"
+      }
+    },
+    {
+      "id": "ent:tombol_tambah",
+      "type": "Entity",
+      "props": {
+        "name": "tombol tambah",
+        "canonical": "tombol_tambah",
+        "entity_class": "kontrol_mesin"
+      }
+    },
+    {
+      "id": "ent:tunai",
+      "type": "Entity",
+      "props": {
+        "name": "tunai",
+        "canonical": "tunai",
+        "entity_class": "metode_pembayaran"
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:1",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:02.260",
+        "end_time": "00:00:08.780",
+        "segment_id_local": 1,
+        "caption": "",
+        "speech": "Kali ini kita akan menjelaskan tentang proses penjualan suku cadang secara langsung atau direct sales"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:00",
+      "type": "Step",
+      "props": {
+        "idx": 0,
+        "label": "Penjelasan tentang proses penjualan suku cadang secara langsung (direct sales)."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:2",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:09.440",
+        "end_time": "00:00:15.100",
+        "segment_id_local": 2,
+        "caption": "",
+        "speech": "kata lain konsumen membeli suku cadang atau aksesoris kemudian langsung dibawa pulang"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:01",
+      "type": "Step",
+      "props": {
+        "idx": 1,
+        "label": "Definisi direct sales: konsumen membeli suku cadang/aksesoris dan langsung dibawa pulang."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:3",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:17.800",
+        "end_time": "00:00:21.920",
+        "segment_id_local": 3,
+        "caption": "",
+        "speech": "Kita bisa masuk ke menu suku cadang kemudian pilih pengeluaran retail"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:02",
+      "type": "Step",
+      "props": {
+        "idx": 2,
+        "label": "Masuk ke menu suku cadang dan pilih pengeluaran retail."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:4",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:27.460",
+        "end_time": "00:00:40.380",
+        "segment_id_local": 4,
+        "caption": "",
+        "speech": "Kemudian pada saat ada konsumen yang datang bertanya terkait dengan suku cadang admin bisa mengetikkan kode suku cadang atau nama suku cadang yang dicari di sini Kemudian memastikan ketersediaan stok"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:03",
+      "type": "Step",
+      "props": {
+        "idx": 3,
+        "label": "Admin mengetikkan kode/nama suku cadang dan memastikan ketersediaan stok saat konsumen bertanya."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:5",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:40.840",
+        "end_time": "00:00:49.660",
+        "segment_id_local": 5,
+        "caption": "",
+        "speech": "ada dan harga jual Pada saat kita sampaikan ke konsumen dan konsumen setuju dengan harga yang kita tawarkan"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:04",
+      "type": "Step",
+      "props": {
+        "idx": 4,
+        "label": "Menyampaikan harga jual ke konsumen dan menunggu persetujuan."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:6",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:50.420",
+        "end_time": "00:00:56.620",
+        "segment_id_local": 6,
+        "caption": "",
+        "speech": "kemudian kita bisa menanyakan apakah suku cadang tersebut ingin dipasang sekalian di bengkel atau langsung dibawa pulang"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:05",
+      "type": "Step",
+      "props": {
+        "idx": 5,
+        "label": "Menanyakan apakah suku cadang ingin dipasang di bengkel atau dibawa pulang."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:7",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:57.760",
+        "end_time": "00:01:04.060",
+        "segment_id_local": 7,
+        "caption": "",
+        "speech": "Jika konsumen menginginkan suku cadang tersebut dipasang di bengkel maka proses cukup sampai di sini"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:06",
+      "type": "Step",
+      "props": {
+        "idx": 6,
+        "label": "Jika konsumen ingin dipasang di bengkel, proses selesai."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:8",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:01:04.420",
+        "end_time": "00:01:15.820",
+        "segment_id_local": 8,
+        "caption": "",
+        "speech": "kemudian kita bisa melanjutkan ke proses penerimaan servis Namun jika konsumen hanya ingin membeli suku cadang tersebut dan langsung dibawa pulang"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:07",
+      "type": "Step",
+      "props": {
+        "idx": 7,
+        "label": "Jika konsumen hanya membeli suku cadang untuk dibawa pulang, lanjutkan ke proses penerimaan servis."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:9",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:01:16.460",
+        "end_time": "00:01:32.720",
+        "segment_id_local": 9,
+        "caption": "",
+        "speech": "maka proses dilanjutkan dengan klik tombol tambah Kemudian kita pilih jenis transaksinya direct sales Kemudian di sini bisa kita ketikkan nama konsumennya atau nama perusahaan juga bisa"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:08",
+      "type": "Step",
+      "props": {
+        "idx": 8,
+        "label": "Klik tombol tambah, pilih jenis transaksi 'direct sales', dan ketik nama konsumen/perusahaan."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:10",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:01:33.000",
+        "end_time": "00:01:41.720",
+        "segment_id_local": 10,
+        "caption": "",
+        "speech": "Setelah itu kita klik dulu tombol simpan Setelah nomor"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:09",
+      "type": "Step",
+      "props": {
+        "idx": 9,
+        "label": "Klik tombol simpan."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:11",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:01:42.520",
+        "end_time": "00:02:00.080",
+        "segment_id_local": 11,
+        "caption": "",
+        "speech": "maka kita pilih atau kita klik suku cadang yang kita cari tadi Kemudian bisa dipilih jenis pembayarannya akan dilakukan apakah tunai atkes atau kredit Setelah lakukan pembayaran tunai"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:10",
+      "type": "Step",
+      "props": {
+        "idx": 10,
+        "label": "Pilih suku cadang yang dicari, lalu pilih jenis pembayaran (tunai, atkes, atau kredit)."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:12",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:02:03.040",
+        "end_time": "00:02:06.060",
+        "segment_id_local": 12,
+        "caption": "",
+        "speech": "dibeli kemudian bisa memberikan diskon"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:11",
+      "type": "Step",
+      "props": {
+        "idx": 11,
+        "label": "Lakukan pembayaran dan berikan diskon jika perlu."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:13",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:02:07.260",
+        "end_time": "00:02:12.200",
+        "segment_id_local": 13,
+        "caption": "",
+        "speech": "kemudian klik tombol simpan"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:12",
+      "type": "Step",
+      "props": {
+        "idx": 12,
+        "label": "Klik tombol simpan."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:14",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:02:14.680",
+        "end_time": "00:02:23.940",
+        "segment_id_local": 14,
+        "caption": "",
+        "speech": "suku cadang yang ingin dibeli lagi oleh konsumen kita bisa kembali mengetikkan suku cadang yang Kemudian kita pilih"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:13",
+      "type": "Step",
+      "props": {
+        "idx": 13,
+        "label": "Untuk membeli suku cadang lagi, ketik dan pilih suku cadang yang diinginkan."
+      }
+    },
+    {
+      "id": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "type": "Procedure",
+      "props": {
+        "title": "Tutorial E-Siap _ Penerimaan Stok Gudang",
+        "summary": "This tutorial explains the process of receiving spare parts or purchasing spare parts in the E-Siap application. It covers navigating to the stock receipt menu, adding new entries, inputting invoice and delivery order numbers, selecting the supplier, confirming the invoice date, choosing the purchase type (cash or credit), and saving the initial entry. It then details how to add spare parts, including entering the part code or name, purchase price, and any applicable discounts (percentage or fixed value). The process also allows for adding multiple spare parts from the same purchase order.",
+        "source_type": "video",
+        "video_index_in_file": null
+      }
+    },
+    {
+      "id": "act:klik_tombol",
+      "type": "Action",
+      "props": {
+        "name": "klik_tombol"
+      }
+    },
+    {
+      "id": "act:masuk_menu",
+      "type": "Action",
+      "props": {
+        "name": "masuk_menu"
+      }
+    },
+    {
+      "id": "act:masukkan_harga_pembelian",
+      "type": "Action",
+      "props": {
+        "name": "masukkan_harga_pembelian"
+      }
+    },
+    {
+      "id": "act:masukkan_nomor",
+      "type": "Action",
+      "props": {
+        "name": "masukkan_nomor"
+      }
+    },
+    {
+      "id": "act:masukkan_suku_cadang",
+      "type": "Action",
+      "props": {
+        "name": "masukkan_suku_cadang"
+      }
+    },
+    {
+      "id": "act:pastikan_diskon",
+      "type": "Action",
+      "props": {
+        "name": "pastikan_diskon"
+      }
+    },
+    {
+      "id": "act:pastikan_tanggal",
+      "type": "Action",
+      "props": {
+        "name": "pastikan_tanggal"
+      }
+    },
+    {
+      "id": "act:pilih_jenis_pembelian",
+      "type": "Action",
+      "props": {
+        "name": "pilih_jenis_pembelian"
+      }
+    },
+    {
+      "id": "act:pilih_kode",
+      "type": "Action",
+      "props": {
+        "name": "pilih_kode"
+      }
+    },
+    {
+      "id": "act:pilih_menu",
+      "type": "Action",
+      "props": {
+        "name": "pilih_menu"
+      }
+    },
+    {
+      "id": "act:simpan",
+      "type": "Action",
+      "props": {
+        "name": "simpan"
+      }
+    },
+    {
+      "id": "act:tambahkan_suku_cadang_lain",
+      "type": "Action",
+      "props": {
+        "name": "tambahkan_suku_cadang_lain"
+      }
+    },
+    {
+      "id": "ent:harga_pembelian",
+      "type": "Entity",
+      "props": {
+        "name": "harga pembelian",
+        "canonical": "harga_pembelian",
+        "entity_class": "harga"
+      }
+    },
+    {
+      "id": "ent:hutang_supplier",
+      "type": "Entity",
+      "props": {
+        "name": "hutang supplier",
+        "canonical": "hutang_supplier",
+        "entity_class": "akun_keuangan"
+      }
+    },
+    {
+      "id": "ent:jenis_pembelian",
+      "type": "Entity",
+      "props": {
+        "name": "jenis pembelian",
+        "canonical": "jenis_pembelian",
+        "entity_class": "tipe_transaksi"
+      }
+    },
+    {
+      "id": "ent:kode_supplier",
+      "type": "Entity",
+      "props": {
+        "name": "kode supplier",
+        "canonical": "kode_supplier",
+        "entity_class": "kode"
+      }
+    },
+    {
+      "id": "ent:menu_penerimaan_stok_gudang",
+      "type": "Entity",
+      "props": {
+        "name": "menu penerimaan stok gudang",
+        "canonical": "menu_penerimaan_stok_gudang",
+        "entity_class": "menu"
+      }
+    },
+    {
+      "id": "ent:menu_suku_cadang",
+      "type": "Entity",
+      "props": {
+        "name": "menu suku cadang",
+        "canonical": "menu_suku_cadang",
+        "entity_class": "menu"
+      }
+    },
+    {
+      "id": "ent:nilai_rupiah",
+      "type": "Entity",
+      "props": {
+        "name": "nilai rupiah",
+        "canonical": "nilai_rupiah",
+        "entity_class": "mata_uang"
+      }
+    },
+    {
+      "id": "ent:nomor_faktur",
+      "type": "Entity",
+      "props": {
+        "name": "nomor faktur",
+        "canonical": "nomor_faktur",
+        "entity_class": "nomor_dokumen"
+      }
+    },
+    {
+      "id": "ent:nomor_nota_pembelian",
+      "type": "Entity",
+      "props": {
+        "name": "nomor nota pembelian",
+        "canonical": "nomor_nota_pembelian",
+        "entity_class": "nomor_dokumen"
+      }
+    },
+    {
+      "id": "ent:nomor_surat_jalan",
+      "type": "Entity",
+      "props": {
+        "name": "nomor surat jalan",
+        "canonical": "nomor_surat_jalan",
+        "entity_class": "nomor_dokumen"
+      }
+    },
+    {
+      "id": "ent:nota_pembelian",
+      "type": "Entity",
+      "props": {
+        "name": "nota pembelian",
+        "canonical": "nota_pembelian",
+        "entity_class": "dokumen"
+      }
+    },
+    {
+      "id": "ent:pembelian_cash",
+      "type": "Entity",
+      "props": {
+        "name": "pembelian cash",
+        "canonical": "pembelian_cash",
+        "entity_class": "tipe_transaksi"
+      }
+    },
+    {
+      "id": "ent:pembelian_kredit",
+      "type": "Entity",
+      "props": {
+        "name": "pembelian kredit",
+        "canonical": "pembelian_kredit",
+        "entity_class": "tipe_transaksi"
+      }
+    },
+    {
+      "id": "ent:pembelian_suku_cadang",
+      "type": "Entity",
+      "props": {
+        "name": "pembelian suku cadang",
+        "canonical": "pembelian_suku_cadang",
+        "entity_class": "entity"
+      }
+    },
+    {
+      "id": "ent:pembelian_tunai",
+      "type": "Entity",
+      "props": {
+        "name": "pembelian tunai",
+        "canonical": "pembelian_tunai",
+        "entity_class": "tipe_transaksi"
+      }
+    },
+    {
+      "id": "ent:persentase",
+      "type": "Entity",
+      "props": {
+        "name": "persentase",
+        "canonical": "persentase",
+        "entity_class": "unit_ukuran"
+      }
+    },
+    {
+      "id": "ent:proses_keuangan",
+      "type": "Entity",
+      "props": {
+        "name": "proses keuangan",
+        "canonical": "proses_keuangan",
+        "entity_class": "proses_bisnis"
+      }
+    },
+    {
+      "id": "ent:suku_cadang_lain",
+      "type": "Entity",
+      "props": {
+        "name": "suku cadang lain",
+        "canonical": "suku_cadang_lain",
+        "entity_class": "item_stok"
+      }
+    },
+    {
+      "id": "ent:supplier",
+      "type": "Entity",
+      "props": {
+        "name": "supplier",
+        "canonical": "supplier",
+        "entity_class": "entitas_bisnis"
+      }
+    },
+    {
+      "id": "ent:tanggal_faktur",
+      "type": "Entity",
+      "props": {
+        "name": "tanggal faktur",
+        "canonical": "tanggal_faktur",
+        "entity_class": "tanggal"
+      }
+    },
+    {
+      "id": "ent:tanggal_jatuh_tempo",
+      "type": "Entity",
+      "props": {
+        "name": "tanggal jatuh tempo",
+        "canonical": "tanggal_jatuh_tempo",
+        "entity_class": "tanggal"
+      }
+    },
+    {
+      "id": "ent:tipe_pembelian_reguler",
+      "type": "Entity",
+      "props": {
+        "name": "tipe pembelian reguler",
+        "canonical": "tipe_pembelian_reguler",
+        "entity_class": "tipe_transaksi"
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:1",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:01.980",
+        "end_time": "00:00:09.440",
+        "segment_id_local": 1,
+        "caption": "",
+        "speech": "Berikut ini kita akan menjelaskan tentang proses penerimaan suku cadang atau pembelian suku cadang"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:00",
+      "type": "Step",
+      "props": {
+        "idx": 0,
+        "label": "Penjelasan tentang proses penerimaan atau pembelian suku cadang."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:2",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:10.880",
+        "end_time": "00:00:15.940",
+        "segment_id_local": 2,
+        "caption": "",
+        "speech": "Silakan masuk ke menu suku cadang kemudian pilih menu penerimaan stok gudang"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:01",
+      "type": "Step",
+      "props": {
+        "idx": 1,
+        "label": "Masuk ke menu suku cadang dan pilih menu penerimaan stok gudang."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:3",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:20.740",
+        "end_time": "00:00:22.020",
+        "segment_id_local": 3,
+        "caption": "",
+        "speech": "Selanjutnya kita klik tombol tambah"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:02",
+      "type": "Step",
+      "props": {
+        "idx": 2,
+        "label": "Klik tombol tambah."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:4",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:23.260",
+        "end_time": "00:00:27.860",
+        "segment_id_local": 4,
+        "caption": "",
+        "speech": "kemudian kita masukkan nomor faktur atau nota pembelian dari supplier"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:03",
+      "type": "Step",
+      "props": {
+        "idx": 3,
+        "label": "Masukkan nomor faktur atau nota pembelian dari supplier."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:5",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:28.860",
+        "end_time": "00:00:31.040",
+        "segment_id_local": 5,
+        "caption": "",
+        "speech": "Kemudian juga nomor surat jalan"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:04",
+      "type": "Step",
+      "props": {
+        "idx": 4,
+        "label": "Masukkan nomor surat jalan."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:6",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:33.160",
+        "end_time": "00:00:35.400",
+        "segment_id_local": 6,
+        "caption": "",
+        "speech": "Kemudian kita pilih kode supplier"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:05",
+      "type": "Step",
+      "props": {
+        "idx": 5,
+        "label": "Pilih kode supplier."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:7",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:39.080",
+        "end_time": "00:00:41.340",
+        "segment_id_local": 7,
+        "caption": "",
+        "speech": "Selanjutnya kita pastikan tanggal faktur sesuai"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:06",
+      "type": "Step",
+      "props": {
+        "idx": 6,
+        "label": "Pastikan tanggal faktur sesuai."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:8",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:43.720",
+        "end_time": "00:00:52.500",
+        "segment_id_local": 8,
+        "caption": "",
+        "speech": "Lalu kita pilih jenis pembelian kita apakah kita pembeliannya tunai atau kita pembeliannya secara kredit"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:07",
+      "type": "Step",
+      "props": {
+        "idx": 7,
+        "label": "Pilih jenis pembelian: tunai atau kredit."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:9",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:52.500",
+        "end_time": "00:01:02.120",
+        "segment_id_local": 9,
+        "caption": "",
+        "speech": "Jadi kalau misalkan kredit maka Anda bisa memilih tipe pembelian reguler kemudian dilanjutkan dengan pemilihan tanggal jatuh temponya kapan"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:08",
+      "type": "Step",
+      "props": {
+        "idx": 8,
+        "label": "Jika kredit, pilih tipe pembelian reguler dan tanggal jatuh tempo."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:10",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:01:03.340",
+        "end_time": "00:01:24.390",
+        "segment_id_local": 10,
+        "caption": "",
+        "speech": "Pada contoh kali ini kita gunakan dulu pembelian cash Jadi bedanya antara pembelian cash dengan kredit adalah nantinya ini akan berdampak pada proses di keuangan Jadi kalau misalkan kita pilihnya kredit atau reguler tadi maka secara otomatis di dalam proses keuangan akan ada pencatatan hutang supplier"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:09",
+      "type": "Step",
+      "props": {
+        "idx": 9,
+        "label": "Gunakan pembelian cash; kredit berdampak pada pencatatan hutang supplier di keuangan."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:11",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:01:26.120",
+        "end_time": "00:01:29.420",
+        "segment_id_local": 11,
+        "caption": "",
+        "speech": "Sekarang kalau sudah sampai di sini kita klik tombol simpan"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:10",
+      "type": "Step",
+      "props": {
+        "idx": 10,
+        "label": "Klik tombol simpan."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:12",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:01:37.920",
+        "end_time": "00:01:50.200",
+        "segment_id_local": 12,
+        "caption": "",
+        "speech": "bisa memasukkan kode suku cadang atau nama suku cadang sesuai dengan nota pembelian kita Kemudian kita pilih Setelah itu kita"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:11",
+      "type": "Step",
+      "props": {
+        "idx": 11,
+        "label": "Masukkan kode atau nama suku cadang sesuai nota pembelian."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:13",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:01:50.200",
+        "end_time": "00:01:54.780",
+        "segment_id_local": 13,
+        "caption": "",
+        "speech": "masukkan harga pembelian sesuai dengan nota"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:12",
+      "type": "Step",
+      "props": {
+        "idx": 12,
+        "label": "Masukkan harga pembelian sesuai nota."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:14",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:01:58.240",
+        "end_time": "00:02:01.760",
+        "segment_id_local": 14,
+        "caption": "",
+        "speech": "pembelian kita Kemudian kita pastikan jika"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:13",
+      "type": "Step",
+      "props": {
+        "idx": 13,
+        "label": "Pastikan detail pembelian."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:15",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:02:06.960",
+        "end_time": "00:02:18.440",
+        "segment_id_local": 15,
+        "caption": "",
+        "speech": "apakah dalam bentuk persentase atau dalam nilai rupiah Kalau sudah kita Oke"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:14",
+      "type": "Step",
+      "props": {
+        "idx": 14,
+        "label": "Pastikan diskon dalam bentuk persentase atau nilai rupiah."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:16",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:02:19.940",
+        "end_time": "00:02:28.600",
+        "segment_id_local": 16,
+        "caption": "",
+        "speech": "cadang lain di dalam satu nota maka itu bisa langsung ditambahkan Jadi kita cari lagi suku cadangnya bisa ketik kode atau nama seperti tadi kemudian kita"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:15",
+      "type": "Step",
+      "props": {
+        "idx": 15,
+        "label": "Tambahkan suku cadang lain dari nota yang sama."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:17",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:02:29.420",
+        "end_time": "00:02:36.480",
+        "segment_id_local": 17,
+        "caption": "",
+        "speech": "Kemudian kita masukkan harga pembeliannya berapa di sini sesuai dengan nota"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:16",
+      "type": "Step",
+      "props": {
+        "idx": 16,
+        "label": "Masukkan harga pembelian sesuai nota."
+      }
+    },
+    {
+      "id": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "type": "Procedure",
+      "props": {
+        "title": "Tutorial E-Siap _ Setoran Omset Bengkel ke Rekening Bank",
+        "summary": "Tutorial ini menjelaskan cara melakukan setoran omset bengkel ke rekening bank menggunakan aplikasi E-Siap. Prosesnya meliputi masuk ke menu keuangan, memilih transaksi manual, pindah kas atau bank, menentukan kas utama, memilih tujuan bank (contoh: Bank BCA), tanggal setoran, jenis setoran, mengisi jumlah nominal, dan keterangan. Setelah itu, klik tombol simpan. Tutorial juga menunjukkan cara melihat data pencatatan setoran di menu keuangan dengan memilih periode dan bank.",
+        "source_type": "video",
+        "video_index_in_file": null
+      }
+    },
+    {
+      "id": "act:isi_jumlah_nominal",
+      "type": "Action",
+      "props": {
+        "name": "isi_jumlah_nominal"
+      }
+    },
+    {
+      "id": "act:isi_keterangan",
+      "type": "Action",
+      "props": {
+        "name": "isi_keterangan"
+      }
+    },
+    {
+      "id": "act:lihat_data_pencatatan",
+      "type": "Action",
+      "props": {
+        "name": "lihat_data_pencatatan"
+      }
+    },
+    {
+      "id": "act:masuk_menu_keuangan",
+      "type": "Action",
+      "props": {
+        "name": "masuk_menu_keuangan"
+      }
+    },
+    {
+      "id": "act:pilih_bagian_bank",
+      "type": "Action",
+      "props": {
+        "name": "pilih_bagian_bank"
+      }
+    },
+    {
+      "id": "act:pilih_jenis_setoran",
+      "type": "Action",
+      "props": {
+        "name": "pilih_jenis_setoran"
+      }
+    },
+    {
+      "id": "act:pilih_periode",
+      "type": "Action",
+      "props": {
+        "name": "pilih_periode"
+      }
+    },
+    {
+      "id": "act:pilih_pindah_kas_atau_bank",
+      "type": "Action",
+      "props": {
+        "name": "pilih_pindah_kas_atau_bank"
+      }
+    },
+    {
+      "id": "act:pilih_transaksi_manual",
+      "type": "Action",
+      "props": {
+        "name": "pilih_transaksi_manual"
+      }
+    },
+    {
+      "id": "act:pilih_tujuan_penyetoran",
+      "type": "Action",
+      "props": {
+        "name": "pilih_tujuan_penyetoran"
+      }
+    },
+    {
+      "id": "ent:bank",
+      "type": "Entity",
+      "props": {
+        "name": "bank",
+        "canonical": "bank",
+        "entity_class": "bank"
+      }
+    },
+    {
+      "id": "ent:bank_bca",
+      "type": "Entity",
+      "props": {
+        "name": "bank BCA",
+        "canonical": "bank_bca",
+        "entity_class": "bank"
+      }
+    },
+    {
+      "id": "ent:data_pencatatan",
+      "type": "Entity",
+      "props": {
+        "name": "data pencatatan",
+        "canonical": "data_pencatatan",
+        "entity_class": "data"
+      }
+    },
+    {
+      "id": "ent:jumlah_nominal",
+      "type": "Entity",
+      "props": {
+        "name": "jumlah nominal",
+        "canonical": "jumlah_nominal",
+        "entity_class": "nominal"
+      }
+    },
+    {
+      "id": "ent:kas_utama",
+      "type": "Entity",
+      "props": {
+        "name": "Kas utama",
+        "canonical": "kas_utama",
+        "entity_class": "kas"
+      }
+    },
+    {
+      "id": "ent:kasir_bengkel",
+      "type": "Entity",
+      "props": {
+        "name": "kasir bengkel",
+        "canonical": "kasir_bengkel",
+        "entity_class": "peran"
+      }
+    },
+    {
+      "id": "ent:keterangan",
+      "type": "Entity",
+      "props": {
+        "name": "keterangan",
+        "canonical": "keterangan",
+        "entity_class": "deskripsi"
+      }
+    },
+    {
+      "id": "ent:menu_keuangan",
+      "type": "Entity",
+      "props": {
+        "name": "menu keuangan",
+        "canonical": "menu_keuangan",
+        "entity_class": "menu"
+      }
+    },
+    {
+      "id": "ent:omset_bengkel",
+      "type": "Entity",
+      "props": {
+        "name": "Omset Bengkel",
+        "canonical": "omset_bengkel",
+        "entity_class": "pendapatan"
+      }
+    },
+    {
+      "id": "ent:periode",
+      "type": "Entity",
+      "props": {
+        "name": "periode",
+        "canonical": "periode",
+        "entity_class": "periode"
+      }
+    },
+    {
+      "id": "ent:pindah_kas_atau_bank",
+      "type": "Entity",
+      "props": {
+        "name": "pindah kas atau bank",
+        "canonical": "pindah_kas_atau_bank",
+        "entity_class": "menu"
+      }
+    },
+    {
+      "id": "ent:rekening_bank",
+      "type": "Entity",
+      "props": {
+        "name": "Rekening Bank",
+        "canonical": "rekening_bank",
+        "entity_class": "rekening"
+      }
+    },
+    {
+      "id": "ent:setor",
+      "type": "Entity",
+      "props": {
+        "name": "setor",
+        "canonical": "setor",
+        "entity_class": "jenis_transaksi"
+      }
+    },
+    {
+      "id": "ent:tanggal_setoran",
+      "type": "Entity",
+      "props": {
+        "name": "tanggal setoran",
+        "canonical": "tanggal_setoran",
+        "entity_class": "tanggal"
+      }
+    },
+    {
+      "id": "ent:transaksi_manual",
+      "type": "Entity",
+      "props": {
+        "name": "transaksi manual",
+        "canonical": "transaksi_manual",
+        "entity_class": "menu"
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:1",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:21.040",
+        "end_time": "00:00:31.220",
+        "segment_id_local": 1,
+        "caption": "",
+        "speech": "setoran Omset Bengkel ke Rekening Bank Pertama"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:00",
+      "type": "Step",
+      "props": {
+        "idx": 0,
+        "label": "Setoran omset bengkel ke rekening bank."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:2",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:31.380",
+        "end_time": "00:00:33.140",
+        "segment_id_local": 2,
+        "caption": "",
+        "speech": "kita masuk ke menu keuangan"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:01",
+      "type": "Step",
+      "props": {
+        "idx": 1,
+        "label": "Masuk ke menu keuangan."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:3",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:34.260",
+        "end_time": "00:00:36.940",
+        "segment_id_local": 3,
+        "caption": "",
+        "speech": "kemudian pilih transaksi manual"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:02",
+      "type": "Step",
+      "props": {
+        "idx": 2,
+        "label": "Pilih transaksi manual."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:4",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:39.820",
+        "end_time": "00:00:45.960",
+        "segment_id_local": 4,
+        "caption": "",
+        "speech": "Selanjutnya kita pilih menu pindah kas atau bank tombol detailnya"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:03",
+      "type": "Step",
+      "props": {
+        "idx": 3,
+        "label": "Pilih menu pindah kas atau bank."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:5",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:47.980",
+        "end_time": "00:00:54.760",
+        "segment_id_local": 5,
+        "caption": "",
+        "speech": "Kas utama ini sama dengan uang yang ada di kasir yang akan disetorkan"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:04",
+      "type": "Step",
+      "props": {
+        "idx": 4,
+        "label": "Tentukan kas utama sebagai sumber setoran."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:6",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:00:55.560",
+        "end_time": "00:01:02.120",
+        "segment_id_local": 6,
+        "caption": "",
+        "speech": "Kemudian kita pilih tujuan penyetorannya kemana Contoh kita pilih bank BCA"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:05",
+      "type": "Step",
+      "props": {
+        "idx": 5,
+        "label": "Pilih tujuan penyetoran ke Bank BCA."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:7",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:01:02.740",
+        "end_time": "00:01:08.920",
+        "segment_id_local": 7,
+        "caption": "",
+        "speech": "kemudian tanggal setoran kemudian jenisnya kita pilih setor"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:06",
+      "type": "Step",
+      "props": {
+        "idx": 6,
+        "label": "Pilih tanggal setoran dan jenis setoran."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:8",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:01:10.260",
+        "end_time": "00:01:16.560",
+        "segment_id_local": 8,
+        "caption": "",
+        "speech": "lalu kita isikan jumlah nominal yang akan disetorkan Misalkan 300 ribu"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:07",
+      "type": "Step",
+      "props": {
+        "idx": 7,
+        "label": "Isikan jumlah nominal setoran."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:9",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:01:17.980",
+        "end_time": "00:01:20.890",
+        "segment_id_local": 9,
+        "caption": "",
+        "speech": "Pada bagian keterangan bisa diisi redaksinya"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:08",
+      "type": "Step",
+      "props": {
+        "idx": 8,
+        "label": "Isi bagian keterangan."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:10",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:01:35.350",
+        "end_time": "00:01:38.410",
+        "segment_id_local": 10,
+        "caption": "",
+        "speech": "Kalau sudah klik tombol simpan"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:09",
+      "type": "Step",
+      "props": {
+        "idx": 9,
+        "label": "Klik tombol simpan."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:11",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:01:42.130",
+        "end_time": "00:01:47.770",
+        "segment_id_local": 11,
+        "caption": "",
+        "speech": "Demikianlah proses setoran yang dilakukan oleh kasir bengkel"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:10",
+      "type": "Step",
+      "props": {
+        "idx": 10,
+        "label": "Proses setoran selesai dilakukan oleh kasir bengkel."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:12",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:02:00.050",
+        "end_time": "00:02:03.370",
+        "segment_id_local": 12,
+        "caption": "",
+        "speech": "melihat data pencatatan dari proses setoran tadi"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:11",
+      "type": "Step",
+      "props": {
+        "idx": 11,
+        "label": "Melihat data pencatatan dari proses setoran."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:13",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:02:04.190",
+        "end_time": "00:02:07.470",
+        "segment_id_local": 13,
+        "caption": "",
+        "speech": "kita bisa lihat di menu keuangan"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:12",
+      "type": "Step",
+      "props": {
+        "idx": 12,
+        "label": "Lihat data di menu keuangan."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:14",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:02:15.130",
+        "end_time": "00:02:17.970",
+        "segment_id_local": 14,
+        "caption": "",
+        "speech": "Kemudian kita pilih periodenya"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:13",
+      "type": "Step",
+      "props": {
+        "idx": 13,
+        "label": "Pilih periode."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:15",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:02:18.750",
+        "end_time": "00:02:22.650",
+        "segment_id_local": 15,
+        "caption": "",
+        "speech": "kita pilih bagian bank Maka di sini akan"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:14",
+      "type": "Step",
+      "props": {
+        "idx": 14,
+        "label": "Pilih bagian bank."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:16",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:02:31.010",
+        "end_time": "00:02:37.470",
+        "segment_id_local": 16,
+        "caption": "",
+        "speech": "Demikian penjelasan untuk proses setoran omset atau pendapatan bengkel ke"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:15",
+      "type": "Step",
+      "props": {
+        "idx": 15,
+        "label": "Penjelasan proses setoran omset atau pendapatan bengkel selesai."
+      }
+    },
+    {
+      "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:17",
+      "type": "Segment",
+      "props": {
+        "start_time": "00:02:39.090",
+        "end_time": "00:02:46.530",
+        "segment_id_local": 17,
+        "caption": "",
+        "speech": "Semoga bermanfaat dan sampai ketemu pada tutorial Terima kasih"
+      }
+    },
+    {
+      "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:16",
+      "type": "Step",
+      "props": {
+        "idx": 16,
+        "label": "Tutorial selesai, semoga bermanfaat."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "src": "cloud:e_siap_tutorial",
+      "type": "CLOUD_HAS_PROCEDURE",
+      "dst": "proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel",
+      "props": {}
+    },
+    {
+      "src": "proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:00",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:00",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:1",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:00",
+      "type": "STEP_BINDS",
+      "dst": "ent:data_stok",
+      "props": {
+        "role": "data_target"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:00",
+      "type": "STEP_BINDS",
+      "dst": "ent:file_excel",
+      "props": {
+        "role": "metode_upload"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:01",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:01",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:2",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:00",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:01",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:01",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:masuk_menu_master",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:01",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pilih_import_stok_excel",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:01",
+      "type": "STEP_BINDS",
+      "dst": "ent:menu_master",
+      "props": {
+        "role": "menu_navigasi"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:01",
+      "type": "STEP_BINDS",
+      "dst": "ent:import_stok_dari_excel",
+      "props": {
+        "role": "fitur_dipilih"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:02",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:02",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:3",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:01",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:02",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:02",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:download_template",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:02",
+      "type": "STEP_BINDS",
+      "dst": "ent:template",
+      "props": {
+        "role": "dokumen_diunduh"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:03",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:03",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:4",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:02",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:03",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:03",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:buka_file_downloaded",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:03",
+      "type": "STEP_BINDS",
+      "dst": "ent:file_excel",
+      "props": {
+        "role": "file_dibuka"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:04",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:04",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:5",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:03",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:04",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:04",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:isi_kolom_data",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:04",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:copy_paste_data",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:04",
+      "type": "STEP_BINDS",
+      "dst": "ent:kolom",
+      "props": {
+        "role": "elemen_diisi"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:04",
+      "type": "STEP_BINDS",
+      "dst": "ent:data_stok",
+      "props": {
+        "role": "data_sumber"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:05",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:05",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:6",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:04",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:05",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:05",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:kosongkan_kolom_opsional",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:05",
+      "type": "STEP_BINDS",
+      "dst": "ent:nama_lain",
+      "props": {
+        "role": "kolom_opsional"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:05",
+      "type": "STEP_BINDS",
+      "dst": "ent:rak",
+      "props": {
+        "role": "kolom_opsional"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:05",
+      "type": "STEP_BINDS",
+      "dst": "ent:harga_beli",
+      "props": {
+        "role": "kolom_dipastikan"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:05",
+      "type": "STEP_BINDS",
+      "dst": "ent:harga_jual",
+      "props": {
+        "role": "kolom_dipastikan"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:06",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:06",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:7",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:05",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:06",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:06",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pastikan_format_angka",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:06",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:gunakan_format_general",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:06",
+      "type": "STEP_BINDS",
+      "dst": "ent:tanda_titik",
+      "props": {
+        "role": "simbol_dihindari"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:06",
+      "type": "STEP_BINDS",
+      "dst": "ent:simbol_rupiah",
+      "props": {
+        "role": "simbol_dihindari"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:06",
+      "type": "STEP_BINDS",
+      "dst": "ent:menu_home",
+      "props": {
+        "role": "menu_navigasi"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:06",
+      "type": "STEP_BINDS",
+      "dst": "ent:format_general",
+      "props": {
+        "role": "format_dipilih"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:07",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:07",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:8",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:06",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:07",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:07",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:simpan_file",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:07",
+      "type": "STEP_BINDS",
+      "dst": "ent:tombol_simpan",
+      "props": {
+        "role": "tombol_diklik"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:08",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:08",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:9",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:07",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:08",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:08",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:kembali_menu_upload_data",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:08",
+      "type": "STEP_BINDS",
+      "dst": "ent:menu_upload_data",
+      "props": {
+        "role": "menu_navigasi"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:09",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:09",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:10",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:08",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:09",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:09",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pilih_opsi_upload",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:09",
+      "type": "STEP_BINDS",
+      "dst": "ent:replace",
+      "props": {
+        "role": "opsi_upload_dipilih"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:09",
+      "type": "STEP_BINDS",
+      "dst": "ent:tambah_stok",
+      "props": {
+        "role": "opsi_upload_dipilih"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:09",
+      "type": "STEP_BINDS",
+      "dst": "ent:sistem",
+      "props": {
+        "role": "sistem_terkait"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_cara_upload_stok_gudang_dengan_file_excel:09",
+      "type": "STEP_BINDS",
+      "dst": "ent:file_excel",
+      "props": {
+        "role": "file_sumber_upload"
+      }
+    },
+    {
+      "src": "cloud:e_siap_tutorial",
+      "type": "CLOUD_HAS_PROCEDURE",
+      "dst": "proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang",
+      "props": {}
+    },
+    {
+      "src": "proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:00",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:00",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:1",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:00",
+      "type": "STEP_BINDS",
+      "dst": "ent:suku_cadang",
+      "props": {
+        "role": "target_prosedur"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:00",
+      "type": "STEP_BINDS",
+      "dst": "ent:direct_sales",
+      "props": {
+        "role": "jenis_penjualan"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:01",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:01",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:2",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:00",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:01",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:01",
+      "type": "STEP_BINDS",
+      "dst": "ent:konsumen",
+      "props": {
+        "role": "pelaku"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:01",
+      "type": "STEP_BINDS",
+      "dst": "ent:suku_cadang",
+      "props": {
+        "role": "objek_dibeli"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:02",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:02",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:3",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:01",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:02",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:02",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:masuk_menu_suku_cadang",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:02",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pilih_pengeluaran_retail",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:02",
+      "type": "STEP_BINDS",
+      "dst": "ent:suku_cadang",
+      "props": {
+        "role": "menu"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:02",
+      "type": "STEP_BINDS",
+      "dst": "ent:pengeluaran_retail",
+      "props": {
+        "role": "pilihan_menu"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:03",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:03",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:4",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:02",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:03",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:03",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:ketik_kode_atau_nama_suku_cadang",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:03",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pastikan_ketersediaan_stok",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:03",
+      "type": "STEP_BINDS",
+      "dst": "ent:konsumen",
+      "props": {
+        "role": "penanya"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:03",
+      "type": "STEP_BINDS",
+      "dst": "ent:suku_cadang",
+      "props": {
+        "role": "objek_dicari"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:03",
+      "type": "STEP_BINDS",
+      "dst": "ent:kode_suku_cadang",
+      "props": {
+        "role": "kriteria_pencarian"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:03",
+      "type": "STEP_BINDS",
+      "dst": "ent:nama_suku_cadang",
+      "props": {
+        "role": "kriteria_pencarian"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:03",
+      "type": "STEP_BINDS",
+      "dst": "ent:ketersediaan_stok",
+      "props": {
+        "role": "informasi_dicari"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:04",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:04",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:5",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:03",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:04",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:04",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:sampaikan_harga_ke_konsumen",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:04",
+      "type": "STEP_BINDS",
+      "dst": "ent:harga_jual",
+      "props": {
+        "role": "informasi_disampaikan"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:04",
+      "type": "STEP_BINDS",
+      "dst": "ent:konsumen",
+      "props": {
+        "role": "penerima_informasi"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:05",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:05",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:6",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:04",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:05",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:05",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:tanyakan_pemasangan_atau_dibawa_pulang",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:05",
+      "type": "STEP_BINDS",
+      "dst": "ent:suku_cadang",
+      "props": {
+        "role": "objek_pertanyaan"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:05",
+      "type": "STEP_BINDS",
+      "dst": "ent:bengkel",
+      "props": {
+        "role": "opsi_lokasi_pemasangan"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:06",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:06",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:7",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:05",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:06",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:06",
+      "type": "STEP_BINDS",
+      "dst": "ent:konsumen",
+      "props": {
+        "role": "pemilih_opsi"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:06",
+      "type": "STEP_BINDS",
+      "dst": "ent:suku_cadang",
+      "props": {
+        "role": "objek_dipasang"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:06",
+      "type": "STEP_BINDS",
+      "dst": "ent:bengkel",
+      "props": {
+        "role": "lokasi_pemasangan"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:07",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:07",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:8",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:06",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:07",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:07",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:lanjutkan_ke_penerimaan_servis",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:07",
+      "type": "STEP_BINDS",
+      "dst": "ent:konsumen",
+      "props": {
+        "role": "pembeli"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:07",
+      "type": "STEP_BINDS",
+      "dst": "ent:suku_cadang",
+      "props": {
+        "role": "objek_dibeli"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:07",
+      "type": "STEP_BINDS",
+      "dst": "ent:penerimaan_servis",
+      "props": {
+        "role": "proses_selanjutnya"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:08",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:08",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:9",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:07",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:08",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:08",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:klik_tombol_tambah",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:08",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pilih_jenis_transaksi_direct_sales",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:08",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:ketik_nama_konsumen",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:08",
+      "type": "STEP_BINDS",
+      "dst": "ent:tombol_tambah",
+      "props": {
+        "role": "kontrol_aksi"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:08",
+      "type": "STEP_BINDS",
+      "dst": "ent:jenis_transaksi",
+      "props": {
+        "role": "tipe_transaksi"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:08",
+      "type": "STEP_BINDS",
+      "dst": "ent:direct_sales",
+      "props": {
+        "role": "pilihan_jenis_transaksi"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:08",
+      "type": "STEP_BINDS",
+      "dst": "ent:nama_konsumen",
+      "props": {
+        "role": "input_data"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:08",
+      "type": "STEP_BINDS",
+      "dst": "ent:nama_perusahaan",
+      "props": {
+        "role": "input_data"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:09",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:09",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:10",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:08",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:09",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:09",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:klik_tombol_simpan",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:09",
+      "type": "STEP_BINDS",
+      "dst": "ent:tombol_simpan",
+      "props": {
+        "role": "kontrol_aksi"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:10",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:10",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:11",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:09",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:10",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:10",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pilih_suku_cadang",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:10",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pilih_jenis_pembayaran",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:10",
+      "type": "STEP_BINDS",
+      "dst": "ent:suku_cadang",
+      "props": {
+        "role": "objek_dipilih"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:10",
+      "type": "STEP_BINDS",
+      "dst": "ent:jenis_pembayaran",
+      "props": {
+        "role": "informasi_dipilih"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:10",
+      "type": "STEP_BINDS",
+      "dst": "ent:tunai",
+      "props": {
+        "role": "opsi_pembayaran"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:10",
+      "type": "STEP_BINDS",
+      "dst": "ent:atkes",
+      "props": {
+        "role": "opsi_pembayaran"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:10",
+      "type": "STEP_BINDS",
+      "dst": "ent:kredit",
+      "props": {
+        "role": "opsi_pembayaran"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:11",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:11",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:12",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:10",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:11",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:11",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:lakukan_pembayaran",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:11",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:berikan_diskon",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:11",
+      "type": "STEP_BINDS",
+      "dst": "ent:diskon",
+      "props": {
+        "role": "opsi_tambahan"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:12",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:12",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:13",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:11",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:12",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:12",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:klik_tombol_simpan",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:12",
+      "type": "STEP_BINDS",
+      "dst": "ent:tombol_simpan",
+      "props": {
+        "role": "kontrol_aksi"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:13",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:13",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:14",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:12",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:13",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:13",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:ketik_kode_atau_nama_suku_cadang",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:13",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pilih_suku_cadang",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:13",
+      "type": "STEP_BINDS",
+      "dst": "ent:suku_cadang",
+      "props": {
+        "role": "objek_dibeli_lagi"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_direct_sales_penjualan_suku_cadang:13",
+      "type": "STEP_BINDS",
+      "dst": "ent:konsumen",
+      "props": {
+        "role": "pembeli_berulang"
+      }
+    },
+    {
+      "src": "cloud:e_siap_tutorial",
+      "type": "CLOUD_HAS_PROCEDURE",
+      "dst": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "props": {}
+    },
+    {
+      "src": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:00",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:00",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:1",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:00",
+      "type": "STEP_BINDS",
+      "dst": "ent:suku_cadang",
+      "props": {
+        "role": "target_prosedur"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:00",
+      "type": "STEP_BINDS",
+      "dst": "ent:pembelian_suku_cadang",
+      "props": {
+        "role": "target_prosedur"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:01",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:01",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:2",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:00",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:01",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:01",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:masuk_menu",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:01",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pilih_menu",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:01",
+      "type": "STEP_BINDS",
+      "dst": "ent:menu_suku_cadang",
+      "props": {
+        "role": "menu_sumber"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:01",
+      "type": "STEP_BINDS",
+      "dst": "ent:menu_penerimaan_stok_gudang",
+      "props": {
+        "role": "menu_target"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:02",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:02",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:3",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:01",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:02",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:02",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:klik_tombol",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:02",
+      "type": "STEP_BINDS",
+      "dst": "ent:tombol_tambah",
+      "props": {
+        "role": "tombol_aksi"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:03",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:03",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:4",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:02",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:03",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:03",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:masukkan_nomor",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:03",
+      "type": "STEP_BINDS",
+      "dst": "ent:nomor_faktur",
+      "props": {
+        "role": "nomor_dokumen_input"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:03",
+      "type": "STEP_BINDS",
+      "dst": "ent:nomor_nota_pembelian",
+      "props": {
+        "role": "nomor_dokumen_input"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:03",
+      "type": "STEP_BINDS",
+      "dst": "ent:supplier",
+      "props": {
+        "role": "entitas_asal"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:04",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:04",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:5",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:03",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:04",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:04",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:masukkan_nomor",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:04",
+      "type": "STEP_BINDS",
+      "dst": "ent:nomor_surat_jalan",
+      "props": {
+        "role": "nomor_dokumen_input"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:05",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:05",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:6",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:04",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:05",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:05",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pilih_kode",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:05",
+      "type": "STEP_BINDS",
+      "dst": "ent:kode_supplier",
+      "props": {
+        "role": "kode_input"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:05",
+      "type": "STEP_BINDS",
+      "dst": "ent:supplier",
+      "props": {
+        "role": "entitas_target"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:06",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:06",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:7",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:05",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:06",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:06",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pastikan_tanggal",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:06",
+      "type": "STEP_BINDS",
+      "dst": "ent:tanggal_faktur",
+      "props": {
+        "role": "tanggal_target"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:07",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:07",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:8",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:06",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:07",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:07",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pilih_jenis_pembelian",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:07",
+      "type": "STEP_BINDS",
+      "dst": "ent:jenis_pembelian",
+      "props": {
+        "role": "tipe_transaksi_dipilih"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:07",
+      "type": "STEP_BINDS",
+      "dst": "ent:pembelian_tunai",
+      "props": {
+        "role": "opsi_pembelian"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:07",
+      "type": "STEP_BINDS",
+      "dst": "ent:pembelian_kredit",
+      "props": {
+        "role": "opsi_pembelian"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:08",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:08",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:9",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:07",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:08",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:08",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pilih_jenis_pembelian",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:08",
+      "type": "STEP_BINDS",
+      "dst": "ent:tipe_pembelian_reguler",
+      "props": {
+        "role": "tipe_pembelian_dipilih"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:08",
+      "type": "STEP_BINDS",
+      "dst": "ent:tanggal_jatuh_tempo",
+      "props": {
+        "role": "tanggal_input"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:09",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:09",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:10",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:08",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:09",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:09",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pilih_jenis_pembelian",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:09",
+      "type": "STEP_BINDS",
+      "dst": "ent:pembelian_cash",
+      "props": {
+        "role": "tipe_pembelian_dipilih"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:09",
+      "type": "STEP_BINDS",
+      "dst": "ent:proses_keuangan",
+      "props": {
+        "role": "proses_terdampak"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:09",
+      "type": "STEP_BINDS",
+      "dst": "ent:hutang_supplier",
+      "props": {
+        "role": "akun_keuangan_terdampak"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:10",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:10",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:11",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:09",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:10",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:10",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:klik_tombol",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:10",
+      "type": "STEP_BINDS",
+      "dst": "ent:tombol_simpan",
+      "props": {
+        "role": "tombol_aksi"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:11",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:11",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:12",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:10",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:11",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:11",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:masukkan_suku_cadang",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:11",
+      "type": "STEP_BINDS",
+      "dst": "ent:kode_suku_cadang",
+      "props": {
+        "role": "kode_input"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:11",
+      "type": "STEP_BINDS",
+      "dst": "ent:nama_suku_cadang",
+      "props": {
+        "role": "nama_input"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:11",
+      "type": "STEP_BINDS",
+      "dst": "ent:nota_pembelian",
+      "props": {
+        "role": "dokumen_referensi"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:12",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:12",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:13",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:11",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:12",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:12",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:masukkan_harga_pembelian",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:12",
+      "type": "STEP_BINDS",
+      "dst": "ent:harga_pembelian",
+      "props": {
+        "role": "harga_input"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:12",
+      "type": "STEP_BINDS",
+      "dst": "ent:nota_pembelian",
+      "props": {
+        "role": "dokumen_referensi"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:13",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:13",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:14",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:12",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:13",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:13",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pastikan_diskon",
+      "props": {}
+    },
+    {
+      "src": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:14",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:14",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:15",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:13",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:14",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:14",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pastikan_diskon",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:14",
+      "type": "STEP_BINDS",
+      "dst": "ent:persentase",
+      "props": {
+        "role": "format_diskon"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:14",
+      "type": "STEP_BINDS",
+      "dst": "ent:nilai_rupiah",
+      "props": {
+        "role": "format_diskon"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:15",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:15",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:16",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:14",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:15",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:15",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:tambahkan_suku_cadang_lain",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:15",
+      "type": "STEP_BINDS",
+      "dst": "ent:suku_cadang_lain",
+      "props": {
+        "role": "item_stok_tambahan"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:15",
+      "type": "STEP_BINDS",
+      "dst": "ent:kode_suku_cadang",
+      "props": {
+        "role": "kode_input"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:15",
+      "type": "STEP_BINDS",
+      "dst": "ent:nama_suku_cadang",
+      "props": {
+        "role": "nama_input"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_penerimaan_stok_gudang",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:16",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:16",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_penerimaan_stok_gudang:17",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:15",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:16",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:16",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:masukkan_harga_pembelian",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:16",
+      "type": "STEP_BINDS",
+      "dst": "ent:harga_pembelian",
+      "props": {
+        "role": "harga_input"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_penerimaan_stok_gudang:16",
+      "type": "STEP_BINDS",
+      "dst": "ent:nota_pembelian",
+      "props": {
+        "role": "dokumen_referensi"
+      }
+    },
+    {
+      "src": "cloud:e_siap_tutorial",
+      "type": "CLOUD_HAS_PROCEDURE",
+      "dst": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "props": {}
+    },
+    {
+      "src": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:00",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:00",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:1",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:00",
+      "type": "STEP_BINDS",
+      "dst": "ent:omset_bengkel",
+      "props": {
+        "role": "pendapatan"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:00",
+      "type": "STEP_BINDS",
+      "dst": "ent:rekening_bank",
+      "props": {
+        "role": "tujuan"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:01",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:01",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:2",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:00",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:01",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:01",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:masuk_menu_keuangan",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:01",
+      "type": "STEP_BINDS",
+      "dst": "ent:menu_keuangan",
+      "props": {
+        "role": "target_menu"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:02",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:02",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:3",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:01",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:02",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:02",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pilih_transaksi_manual",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:02",
+      "type": "STEP_BINDS",
+      "dst": "ent:transaksi_manual",
+      "props": {
+        "role": "tipe_transaksi"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:03",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:03",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:4",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:02",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:03",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:03",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pilih_pindah_kas_atau_bank",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:03",
+      "type": "STEP_BINDS",
+      "dst": "ent:pindah_kas_atau_bank",
+      "props": {
+        "role": "menu_pilihan"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:04",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:04",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:5",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:03",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:04",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:04",
+      "type": "STEP_BINDS",
+      "dst": "ent:kas_utama",
+      "props": {
+        "role": "sumber_setoran"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:04",
+      "type": "STEP_BINDS",
+      "dst": "ent:kasir_bengkel",
+      "props": {
+        "role": "pemilik_kas"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:05",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:05",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:6",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:04",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:05",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:05",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pilih_tujuan_penyetoran",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:05",
+      "type": "STEP_BINDS",
+      "dst": "ent:bank_bca",
+      "props": {
+        "role": "tujuan_penyetoran"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:06",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:06",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:7",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:05",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:06",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:06",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pilih_jenis_setoran",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:06",
+      "type": "STEP_BINDS",
+      "dst": "ent:tanggal_setoran",
+      "props": {
+        "role": "tanggal_transaksi"
+      }
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:06",
+      "type": "STEP_BINDS",
+      "dst": "ent:setor",
+      "props": {
+        "role": "jenis_transaksi"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:07",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:07",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:8",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:06",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:07",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:07",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:isi_jumlah_nominal",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:07",
+      "type": "STEP_BINDS",
+      "dst": "ent:jumlah_nominal",
+      "props": {
+        "role": "nominal_setoran"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:08",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:08",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:9",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:07",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:08",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:08",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:isi_keterangan",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:08",
+      "type": "STEP_BINDS",
+      "dst": "ent:keterangan",
+      "props": {
+        "role": "deskripsi_transaksi"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:09",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:09",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:10",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:08",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:09",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:09",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:klik_tombol_simpan",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:09",
+      "type": "STEP_BINDS",
+      "dst": "ent:tombol_simpan",
+      "props": {
+        "role": "tombol_aksi"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:10",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:10",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:11",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:09",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:10",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:10",
+      "type": "STEP_BINDS",
+      "dst": "ent:kasir_bengkel",
+      "props": {
+        "role": "pelaku_aksi"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:11",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:11",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:12",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:10",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:11",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:11",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:lihat_data_pencatatan",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:11",
+      "type": "STEP_BINDS",
+      "dst": "ent:data_pencatatan",
+      "props": {
+        "role": "data_setoran"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:12",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:12",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:13",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:11",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:12",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:12",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:masuk_menu_keuangan",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:12",
+      "type": "STEP_BINDS",
+      "dst": "ent:menu_keuangan",
+      "props": {
+        "role": "lokasi_data"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:13",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:13",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:14",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:12",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:13",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:13",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pilih_periode",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:13",
+      "type": "STEP_BINDS",
+      "dst": "ent:periode",
+      "props": {
+        "role": "filter_data"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:14",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:14",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:15",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:13",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:14",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:14",
+      "type": "STEP_HAS_ACTION",
+      "dst": "act:pilih_bagian_bank",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:14",
+      "type": "STEP_BINDS",
+      "dst": "ent:bank",
+      "props": {
+        "role": "filter_data"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:15",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:15",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:16",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:14",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:15",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:15",
+      "type": "STEP_BINDS",
+      "dst": "ent:omset_bengkel",
+      "props": {
+        "role": "topik_penjelasan"
+      }
+    },
+    {
+      "src": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+      "type": "PROCEDURE_HAS_STEP",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:16",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:16",
+      "type": "STEP_GROUNDED_IN",
+      "dst": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:17",
+      "props": {}
+    },
+    {
+      "src": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:15",
+      "type": "STEP_NEXT",
+      "dst": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:16",
+      "props": {}
+    }
+  ]
+}

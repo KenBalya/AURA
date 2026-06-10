@@ -1,0 +1,834 @@
+{
+  "schema_version": "0.2",
+  "cloud_id": "cloud:multi",
+  "clouds": [
+    {
+      "id": "cloud:e_siap_tutorial",
+      "type": "Cloud",
+      "props": {
+        "name": "E-Siap Tutorial",
+        "description": "Tutorials for the E-Siap application."
+      },
+      "procedures": [
+        {
+          "id": "proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank",
+          "type": "Procedure",
+          "props": {
+            "title": "Tutorial E-Siap _ Setoran Omset Bengkel ke Rekening Bank",
+            "summary": "Tutorial ini menjelaskan cara melakukan setoran omset bengkel ke rekening bank menggunakan aplikasi E-Siap. Prosesnya meliputi masuk ke menu keuangan, memilih transaksi manual, pindah kas atau bank, menentukan kas utama, memilih tujuan bank (contoh: Bank BCA), tanggal setoran, jenis setoran, mengisi jumlah nominal, dan keterangan. Setelah itu, klik tombol simpan. Tutorial juga menunjukkan cara melihat data pencatatan setoran di menu keuangan dengan memilih periode dan bank.",
+            "source_type": "video",
+            "video_index_in_file": null
+          },
+          "actions": [
+            {
+              "id": "act:isi_jumlah_nominal",
+              "type": "Action",
+              "props": {
+                "name": "isi_jumlah_nominal"
+              }
+            },
+            {
+              "id": "act:isi_keterangan",
+              "type": "Action",
+              "props": {
+                "name": "isi_keterangan"
+              }
+            },
+            {
+              "id": "act:klik_tombol_simpan",
+              "type": "Action",
+              "props": {
+                "name": "klik_tombol_simpan"
+              }
+            },
+            {
+              "id": "act:lihat_data_pencatatan",
+              "type": "Action",
+              "props": {
+                "name": "lihat_data_pencatatan"
+              }
+            },
+            {
+              "id": "act:masuk_menu_keuangan",
+              "type": "Action",
+              "props": {
+                "name": "masuk_menu_keuangan"
+              }
+            },
+            {
+              "id": "act:pilih_bagian_bank",
+              "type": "Action",
+              "props": {
+                "name": "pilih_bagian_bank"
+              }
+            },
+            {
+              "id": "act:pilih_jenis_setoran",
+              "type": "Action",
+              "props": {
+                "name": "pilih_jenis_setoran"
+              }
+            },
+            {
+              "id": "act:pilih_periode",
+              "type": "Action",
+              "props": {
+                "name": "pilih_periode"
+              }
+            },
+            {
+              "id": "act:pilih_pindah_kas_atau_bank",
+              "type": "Action",
+              "props": {
+                "name": "pilih_pindah_kas_atau_bank"
+              }
+            },
+            {
+              "id": "act:pilih_transaksi_manual",
+              "type": "Action",
+              "props": {
+                "name": "pilih_transaksi_manual"
+              }
+            },
+            {
+              "id": "act:pilih_tujuan_penyetoran",
+              "type": "Action",
+              "props": {
+                "name": "pilih_tujuan_penyetoran"
+              }
+            }
+          ],
+          "entities": [
+            {
+              "id": "ent:bank",
+              "type": "Entity",
+              "props": {
+                "name": "bank",
+                "canonical": "bank",
+                "entity_class": "bank"
+              }
+            },
+            {
+              "id": "ent:bank_bca",
+              "type": "Entity",
+              "props": {
+                "name": "bank BCA",
+                "canonical": "bank_bca",
+                "entity_class": "bank"
+              }
+            },
+            {
+              "id": "ent:data_pencatatan",
+              "type": "Entity",
+              "props": {
+                "name": "data pencatatan",
+                "canonical": "data_pencatatan",
+                "entity_class": "data"
+              }
+            },
+            {
+              "id": "ent:jumlah_nominal",
+              "type": "Entity",
+              "props": {
+                "name": "jumlah nominal",
+                "canonical": "jumlah_nominal",
+                "entity_class": "nominal"
+              }
+            },
+            {
+              "id": "ent:kas_utama",
+              "type": "Entity",
+              "props": {
+                "name": "Kas utama",
+                "canonical": "kas_utama",
+                "entity_class": "kas"
+              }
+            },
+            {
+              "id": "ent:kasir_bengkel",
+              "type": "Entity",
+              "props": {
+                "name": "kasir bengkel",
+                "canonical": "kasir_bengkel",
+                "entity_class": "peran"
+              }
+            },
+            {
+              "id": "ent:keterangan",
+              "type": "Entity",
+              "props": {
+                "name": "keterangan",
+                "canonical": "keterangan",
+                "entity_class": "deskripsi"
+              }
+            },
+            {
+              "id": "ent:menu_keuangan",
+              "type": "Entity",
+              "props": {
+                "name": "menu keuangan",
+                "canonical": "menu_keuangan",
+                "entity_class": "menu"
+              }
+            },
+            {
+              "id": "ent:omset_bengkel",
+              "type": "Entity",
+              "props": {
+                "name": "Omset Bengkel",
+                "canonical": "omset_bengkel",
+                "entity_class": "pendapatan"
+              }
+            },
+            {
+              "id": "ent:periode",
+              "type": "Entity",
+              "props": {
+                "name": "periode",
+                "canonical": "periode",
+                "entity_class": "periode"
+              }
+            },
+            {
+              "id": "ent:pindah_kas_atau_bank",
+              "type": "Entity",
+              "props": {
+                "name": "pindah kas atau bank",
+                "canonical": "pindah_kas_atau_bank",
+                "entity_class": "menu"
+              }
+            },
+            {
+              "id": "ent:rekening_bank",
+              "type": "Entity",
+              "props": {
+                "name": "Rekening Bank",
+                "canonical": "rekening_bank",
+                "entity_class": "rekening"
+              }
+            },
+            {
+              "id": "ent:setor",
+              "type": "Entity",
+              "props": {
+                "name": "setor",
+                "canonical": "setor",
+                "entity_class": "jenis_transaksi"
+              }
+            },
+            {
+              "id": "ent:tanggal_setoran",
+              "type": "Entity",
+              "props": {
+                "name": "tanggal setoran",
+                "canonical": "tanggal_setoran",
+                "entity_class": "tanggal"
+              }
+            },
+            {
+              "id": "ent:tombol_simpan",
+              "type": "Entity",
+              "props": {
+                "name": "tombol simpan",
+                "canonical": "tombol_simpan",
+                "entity_class": "tombol"
+              }
+            },
+            {
+              "id": "ent:transaksi_manual",
+              "type": "Entity",
+              "props": {
+                "name": "transaksi manual",
+                "canonical": "transaksi_manual",
+                "entity_class": "menu"
+              }
+            }
+          ],
+          "timeline": [
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:1",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:21.040",
+                  "end_time": "00:00:31.220",
+                  "segment_id_local": 1,
+                  "caption": "",
+                  "speech": "setoran Omset Bengkel ke Rekening Bank Pertama"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:00",
+                "type": "Step",
+                "props": {
+                  "idx": 0,
+                  "label": "Setoran omset bengkel ke rekening bank."
+                },
+                "action_bindings": [],
+                "entity_bindings": [
+                  {
+                    "id": "ent:omset_bengkel",
+                    "edge_props": {
+                      "role": "pendapatan"
+                    }
+                  },
+                  {
+                    "id": "ent:rekening_bank",
+                    "edge_props": {
+                      "role": "tujuan"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:2",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:31.380",
+                  "end_time": "00:00:33.140",
+                  "segment_id_local": 2,
+                  "caption": "",
+                  "speech": "kita masuk ke menu keuangan"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:01",
+                "type": "Step",
+                "props": {
+                  "idx": 1,
+                  "label": "Masuk ke menu keuangan."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:masuk_menu_keuangan",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:menu_keuangan",
+                    "edge_props": {
+                      "role": "target_menu"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:3",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:34.260",
+                  "end_time": "00:00:36.940",
+                  "segment_id_local": 3,
+                  "caption": "",
+                  "speech": "kemudian pilih transaksi manual"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:02",
+                "type": "Step",
+                "props": {
+                  "idx": 2,
+                  "label": "Pilih transaksi manual."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:pilih_transaksi_manual",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:transaksi_manual",
+                    "edge_props": {
+                      "role": "tipe_transaksi"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:4",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:39.820",
+                  "end_time": "00:00:45.960",
+                  "segment_id_local": 4,
+                  "caption": "",
+                  "speech": "Selanjutnya kita pilih menu pindah kas atau bank tombol detailnya"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:03",
+                "type": "Step",
+                "props": {
+                  "idx": 3,
+                  "label": "Pilih menu pindah kas atau bank."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:pilih_pindah_kas_atau_bank",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:pindah_kas_atau_bank",
+                    "edge_props": {
+                      "role": "menu_pilihan"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:5",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:47.980",
+                  "end_time": "00:00:54.760",
+                  "segment_id_local": 5,
+                  "caption": "",
+                  "speech": "Kas utama ini sama dengan uang yang ada di kasir yang akan disetorkan"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:04",
+                "type": "Step",
+                "props": {
+                  "idx": 4,
+                  "label": "Tentukan kas utama sebagai sumber setoran."
+                },
+                "action_bindings": [],
+                "entity_bindings": [
+                  {
+                    "id": "ent:kas_utama",
+                    "edge_props": {
+                      "role": "sumber_setoran"
+                    }
+                  },
+                  {
+                    "id": "ent:kasir_bengkel",
+                    "edge_props": {
+                      "role": "pemilik_kas"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:6",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:00:55.560",
+                  "end_time": "00:01:02.120",
+                  "segment_id_local": 6,
+                  "caption": "",
+                  "speech": "Kemudian kita pilih tujuan penyetorannya kemana Contoh kita pilih bank BCA"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:05",
+                "type": "Step",
+                "props": {
+                  "idx": 5,
+                  "label": "Pilih tujuan penyetoran ke Bank BCA."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:pilih_tujuan_penyetoran",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:bank_bca",
+                    "edge_props": {
+                      "role": "tujuan_penyetoran"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:7",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:01:02.740",
+                  "end_time": "00:01:08.920",
+                  "segment_id_local": 7,
+                  "caption": "",
+                  "speech": "kemudian tanggal setoran kemudian jenisnya kita pilih setor"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:06",
+                "type": "Step",
+                "props": {
+                  "idx": 6,
+                  "label": "Pilih tanggal setoran dan jenis setoran."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:pilih_jenis_setoran",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:tanggal_setoran",
+                    "edge_props": {
+                      "role": "tanggal_transaksi"
+                    }
+                  },
+                  {
+                    "id": "ent:setor",
+                    "edge_props": {
+                      "role": "jenis_transaksi"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:8",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:01:10.260",
+                  "end_time": "00:01:16.560",
+                  "segment_id_local": 8,
+                  "caption": "",
+                  "speech": "lalu kita isikan jumlah nominal yang akan disetorkan Misalkan 300 ribu"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:07",
+                "type": "Step",
+                "props": {
+                  "idx": 7,
+                  "label": "Isikan jumlah nominal setoran."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:isi_jumlah_nominal",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:jumlah_nominal",
+                    "edge_props": {
+                      "role": "nominal_setoran"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:9",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:01:17.980",
+                  "end_time": "00:01:20.890",
+                  "segment_id_local": 9,
+                  "caption": "",
+                  "speech": "Pada bagian keterangan bisa diisi redaksinya"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:08",
+                "type": "Step",
+                "props": {
+                  "idx": 8,
+                  "label": "Isi bagian keterangan."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:isi_keterangan",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:keterangan",
+                    "edge_props": {
+                      "role": "deskripsi_transaksi"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:10",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:01:35.350",
+                  "end_time": "00:01:38.410",
+                  "segment_id_local": 10,
+                  "caption": "",
+                  "speech": "Kalau sudah klik tombol simpan"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:09",
+                "type": "Step",
+                "props": {
+                  "idx": 9,
+                  "label": "Klik tombol simpan."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:klik_tombol_simpan",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:tombol_simpan",
+                    "edge_props": {
+                      "role": "tombol_aksi"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:11",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:01:42.130",
+                  "end_time": "00:01:47.770",
+                  "segment_id_local": 11,
+                  "caption": "",
+                  "speech": "Demikianlah proses setoran yang dilakukan oleh kasir bengkel"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:10",
+                "type": "Step",
+                "props": {
+                  "idx": 10,
+                  "label": "Proses setoran selesai dilakukan oleh kasir bengkel."
+                },
+                "action_bindings": [],
+                "entity_bindings": [
+                  {
+                    "id": "ent:kasir_bengkel",
+                    "edge_props": {
+                      "role": "pelaku_aksi"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:12",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:02:00.050",
+                  "end_time": "00:02:03.370",
+                  "segment_id_local": 12,
+                  "caption": "",
+                  "speech": "melihat data pencatatan dari proses setoran tadi"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:11",
+                "type": "Step",
+                "props": {
+                  "idx": 11,
+                  "label": "Melihat data pencatatan dari proses setoran."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:lihat_data_pencatatan",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:data_pencatatan",
+                    "edge_props": {
+                      "role": "data_setoran"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:13",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:02:04.190",
+                  "end_time": "00:02:07.470",
+                  "segment_id_local": 13,
+                  "caption": "",
+                  "speech": "kita bisa lihat di menu keuangan"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:12",
+                "type": "Step",
+                "props": {
+                  "idx": 12,
+                  "label": "Lihat data di menu keuangan."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:masuk_menu_keuangan",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:menu_keuangan",
+                    "edge_props": {
+                      "role": "lokasi_data"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:14",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:02:15.130",
+                  "end_time": "00:02:17.970",
+                  "segment_id_local": 14,
+                  "caption": "",
+                  "speech": "Kemudian kita pilih periodenya"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:13",
+                "type": "Step",
+                "props": {
+                  "idx": 13,
+                  "label": "Pilih periode."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:pilih_periode",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:periode",
+                    "edge_props": {
+                      "role": "filter_data"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:15",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:02:18.750",
+                  "end_time": "00:02:22.650",
+                  "segment_id_local": 15,
+                  "caption": "",
+                  "speech": "kita pilih bagian bank Maka di sini akan"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:14",
+                "type": "Step",
+                "props": {
+                  "idx": 14,
+                  "label": "Pilih bagian bank."
+                },
+                "action_bindings": [
+                  {
+                    "id": "act:pilih_bagian_bank",
+                    "edge_props": {}
+                  }
+                ],
+                "entity_bindings": [
+                  {
+                    "id": "ent:bank",
+                    "edge_props": {
+                      "role": "filter_data"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:16",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:02:31.010",
+                  "end_time": "00:02:37.470",
+                  "segment_id_local": 16,
+                  "caption": "",
+                  "speech": "Demikian penjelasan untuk proses setoran omset atau pendapatan bengkel ke"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:15",
+                "type": "Step",
+                "props": {
+                  "idx": 15,
+                  "label": "Penjelasan proses setoran omset atau pendapatan bengkel selesai."
+                },
+                "action_bindings": [],
+                "entity_bindings": [
+                  {
+                    "id": "ent:omset_bengkel",
+                    "edge_props": {
+                      "role": "topik_penjelasan"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "segment": {
+                "id": "seg:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:17",
+                "type": "Segment",
+                "props": {
+                  "start_time": "00:02:39.090",
+                  "end_time": "00:02:46.530",
+                  "segment_id_local": 17,
+                  "caption": "",
+                  "speech": "Semoga bermanfaat dan sampai ketemu pada tutorial Terima kasih"
+                }
+              },
+              "step": {
+                "id": "step:proc:tutorial_e_siap_setoran_omset_bengkel_ke_rekening_bank:16",
+                "type": "Step",
+                "props": {
+                  "idx": 16,
+                  "label": "Tutorial selesai, semoga bermanfaat."
+                },
+                "action_bindings": [],
+                "entity_bindings": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
